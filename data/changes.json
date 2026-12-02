@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-27T01:40:28Z",
+  "generatedAt": "2026-12-02T15:04:44Z",
   "source": {
     "title": "WoW: Forever Hotfixes",
     "url": "https://news.blizzard.com/en-us/article/24315281"
@@ -22,6 +22,1200 @@
     }
   ],
   "days": [
+    {
+      "date": "2026-12-01",
+      "kind": "hotfix",
+      "title": null,
+      "sourceUrl": "https://news.blizzard.com/en-us/article/24315281",
+      "label": "December 1, 2026",
+      "changes": [
+        {
+          "id": "2026-12-01-001",
+          "scope": "class",
+          "category": "Classes",
+          "class": null,
+          "spec": null,
+          "group": null,
+          "text": "Stamina now provides 15 health per point (was 10 health per point) of Stamina above 20 points of Stamina.",
+          "notes": [],
+          "subjects": [],
+          "tags": [
+            "other"
+          ]
+        },
+        {
+          "id": "2026-12-01-002",
+          "scope": "class",
+          "category": "Classes",
+          "class": null,
+          "spec": null,
+          "group": null,
+          "text": "Health granted by bandages, food, and healing potions (including rejuvenation and discolored potions) increased by 25%.",
+          "notes": [],
+          "subjects": [],
+          "tags": [
+            "other"
+          ]
+        },
+        {
+          "id": "2026-12-01-003",
+          "scope": "class",
+          "category": "Classes",
+          "class": null,
+          "spec": null,
+          "group": null,
+          "text": "Mana gained from drinks increased by 25%.",
+          "notes": [
+            "Developers’ notes: With the changes above, we’re increasing the health of a typical leveling character by about 25%, varying by class and gearing. We expect typical players at level 60 with dungeon or Honor gear to gain about 35% health with this adjustment. Please see the first notes in the Dungeons, Enemies and NPCs, and Player versus Player sections below."
+          ],
+          "subjects": [],
+          "tags": [
+            "dungeons",
+            "pvp"
+          ]
+        },
+        {
+          "id": "2026-12-01-004",
+          "scope": "class",
+          "category": "Classes",
+          "class": "druid",
+          "spec": null,
+          "group": null,
+          "text": "Demoralizing Roar now correctly taps targets to the Druid when cast.",
+          "notes": [],
+          "subjects": [
+            {
+              "name": "Demoralizing Roar",
+              "type": "spell",
+              "kind": "ability",
+              "class": "druid",
+              "tree": "feral",
+              "icon": "ability_druid_demoralizingroar",
+              "source": "client",
+              "verified": true
+            }
+          ],
+          "tags": [
+            "class:druid"
+          ]
+        },
+        {
+          "id": "2026-12-01-005",
+          "scope": "class",
+          "category": "Classes",
+          "class": "druid",
+          "spec": "feral",
+          "group": null,
+          "text": "Fixed an issue where Feral Charge (Cat) was causing Prowl to break when the result was No Path Available or No Line of Sight.",
+          "notes": [],
+          "subjects": [
+            {
+              "name": "Feral Charge",
+              "type": "spell",
+              "kind": "talent",
+              "class": "druid",
+              "tree": "feral",
+              "icon": "ability_hunter_pet_bear",
+              "source": "client",
+              "verified": true
+            },
+            {
+              "name": "Prowl",
+              "type": "spell",
+              "kind": "ability",
+              "class": "druid",
+              "tree": "feral",
+              "icon": "ability_ambush",
+              "source": "client",
+              "verified": true
+            }
+          ],
+          "tags": [
+            "class:druid",
+            "spec:druid/feral",
+            "talent",
+            "bugfix"
+          ]
+        },
+        {
+          "id": "2026-12-01-006",
+          "scope": "class",
+          "category": "Classes",
+          "class": "mage",
+          "spec": "arcane",
+          "group": null,
+          "text": "Fixed an issue where Frostfire Bolt was gaining two times the normal benefit from Arcane Blast stacks.",
+          "notes": [],
+          "subjects": [
+            {
+              "name": "Frostfire Bolt",
+              "type": "spell",
+              "kind": "ability",
+              "class": "mage",
+              "tree": "fire",
+              "icon": "ability_mage_frostfirebolt",
+              "source": "client",
+              "verified": true
+            },
+            {
+              "name": "Arcane Blast",
+              "type": "spell",
+              "kind": "talent",
+              "class": "mage",
+              "tree": "arcane",
+              "icon": "spell_arcane_blast",
+              "source": "client",
+              "verified": true
+            }
+          ],
+          "tags": [
+            "class:mage",
+            "spec:mage/arcane",
+            "talent",
+            "bugfix"
+          ]
+        },
+        {
+          "id": "2026-12-01-007",
+          "scope": "class",
+          "category": "Classes",
+          "class": "mage",
+          "spec": "arcane",
+          "group": null,
+          "text": "Fixed an issue where Blizzard was still rolling for Clearcasting activations at lower ranks and rolling twice on max rank.",
+          "notes": [],
+          "subjects": [
+            {
+              "name": "Blizzard",
+              "type": "spell",
+              "kind": "ability",
+              "class": "mage",
+              "tree": "frost",
+              "icon": "spell_frost_icestorm",
+              "source": "client",
+              "verified": true
+            },
+            {
+              "name": "Clearcasting",
+              "type": "spell",
+              "kind": "spell",
+              "class": null,
+              "tree": null,
+              "icon": "spell_shadow_manaburn",
+              "source": "client",
+              "verified": true
+            }
+          ],
+          "tags": [
+            "class:mage",
+            "spec:mage/arcane",
+            "bugfix"
+          ]
+        },
+        {
+          "id": "2026-12-01-008",
+          "scope": "class",
+          "category": "Classes",
+          "class": "mage",
+          "spec": "fire",
+          "group": null,
+          "text": "Fixed an issue where casting Pyroblast back-to-back caused the second Pyroblast to still benefit from your active Heating Up stacks minus 1.",
+          "notes": [],
+          "subjects": [
+            {
+              "name": "Pyroblast",
+              "type": "spell",
+              "kind": "talent",
+              "class": "mage",
+              "tree": "fire",
+              "icon": "spell_fire_fireball02",
+              "source": "client",
+              "verified": true
+            },
+            {
+              "name": "Heating Up",
+              "type": "spell",
+              "kind": "talent",
+              "class": "mage",
+              "tree": "fire",
+              "icon": "spell_fire_firebolt",
+              "source": "client",
+              "verified": true
+            }
+          ],
+          "tags": [
+            "class:mage",
+            "spec:mage/fire",
+            "talent",
+            "bugfix"
+          ]
+        },
+        {
+          "id": "2026-12-01-009",
+          "scope": "class",
+          "category": "Classes",
+          "class": "mage",
+          "spec": "frost",
+          "group": null,
+          "text": "Fingers of Frost no longer rolls 1 time for every target struck by an Area of Effect. It now rolls 1 time per wave of Blizzard.",
+          "notes": [
+            "Developers’ notes: There is still a high likelihood that during the entire channeled duration of Blizzard that Fingers of Frost activates, but this will prevent the spamming of the proc while channeling Blizzard."
+          ],
+          "subjects": [
+            {
+              "name": "Fingers of Frost",
+              "type": "spell",
+              "kind": "talent",
+              "class": "mage",
+              "tree": "frost",
+              "icon": "ability_mage_wintersgrasp",
+              "source": "client",
+              "verified": true
+            },
+            {
+              "name": "Blizzard",
+              "type": "spell",
+              "kind": "ability",
+              "class": "mage",
+              "tree": "frost",
+              "icon": "spell_frost_icestorm",
+              "source": "client",
+              "verified": true
+            }
+          ],
+          "tags": [
+            "class:mage",
+            "spec:mage/frost",
+            "talent"
+          ]
+        },
+        {
+          "id": "2026-12-01-010",
+          "scope": "class",
+          "category": "Classes",
+          "class": "priest",
+          "spec": null,
+          "group": null,
+          "text": "Corrected an interaction where Soulstone would not trigger for a Priest with Spirit of Redemption. Soulstone resurrection should now be available after Spirit of Redemption ends.",
+          "notes": [],
+          "subjects": [
+            {
+              "name": "Soulstone",
+              "type": "item",
+              "kind": "item",
+              "class": null,
+              "tree": null,
+              "icon": "inv_misc_orb_04",
+              "source": "client",
+              "verified": true
+            },
+            {
+              "name": "Spirit of Redemption",
+              "type": "spell",
+              "kind": "talent",
+              "class": "priest",
+              "tree": "holy",
+              "icon": "inv_enchant_essenceeternallarge",
+              "source": "client",
+              "verified": true
+            }
+          ],
+          "tags": [
+            "class:priest",
+            "spec:priest/holy",
+            "talent",
+            "bugfix",
+            "items"
+          ]
+        },
+        {
+          "id": "2026-12-01-011",
+          "scope": "class",
+          "category": "Classes",
+          "class": "priest",
+          "spec": null,
+          "group": null,
+          "text": "Shadow Focus now increases the chance that your Mana Burn spell lands.",
+          "notes": [],
+          "subjects": [
+            {
+              "name": "Shadow Focus",
+              "type": "spell",
+              "kind": "talent",
+              "class": "priest",
+              "tree": "shadow",
+              "icon": "spell_shadow_burningspirit",
+              "source": "client",
+              "verified": true
+            },
+            {
+              "name": "Mana Burn",
+              "type": "spell",
+              "kind": "ability",
+              "class": "priest",
+              "tree": "discipline",
+              "icon": "spell_shadow_manaburn",
+              "source": "client",
+              "verified": true
+            }
+          ],
+          "tags": [
+            "class:priest",
+            "spec:priest/shadow",
+            "talent"
+          ]
+        },
+        {
+          "id": "2026-12-01-012",
+          "scope": "class",
+          "category": "Classes",
+          "class": "rogue",
+          "spec": null,
+          "group": null,
+          "text": "Fixed an issue where the Hack and Slash talent was failing to reapply correctly after resurrecting in a battleground.",
+          "notes": [],
+          "subjects": [
+            {
+              "name": "Hack and Slash",
+              "type": "spell",
+              "kind": "talent",
+              "class": "rogue",
+              "tree": "combat",
+              "icon": "inv_weapon_shortblade_05",
+              "source": "client",
+              "verified": false
+            }
+          ],
+          "tags": [
+            "class:rogue",
+            "spec:rogue/combat",
+            "talent",
+            "bugfix",
+            "pvp"
+          ]
+        },
+        {
+          "id": "2026-12-01-013",
+          "scope": "class",
+          "category": "Classes",
+          "class": "rogue",
+          "spec": null,
+          "group": null,
+          "text": "Sap no longer has a chance to increase your weapon skill.",
+          "notes": [
+            "Developers’ notes: This is changed because Sap doesn’t break stealth like it does in Classic Era."
+          ],
+          "subjects": [
+            {
+              "name": "Sap",
+              "type": "spell",
+              "kind": "ability",
+              "class": "rogue",
+              "tree": "subtlety",
+              "icon": "ability_sap",
+              "source": "client",
+              "verified": true
+            }
+          ],
+          "tags": [
+            "class:rogue"
+          ]
+        },
+        {
+          "id": "2026-12-01-014",
+          "scope": "class",
+          "category": "Classes",
+          "class": "shaman",
+          "spec": null,
+          "group": null,
+          "text": "Fixed an issue where Windfury Totem was not granting its increase to attack power on the attack.",
+          "notes": [],
+          "subjects": [
+            {
+              "name": "Windfury Totem",
+              "type": "spell",
+              "kind": "ability",
+              "class": "shaman",
+              "tree": "enhancement",
+              "icon": "spell_nature_windfury",
+              "source": "client",
+              "verified": true
+            }
+          ],
+          "tags": [
+            "class:shaman",
+            "bugfix"
+          ]
+        },
+        {
+          "id": "2026-12-01-015",
+          "scope": "class",
+          "category": "Classes",
+          "class": "warlock",
+          "spec": null,
+          "group": null,
+          "text": "Fixed an issue where succubus and incubus were not getting the correct spell critical strike chance.",
+          "notes": [],
+          "subjects": [],
+          "tags": [
+            "class:warlock",
+            "bugfix"
+          ]
+        },
+        {
+          "id": "2026-12-01-016",
+          "scope": "class",
+          "category": "Classes",
+          "class": "warlock",
+          "spec": "affliction",
+          "group": null,
+          "text": "Fixed a bug where Wrack was being pushed to player's action bars whenever they learned it or changed specializations.",
+          "notes": [],
+          "subjects": [
+            {
+              "name": "Wrack",
+              "type": "spell",
+              "kind": "talent",
+              "class": "warlock",
+              "tree": "affliction",
+              "icon": "ability_deathknight_hemorrhagicfever",
+              "source": "client",
+              "verified": true
+            }
+          ],
+          "tags": [
+            "class:warlock",
+            "spec:warlock/affliction",
+            "talent",
+            "bugfix",
+            "ui"
+          ]
+        },
+        {
+          "id": "2026-12-01-017",
+          "scope": "class",
+          "category": "Classes",
+          "class": "warlock",
+          "spec": "demonology",
+          "group": null,
+          "text": "Fixed an issue where players would lose their Demonic Sacrifice buff whenever they logged in and had a pet active from the Demonic Pact talent.",
+          "notes": [],
+          "subjects": [
+            {
+              "name": "Demonic Sacrifice",
+              "type": "spell",
+              "kind": "talent",
+              "class": "warlock",
+              "tree": "demonology",
+              "icon": "spell_shadow_psychicscream",
+              "source": "client",
+              "verified": true
+            },
+            {
+              "name": "Demonic Pact",
+              "type": "spell",
+              "kind": "talent",
+              "class": "warlock",
+              "tree": "demonology",
+              "icon": "inv_ability_soulharvesterwarlock_demonicsoul",
+              "source": "client",
+              "verified": true
+            }
+          ],
+          "tags": [
+            "class:warlock",
+            "spec:warlock/demonology",
+            "talent",
+            "bugfix"
+          ]
+        },
+        {
+          "id": "2026-12-01-018",
+          "scope": "class",
+          "category": "Classes",
+          "class": "warlock",
+          "spec": "destruction",
+          "group": null,
+          "text": "Fixed an issue where Bane of Havoc would fail to continue functioning under certain conditions such as changing your Bane of Havoc target while the original target was not dead, or the original target despawned with Bane of Havoc active.",
+          "notes": [],
+          "subjects": [
+            {
+              "name": "Bane of Havoc",
+              "type": "spell",
+              "kind": "talent",
+              "class": "warlock",
+              "tree": "destruction",
+              "icon": "ability_warlock_baneofhavoc",
+              "source": "client",
+              "verified": true
+            }
+          ],
+          "tags": [
+            "class:warlock",
+            "spec:warlock/destruction",
+            "talent",
+            "bugfix"
+          ]
+        },
+        {
+          "id": "2026-12-01-019",
+          "scope": "general",
+          "category": "Dungeons",
+          "class": null,
+          "spec": null,
+          "group": null,
+          "text": "Damage done by enemies in high-level (50+) dungeons increased by 10%.",
+          "notes": [
+            "Developers’ notes: This goes along with the increase to player health noted above. Enemies in lower-level dungeons have not been adjusted."
+          ],
+          "subjects": [],
+          "tags": [
+            "dungeons"
+          ]
+        },
+        {
+          "id": "2026-12-01-020",
+          "scope": "general",
+          "category": "Dungeons",
+          "class": null,
+          "spec": null,
+          "group": "Blackmaw Hold",
+          "text": "Blackmaw and Legashi creatures in the exterior portion of Blackmaw Hold should now properly leash at a reasonable distance.",
+          "notes": [],
+          "subjects": [],
+          "tags": [
+            "dungeons"
+          ]
+        },
+        {
+          "id": "2026-12-01-021",
+          "scope": "general",
+          "category": "Dungeons",
+          "class": null,
+          "spec": null,
+          "group": "City of Dalaran",
+          "text": "The lever to open the Sewer Grate entering the city should no longer become inactive and unable to use for long periods of time.",
+          "notes": [],
+          "subjects": [],
+          "tags": [
+            "dungeons"
+          ]
+        },
+        {
+          "id": "2026-12-01-022",
+          "scope": "general",
+          "category": "Dungeons",
+          "class": null,
+          "spec": null,
+          "group": "Dire Maul",
+          "text": "Immol'thar should no longer fail to respawn when reset.",
+          "notes": [],
+          "subjects": [],
+          "tags": [
+            "dungeons"
+          ]
+        },
+        {
+          "id": "2026-12-01-023",
+          "scope": "general",
+          "category": "Dungeons",
+          "class": null,
+          "spec": null,
+          "group": "Dire Maul",
+          "text": "Tsu'zee should no longer fail to respawn when reset.",
+          "notes": [],
+          "subjects": [],
+          "tags": [
+            "dungeons"
+          ]
+        },
+        {
+          "id": "2026-12-01-024",
+          "scope": "general",
+          "category": "Dungeons",
+          "class": null,
+          "spec": null,
+          "group": "Excavation Site: Wetlands",
+          "text": "Muculet Rot effect reduced.",
+          "notes": [],
+          "subjects": [],
+          "tags": [
+            "dungeons"
+          ]
+        },
+        {
+          "id": "2026-12-01-025",
+          "scope": "general",
+          "category": "Dungeons",
+          "class": null,
+          "spec": null,
+          "group": "Scholomance",
+          "text": "Rattlegore should no longer fail to respawn when reset.",
+          "notes": [],
+          "subjects": [],
+          "tags": [
+            "dungeons"
+          ]
+        },
+        {
+          "id": "2026-12-01-026",
+          "scope": "general",
+          "category": "Dungeons",
+          "class": null,
+          "spec": null,
+          "group": "Stratholme",
+          "text": "Timmy the Cruel should no longer fail to respawn when reset.",
+          "notes": [],
+          "subjects": [],
+          "tags": [
+            "dungeons"
+          ]
+        },
+        {
+          "id": "2026-12-01-027",
+          "scope": "general",
+          "category": "Dungeons",
+          "class": null,
+          "spec": null,
+          "group": "Stratholme",
+          "text": "Ramstein the Gorger should no longer fail to respawn when reset.",
+          "notes": [],
+          "subjects": [],
+          "tags": [
+            "dungeons"
+          ]
+        },
+        {
+          "id": "2026-12-01-028",
+          "scope": "general",
+          "category": "Dungeons",
+          "class": null,
+          "spec": null,
+          "group": "Stratholme",
+          "text": "The gates and doors inside Stratholme should now properly Close and Open when Baron Rivendare enters and leave combat.",
+          "notes": [],
+          "subjects": [],
+          "tags": [
+            "dungeons"
+          ]
+        },
+        {
+          "id": "2026-12-01-029",
+          "scope": "general",
+          "category": "Dungeons",
+          "class": null,
+          "spec": null,
+          "group": "Stratholme",
+          "text": "Loot from Jarien and Sothos is now granted to the party (was lootable by the player who opened the chest).",
+          "notes": [],
+          "subjects": [],
+          "tags": [
+            "dungeons"
+          ]
+        },
+        {
+          "id": "2026-12-01-030",
+          "scope": "general",
+          "category": "Enemies and NPCs",
+          "class": null,
+          "spec": null,
+          "group": null,
+          "text": "Damage done by all outdoor world enemies increased by 20%.",
+          "notes": [
+            "Developers’ notes: This goes along with the increase to player health noted above."
+          ],
+          "subjects": [],
+          "tags": [
+            "world"
+          ]
+        },
+        {
+          "id": "2026-12-01-031",
+          "scope": "general",
+          "category": "Enemies and NPCs",
+          "class": null,
+          "spec": null,
+          "group": null,
+          "text": "The Blackthorne's Ward buff that Blackthorne Cultists on the Summit of Eternity cast can no longer be purged by ordinary dispel effects and now correctly reduces damage taken.",
+          "notes": [],
+          "subjects": [
+            {
+              "name": "Blackthorne's Ward",
+              "type": "spell",
+              "kind": "spell",
+              "class": null,
+              "tree": null,
+              "icon": "ability_vehicle_shellshieldgenerator_green",
+              "source": "client",
+              "verified": true
+            }
+          ],
+          "tags": [
+            "world"
+          ]
+        },
+        {
+          "id": "2026-12-01-032",
+          "scope": "general",
+          "category": "Enemies and NPCs",
+          "class": null,
+          "spec": null,
+          "group": null,
+          "text": "Executor Asharell should no longer despawn immediately after being slain.",
+          "notes": [],
+          "subjects": [],
+          "tags": [
+            "world"
+          ]
+        },
+        {
+          "id": "2026-12-01-033",
+          "scope": "general",
+          "category": "Enemies and NPCs",
+          "class": null,
+          "spec": null,
+          "group": null,
+          "text": "Furze can no longer be engaged in combat.",
+          "notes": [
+            "Developers’ notes: This NPC has a quest for those who are Friendly with Timbermaw Hold."
+          ],
+          "subjects": [],
+          "tags": [
+            "quests",
+            "world"
+          ]
+        },
+        {
+          "id": "2026-12-01-034",
+          "scope": "general",
+          "category": "Items",
+          "class": null,
+          "spec": null,
+          "group": null,
+          "text": "The Magician's Cord purchased with Undermine Reals is now available to priests and warlocks.",
+          "notes": [],
+          "subjects": [
+            {
+              "name": "Magician's Cord",
+              "type": "item",
+              "kind": "item",
+              "class": "priest",
+              "tree": null,
+              "icon": "inv_belt_43a",
+              "source": "wowhead"
+            }
+          ],
+          "tags": [
+            "class:priest",
+            "class:warlock",
+            "items"
+          ]
+        },
+        {
+          "id": "2026-12-01-035",
+          "scope": "general",
+          "category": "Items",
+          "class": null,
+          "spec": null,
+          "group": null,
+          "text": "Don Rodrigo's Band is no longer class restricted.",
+          "notes": [],
+          "subjects": [
+            {
+              "name": "Don Rodrigo's Band",
+              "type": "item",
+              "kind": "item",
+              "class": null,
+              "tree": null,
+              "icon": "inv_jewelry_ring_34",
+              "source": "client",
+              "verified": true
+            }
+          ],
+          "tags": [
+            "items"
+          ]
+        },
+        {
+          "id": "2026-12-01-036",
+          "scope": "general",
+          "category": "Items",
+          "class": null,
+          "spec": null,
+          "group": null,
+          "text": "Don Julio's Band and Don Rodrigo's Band share a unique equip category, allowing players to only equip one of the two at a time.",
+          "notes": [],
+          "subjects": [
+            {
+              "name": "Don Julio's Band",
+              "type": "item",
+              "kind": "item",
+              "class": null,
+              "tree": null,
+              "icon": "inv_jewelry_ring_35",
+              "source": "client",
+              "verified": true
+            },
+            {
+              "name": "Don Rodrigo's Band",
+              "type": "item",
+              "kind": "item",
+              "class": null,
+              "tree": null,
+              "icon": "inv_jewelry_ring_34",
+              "source": "client",
+              "verified": true
+            }
+          ],
+          "tags": [
+            "items"
+          ]
+        },
+        {
+          "id": "2026-12-01-037",
+          "scope": "general",
+          "category": "Items",
+          "class": null,
+          "spec": null,
+          "group": null,
+          "text": "The Plated Armorfish no longer has its Armor multiplied by Bear Form and Dire Bear Form.",
+          "notes": [],
+          "subjects": [
+            {
+              "name": "Plated Armorfish",
+              "type": "item",
+              "kind": "item",
+              "class": null,
+              "tree": null,
+              "icon": "inv_misc_fish_04",
+              "source": "client",
+              "verified": true
+            },
+            {
+              "name": "Bear Form",
+              "type": "spell",
+              "kind": "ability",
+              "class": "druid",
+              "tree": "feral",
+              "icon": "ability_racial_bearform",
+              "source": "client",
+              "verified": true
+            },
+            {
+              "name": "Dire Bear Form",
+              "type": "spell",
+              "kind": "ability",
+              "class": "druid",
+              "tree": "feral",
+              "icon": "ability_racial_bearform",
+              "source": "client",
+              "verified": true
+            }
+          ],
+          "tags": [
+            "class:druid",
+            "items"
+          ]
+        },
+        {
+          "id": "2026-12-01-038",
+          "scope": "general",
+          "category": "Items",
+          "class": null,
+          "spec": null,
+          "group": null,
+          "text": "Fixed an issue where some Bleed effects on items like the Barman Shanker were incorrectly flagged to interact partially with the target's armor.",
+          "notes": [],
+          "subjects": [
+            {
+              "name": "Barman Shanker",
+              "type": "item",
+              "kind": "item",
+              "class": null,
+              "tree": null,
+              "icon": "inv_drink_10",
+              "source": "wowhead"
+            }
+          ],
+          "tags": [
+            "bugfix",
+            "items"
+          ]
+        },
+        {
+          "id": "2026-12-01-039",
+          "scope": "general",
+          "category": "Player versus Player",
+          "class": null,
+          "spec": null,
+          "group": null,
+          "text": "Stamina now provides 15 health per point (was 10 health per point) of Stamina above 20 points of Stamina.",
+          "notes": [],
+          "subjects": [],
+          "tags": [
+            "pvp"
+          ]
+        },
+        {
+          "id": "2026-12-01-040",
+          "scope": "general",
+          "category": "Player versus Player",
+          "class": null,
+          "spec": null,
+          "group": null,
+          "text": "Health granted by bandages, food, and healing potions (including rejuvenation and discolored potions) increased by 25%.",
+          "notes": [],
+          "subjects": [],
+          "tags": [
+            "pvp"
+          ]
+        },
+        {
+          "id": "2026-12-01-041",
+          "scope": "general",
+          "category": "Player versus Player",
+          "class": null,
+          "spec": null,
+          "group": null,
+          "text": "Mana gained from drinks increased by 25%.",
+          "notes": [
+            "Developers’ notes: The above are a part of a larger strategy to address PvP balance concerns, specifically the quick lethality of burst damage in many PvP situations. We will continue to closely monitor PvP, as we expect to make further changes to PvP balance."
+          ],
+          "subjects": [],
+          "tags": [
+            "pvp"
+          ]
+        },
+        {
+          "id": "2026-12-01-042",
+          "scope": "general",
+          "category": "Player versus Player",
+          "class": null,
+          "spec": null,
+          "group": "Mage",
+          "text": "Frigid Power is now categorized as Magic and can be dispelled.",
+          "notes": [],
+          "subjects": [
+            {
+              "name": "Frigid Power",
+              "type": "spell",
+              "kind": "spell",
+              "class": null,
+              "tree": null,
+              "icon": "ability_creature_cursed_05",
+              "source": "client",
+              "verified": true
+            }
+          ],
+          "tags": [
+            "pvp"
+          ]
+        },
+        {
+          "id": "2026-12-01-043",
+          "scope": "general",
+          "category": "Professions",
+          "class": null,
+          "spec": null,
+          "group": "Cooking",
+          "text": "Pincer Bites and Skywall Souffle now require Mild Spices to craft rather than Simple Flour.",
+          "notes": [],
+          "subjects": [
+            {
+              "name": "Pincer Bites",
+              "type": "item",
+              "kind": "item",
+              "class": null,
+              "tree": null,
+              "icon": "inv_misc_claw_deepcrab_purple",
+              "source": "client",
+              "verified": true
+            },
+            {
+              "name": "Skywall Souffle",
+              "type": "item",
+              "kind": "item",
+              "class": null,
+              "tree": null,
+              "icon": "inv_misc_food_cooked_fishcake",
+              "source": "client",
+              "verified": true
+            },
+            {
+              "name": "Mild Spices",
+              "type": "item",
+              "kind": "item",
+              "class": null,
+              "tree": null,
+              "icon": "inv_misc_food_wheat_02",
+              "source": "client",
+              "verified": true
+            },
+            {
+              "name": "Simple Flour",
+              "type": "item",
+              "kind": "item",
+              "class": null,
+              "tree": null,
+              "icon": "inv_misc_food_wheat_01",
+              "source": "client",
+              "verified": true
+            }
+          ],
+          "tags": [
+            "items",
+            "professions"
+          ]
+        },
+        {
+          "id": "2026-12-01-044",
+          "scope": "general",
+          "category": "Professions",
+          "class": null,
+          "spec": null,
+          "group": "Cooking",
+          "text": "Skywall Souffle now only requires one Small Egg to craft.",
+          "notes": [],
+          "subjects": [
+            {
+              "name": "Skywall Souffle",
+              "type": "item",
+              "kind": "item",
+              "class": null,
+              "tree": null,
+              "icon": "inv_misc_food_cooked_fishcake",
+              "source": "client",
+              "verified": true
+            },
+            {
+              "name": "Small Egg",
+              "type": "item",
+              "kind": "item",
+              "class": null,
+              "tree": null,
+              "icon": "inv_egg_01",
+              "source": "client",
+              "verified": true
+            }
+          ],
+          "tags": [
+            "items",
+            "professions"
+          ]
+        },
+        {
+          "id": "2026-12-01-045",
+          "scope": "general",
+          "category": "Professions",
+          "class": null,
+          "spec": null,
+          "group": "Engineering",
+          "text": "The patterns for SAF-T Tabs and SAF-T Copper Bomb have been corrected to require Linen Cloth (was incorrectly a Linen Cloak).",
+          "notes": [],
+          "subjects": [
+            {
+              "name": "SAF-T Tabs",
+              "type": "item",
+              "kind": "item",
+              "class": null,
+              "tree": null,
+              "icon": "inv_misc_punchcards_white",
+              "source": "client",
+              "verified": true
+            },
+            {
+              "name": "SAF-T Copper Bomb",
+              "type": "item",
+              "kind": "item",
+              "class": null,
+              "tree": null,
+              "icon": "inv_misc_bomb_09",
+              "source": "client",
+              "verified": true
+            },
+            {
+              "name": "Linen Cloth",
+              "type": "item",
+              "kind": "item",
+              "class": null,
+              "tree": null,
+              "icon": "inv_fabric_linen_01",
+              "source": "client",
+              "verified": true
+            }
+          ],
+          "tags": [
+            "items",
+            "professions"
+          ]
+        },
+        {
+          "id": "2026-12-01-046",
+          "scope": "general",
+          "category": "Races",
+          "class": null,
+          "spec": null,
+          "group": "Undead",
+          "text": "Touch of the Grave can no longer activate on targets affected by breakable crowd control or roots, such as Frost Nova.",
+          "notes": [],
+          "subjects": [
+            {
+              "name": "Touch of the Grave",
+              "type": "spell",
+              "kind": "spell",
+              "class": null,
+              "tree": null,
+              "icon": "spell_shadow_fingerofdeath",
+              "source": "client",
+              "verified": true
+            },
+            {
+              "name": "Frost Nova",
+              "type": "spell",
+              "kind": "ability",
+              "class": "mage",
+              "tree": "frost",
+              "icon": "spell_frost_frostnova",
+              "source": "client",
+              "verified": true
+            }
+          ],
+          "tags": [
+            "races"
+          ]
+        },
+        {
+          "id": "2026-12-01-047",
+          "scope": "general",
+          "category": "Quests",
+          "class": null,
+          "spec": null,
+          "group": null,
+          "text": "Tanaris - Fixed an issue where the Model 4711-FTZ Power Source would not clean up from bags after completing the quest \"Tanaris Field Sampling.\"",
+          "notes": [],
+          "subjects": [],
+          "tags": [
+            "bugfix",
+            "quests"
+          ]
+        },
+        {
+          "id": "2026-12-01-048",
+          "scope": "general",
+          "category": "Quests",
+          "class": null,
+          "spec": null,
+          "group": null,
+          "text": "Dustwallow Marsh - Fixed an issue where players could fail to spy on Jaina during the quest \"The Return of the King?\"",
+          "notes": [],
+          "subjects": [],
+          "tags": [
+            "bugfix",
+            "quests"
+          ]
+        }
+      ]
+    },
     {
       "date": "2026-11-25",
       "kind": "hotfix",
