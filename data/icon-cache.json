@@ -313,6 +313,13 @@
   "beasts": null,
   "been": null,
   "begin": null,
+  "benediction": {
+    "name": "Benediction",
+    "type": "spell",
+    "kind": "talent",
+    "class": "paladin",
+    "icon": "spell_frost_windwalkon"
+  },
   "benefits": null,
   "berard's bookshelf": null,
   "berard's journal": {
@@ -385,6 +392,7 @@
   "blackmaw and legashi": null,
   "blackmaw hold": null,
   "blackmaw hold and the drowned city": null,
+  "blackrock depths": null,
   "blackrock supplies": {
     "name": "Blackrock Supplies",
     "type": "item",
@@ -392,6 +400,7 @@
     "class": null,
     "icon": "inv_crate_02"
   },
+  "blackrock's dark horde": null,
   "blacksmithing": {
     "name": "Blacksmithing",
     "type": "spell",
@@ -1035,6 +1044,7 @@
   },
   "danitha morr": null,
   "danitha morr in bandarion keep": null,
+  "dark horde": null,
   "dark inspiration": {
     "name": "Dark Inspiration",
     "type": "spell",
@@ -1233,6 +1243,7 @@
     "class": "druid",
     "icon": "ability_racial_bearform"
   },
+  "dire maul tribute": null,
   "dirty deeds": {
     "name": "Dirty Deeds",
     "type": "spell",
@@ -1247,6 +1258,13 @@
   },
   "discipline: this": null,
   "discolored healing potions": null,
+  "discombobulator ray": {
+    "name": "Discombobulator Ray",
+    "type": "item",
+    "kind": "item",
+    "class": null,
+    "icon": "inv_misc_spyglass_02"
+  },
   "discord": null,
   "discord voice": null,
   "discussion forum": null,
@@ -1609,6 +1627,7 @@
     "class": "hunter",
     "icon": "ability_hunter_swiftstrike"
   },
+  "eye": null,
   "eye of the tempest": {
     "name": "Eye of the Tempest",
     "type": "item",
@@ -2006,6 +2025,8 @@
   "genesis: now": null,
   "genn fairweather": null,
   "get": null,
+  "get ready": null,
+  "get ready for raiding": null,
   "get to know the world of warcraft": null,
   "ghost wolf": {
     "name": "Ghost Wolf",
@@ -2774,6 +2795,7 @@
   "jay hartman": null,
   "jezap jinglesprocket": null,
   "jin'zil": null,
+  "joardee": null,
   "join": null,
   "join host countdown to classic": null,
   "join senior game designer josh greenfield": null,
@@ -3079,6 +3101,7 @@
   "magram village": null,
   "main": null,
   "main hand weapon": null,
+  "major mattingly": null,
   "malduko cloudcrush": null,
   "malediction": {
     "name": "Malediction",
@@ -3152,6 +3175,7 @@
   },
   "masters": null,
   "mathias shaw": null,
+  "maul tribute": null,
   "mausoleum trigger": null,
   "max": null,
   "maximum": null,
@@ -3692,6 +3716,13 @@
     "type": "spell",
     "icon": "spell_shadow_possession"
   },
+  "preparation": {
+    "name": "Preparation",
+    "type": "spell",
+    "kind": "talent",
+    "class": "rogue",
+    "icon": "spell_shadow_antishadow"
+  },
   "presence of mind": {
     "name": "Presence of Mind",
     "type": "spell",
@@ -3826,6 +3857,7 @@
     "class": null,
     "icon": "ability_mage_incantersabsorbtion"
   },
+  "ready for raiding": null,
   "reagent economy": {
     "name": "Reagent Economy",
     "type": "spell",
@@ -3922,6 +3954,7 @@
     "icon": "ability_druid_primalagression"
   },
   "rend and tear: moved": null,
+  "rend blackhand": null,
   "renew": {
     "name": "Renew",
     "type": "spell",
@@ -4118,6 +4151,7 @@
     "type": "spell",
     "icon": "ability_paladin_judgementblue"
   },
+  "sanctified judgements": null,
   "sap": {
     "name": "Sap",
     "type": "spell",
@@ -4673,6 +4707,7 @@
   },
   "stormwind": null,
   "stormwind cathedral": null,
+  "stormwind crier": null,
   "stratholme": null,
   "stratholme and eastern plaguelands": null,
   "strength of earth totem": {
@@ -4832,6 +4867,7 @@
   "target": null,
   "target action sides: swaps": null,
   "target modifier sides: swaps": null,
+  "tastyfish": null,
   "taurajo to thunder bluff": null,
   "tauren": null,
   "tauren warriors": null,

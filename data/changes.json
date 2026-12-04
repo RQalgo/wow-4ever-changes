@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-02T15:04:44Z",
+  "generatedAt": "2026-12-04T09:36:35Z",
   "source": {
     "title": "WoW: Forever Hotfixes",
     "url": "https://news.blizzard.com/en-us/article/24315281"
@@ -22,6 +22,327 @@
     }
   ],
   "days": [
+    {
+      "date": "2026-12-03",
+      "kind": "hotfix",
+      "title": null,
+      "sourceUrl": "https://news.blizzard.com/en-us/article/24315281",
+      "label": "December 3, 2026",
+      "changes": [
+        {
+          "id": "2026-12-03-001",
+          "scope": "class",
+          "category": "Classes",
+          "class": null,
+          "spec": null,
+          "group": null,
+          "text": "Fixed an issue where Dire Maul Tribute buffs were persisting through death.",
+          "notes": [],
+          "subjects": [],
+          "tags": [
+            "bugfix",
+            "dungeons"
+          ]
+        },
+        {
+          "id": "2026-12-03-002",
+          "scope": "class",
+          "category": "Classes",
+          "class": "paladin",
+          "spec": "retribution",
+          "group": null,
+          "text": "Fixed an issue where Eye for an Eye was dealing damage to the Paladin's current target, instead of the target that struck them.",
+          "notes": [],
+          "subjects": [],
+          "tags": [
+            "class:paladin",
+            "spec:paladin/retribution",
+            "bugfix"
+          ]
+        },
+        {
+          "id": "2026-12-03-003",
+          "scope": "class",
+          "category": "Classes",
+          "class": "paladin",
+          "spec": "retribution",
+          "group": null,
+          "text": "Fixed an issue where Eye for an Eye was dealing damage when the Paladin was critically healed by a Heal over Time effect.",
+          "notes": [],
+          "subjects": [
+            {
+              "name": "Heal",
+              "type": "spell",
+              "kind": "ability",
+              "class": "priest",
+              "tree": "holy",
+              "icon": "spell_holy_heal",
+              "source": "client",
+              "verified": true
+            }
+          ],
+          "tags": [
+            "class:paladin",
+            "class:priest",
+            "spec:paladin/retribution",
+            "bugfix"
+          ]
+        },
+        {
+          "id": "2026-12-03-004",
+          "scope": "class",
+          "category": "Classes",
+          "class": "paladin",
+          "spec": "retribution",
+          "group": null,
+          "text": "Fixed an issue where the Sanctified Judgements talent was restoring more Mana than intended when talented into Benediction.",
+          "notes": [],
+          "subjects": [
+            {
+              "name": "Benediction",
+              "type": "spell",
+              "kind": "talent",
+              "class": "paladin",
+              "tree": "retribution",
+              "icon": "spell_frost_windwalkon",
+              "source": "client",
+              "verified": true
+            }
+          ],
+          "tags": [
+            "class:paladin",
+            "spec:paladin/retribution",
+            "talent",
+            "bugfix"
+          ]
+        },
+        {
+          "id": "2026-12-03-005",
+          "scope": "class",
+          "category": "Classes",
+          "class": "rogue",
+          "spec": "assassination",
+          "group": null,
+          "text": "Fixed an issue where Relentless Strikes was being treated as if it were always 5/5.",
+          "notes": [],
+          "subjects": [
+            {
+              "name": "Relentless Strikes",
+              "type": "spell",
+              "kind": "talent",
+              "class": "rogue",
+              "tree": "assassination",
+              "icon": "ability_warrior_decisivestrike",
+              "source": "client",
+              "verified": true
+            }
+          ],
+          "tags": [
+            "class:rogue",
+            "spec:rogue/assassination",
+            "talent",
+            "bugfix"
+          ]
+        },
+        {
+          "id": "2026-12-03-006",
+          "scope": "class",
+          "category": "Classes",
+          "class": "rogue",
+          "spec": "subtlety",
+          "group": null,
+          "text": "Fixed an issue where Shank's cooldowns was not properly reset by Preparation.",
+          "notes": [],
+          "subjects": [
+            {
+              "name": "Shank",
+              "type": "spell",
+              "kind": "ability",
+              "class": "rogue",
+              "tree": "combat",
+              "icon": "ability_theblackarrow",
+              "source": "client",
+              "verified": true
+            },
+            {
+              "name": "Preparation",
+              "type": "spell",
+              "kind": "talent",
+              "class": "rogue",
+              "tree": "subtlety",
+              "icon": "spell_shadow_antishadow",
+              "source": "client",
+              "verified": true
+            }
+          ],
+          "tags": [
+            "class:rogue",
+            "spec:rogue/subtlety",
+            "talent",
+            "bugfix"
+          ]
+        },
+        {
+          "id": "2026-12-03-007",
+          "scope": "class",
+          "category": "Classes",
+          "class": "warlock",
+          "spec": "demonology",
+          "group": null,
+          "text": "Fixed an issue where Demonic Aegis was causing Demon Skin and Demon Armor to fall off when entering and exiting instances.",
+          "notes": [],
+          "subjects": [
+            {
+              "name": "Demonic Aegis",
+              "type": "spell",
+              "kind": "talent",
+              "class": "warlock",
+              "tree": "demonology",
+              "icon": "spell_shadow_ragingscream",
+              "source": "client",
+              "verified": true
+            },
+            {
+              "name": "Demon Skin",
+              "type": "spell",
+              "kind": "ability",
+              "class": "warlock",
+              "tree": "demonology",
+              "icon": "spell_shadow_ragingscream",
+              "source": "client",
+              "verified": true
+            },
+            {
+              "name": "Demon Armor",
+              "type": "spell",
+              "kind": "ability",
+              "class": "warlock",
+              "tree": "demonology",
+              "icon": "spell_shadow_ragingscream",
+              "source": "client",
+              "verified": true
+            }
+          ],
+          "tags": [
+            "class:warlock",
+            "spec:warlock/demonology",
+            "talent",
+            "bugfix",
+            "dungeons"
+          ]
+        },
+        {
+          "id": "2026-12-03-008",
+          "scope": "general",
+          "category": "Dungeons",
+          "class": null,
+          "spec": null,
+          "group": "Stratholme",
+          "text": "Baron Rivendare now opens the outer portcullis upon his death or reset.",
+          "notes": [],
+          "subjects": [],
+          "tags": [
+            "dungeons"
+          ]
+        },
+        {
+          "id": "2026-12-03-009",
+          "scope": "general",
+          "category": "Enemies and NPCs",
+          "class": null,
+          "spec": null,
+          "group": null,
+          "text": "Stormwind - A Stormwind Crier now informs players that great heroes of the Alliance have slain Rend Blackhand, cruel warchief of Blackrock's Dark Horde, as Major Mattingly prepares to deliver news about a certain black dragon's demise.",
+          "notes": [],
+          "subjects": [],
+          "tags": [
+            "world"
+          ]
+        },
+        {
+          "id": "2026-12-03-010",
+          "scope": "general",
+          "category": "Items",
+          "class": null,
+          "spec": null,
+          "group": null,
+          "text": "Fixed an issue where the Discombobulator Ray was not dismounting targets.",
+          "notes": [],
+          "subjects": [
+            {
+              "name": "Discombobulator Ray",
+              "type": "item",
+              "kind": "item",
+              "class": null,
+              "tree": null,
+              "icon": "inv_misc_spyglass_02",
+              "source": "client",
+              "verified": true
+            }
+          ],
+          "tags": [
+            "bugfix",
+            "items"
+          ]
+        },
+        {
+          "id": "2026-12-03-011",
+          "scope": "general",
+          "category": "Stranglethorn Fishing Extravaganza",
+          "class": null,
+          "spec": null,
+          "group": null,
+          "text": "Tastyfish schools now continue to spawn for the remainder of the event duration after all winners have been declared.",
+          "notes": [],
+          "subjects": [],
+          "tags": [
+            "events"
+          ]
+        },
+        {
+          "id": "2026-12-03-012",
+          "scope": "general",
+          "category": "Quests",
+          "class": null,
+          "spec": null,
+          "group": null,
+          "text": "\"A Crumpled-Up Note\" will no longer incorrectly drop for Horde players in Blackrock Depths.",
+          "notes": [],
+          "subjects": [],
+          "tags": [
+            "dungeons",
+            "quests"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2026-12-03",
+      "kind": "dev",
+      "title": null,
+      "sourceUrl": null,
+      "label": "December 3, 2026",
+      "changes": [
+        {
+          "id": "2026-12-03-d001",
+          "scope": "general",
+          "category": "Dev Posts",
+          "class": null,
+          "spec": null,
+          "group": null,
+          "text": "The WoW Forever Podcast: Episode 9 - Get Ready for Raiding ft. ‪@Joardee",
+          "notes": [],
+          "url": "https://us.forums.blizzard.com/en/wow/t/the-wow-forever-podcast-episode-9-get-ready-for-raiding-ft-%E2%80%AAjoardee/2437758/1",
+          "author": "Kaivax",
+          "authorTitle": "Community Manager",
+          "postNumber": 1,
+          "subjects": [],
+          "tags": [
+            "media"
+          ]
+        }
+      ]
+    },
     {
       "date": "2026-12-01",
       "kind": "hotfix",
