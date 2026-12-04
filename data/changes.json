@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04T09:36:35Z",
+  "generatedAt": "2026-12-04T20:41:48Z",
   "source": {
     "title": "WoW: Forever Hotfixes",
     "url": "https://news.blizzard.com/en-us/article/24315281"
@@ -22,6 +22,74 @@
     }
   ],
   "days": [
+    {
+      "date": "2026-12-04",
+      "kind": "dev",
+      "title": null,
+      "sourceUrl": null,
+      "label": "December 4, 2026",
+      "changes": [
+        {
+          "id": "2026-12-04-d001",
+          "scope": "general",
+          "category": "Dev Posts",
+          "class": null,
+          "spec": null,
+          "group": null,
+          "text": "Class Tuning Incoming – December 4, 7",
+          "notes": [
+            "Over the last couple of weeks, we’ve seen an increasing number of WoW: Forever players completing their leveling journey to 60. We’ve gotten a great deal of data about how the classes are faring, in addition to feedback directly from players that lines up with the data. We’ve come to the conclusion that a round of class tuning is in order."
+          ],
+          "url": "https://us.forums.blizzard.com/en/wow/t/class-tuning-incoming-%E2%80%93-december-4-7/2438971/1",
+          "author": "Kaivax",
+          "authorTitle": "Community Manager",
+          "postNumber": 1,
+          "subjects": [
+            {
+              "name": "Thick Hide",
+              "type": "spell",
+              "kind": "talent",
+              "class": "druid",
+              "tree": "feral",
+              "icon": "inv_misc_pelt_bear_03",
+              "source": "client",
+              "verified": true
+            },
+            {
+              "name": "Lacerate",
+              "type": "spell",
+              "kind": "talent",
+              "class": "druid",
+              "tree": "feral",
+              "icon": "ability_druid_lacerate",
+              "source": "client",
+              "verified": true
+            },
+            {
+              "name": "Maul",
+              "type": "spell",
+              "kind": "ability",
+              "class": "druid",
+              "tree": "feral",
+              "icon": "ability_druid_maul",
+              "source": "client",
+              "verified": true
+            }
+          ],
+          "tags": [
+            "class:druid",
+            "class:hunter",
+            "class:priest",
+            "class:rogue",
+            "class:shaman",
+            "spec:druid/feral",
+            "talent",
+            "pvp",
+            "ui"
+          ]
+        }
+      ]
+    },
     {
       "date": "2026-12-03",
       "kind": "hotfix",

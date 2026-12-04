@@ -1115,6 +1115,7 @@
     "class": null,
     "icon": "ability_creature_cursed_02"
   },
+  "december": null,
   "decrepit pylon protectors": null,
   "deep dives": null,
   "deep wounds": {
@@ -3175,6 +3176,13 @@
   },
   "masters": null,
   "mathias shaw": null,
+  "maul": {
+    "name": "Maul",
+    "type": "spell",
+    "kind": "ability",
+    "class": "druid",
+    "icon": "ability_druid_maul"
+  },
   "maul tribute": null,
   "mausoleum trigger": null,
   "max": null,
@@ -3351,6 +3359,7 @@
     "icon": "ability_druid_predatoryinstincts"
   },
   "natural instinct: moved": null,
+  "natural reaction dodge": null,
   "naturalist": {
     "name": "Naturalist",
     "type": "spell",
@@ -3850,6 +3859,7 @@
   "ray traced shadows": null,
   "razorfen downs": null,
   "rb": null,
+  "reaction dodge": null,
   "read leyline": {
     "name": "Read Leyline",
     "type": "spell",
