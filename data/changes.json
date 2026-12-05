@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04T20:41:48Z",
+  "generatedAt": "2026-12-05T02:51:38Z",
   "source": {
     "title": "WoW: Forever Hotfixes",
     "url": "https://news.blizzard.com/en-us/article/24315281"
@@ -22,6 +22,277 @@
     }
   ],
   "days": [
+    {
+      "date": "2026-12-04",
+      "kind": "hotfix",
+      "title": null,
+      "sourceUrl": "https://news.blizzard.com/en-us/article/24315281",
+      "label": "December 4, 2026",
+      "changes": [
+        {
+          "id": "2026-12-04-001",
+          "scope": "class",
+          "category": "Classes",
+          "class": "hunter",
+          "spec": null,
+          "group": null,
+          "text": "Developers’ notes: We’re reducing the damage done by all Hunter specs. This will also reduce their burst potential in PvP.",
+          "notes": [],
+          "subjects": [],
+          "tags": [
+            "class:hunter",
+            "pvp"
+          ]
+        },
+        {
+          "id": "2026-12-04-002",
+          "scope": "class",
+          "category": "Classes",
+          "class": "hunter",
+          "spec": null,
+          "group": null,
+          "text": "Strider Kick now shares a cooldown with Aimed Shot and Multi-Shot. The tooltip for these will be updated in a future hotfix.",
+          "notes": [],
+          "subjects": [
+            {
+              "name": "Strider Kick",
+              "type": "spell",
+              "kind": "talent",
+              "class": "hunter",
+              "tree": "survival",
+              "icon": "ability_hunter_pet_tallstrider",
+              "source": "client",
+              "verified": true
+            },
+            {
+              "name": "Aimed Shot",
+              "type": "spell",
+              "kind": "talent",
+              "class": "hunter",
+              "tree": "marksmanship",
+              "icon": "inv_spear_07",
+              "source": "client",
+              "verified": true
+            },
+            {
+              "name": "Multi-Shot",
+              "type": "spell",
+              "kind": "ability",
+              "class": "hunter",
+              "tree": "marksmanship",
+              "icon": "ability_upgrademoonglaive",
+              "source": "client",
+              "verified": true
+            }
+          ],
+          "tags": [
+            "class:hunter",
+            "spec:hunter/marksmanship",
+            "spec:hunter/survival",
+            "talent",
+            "ui"
+          ]
+        },
+        {
+          "id": "2026-12-04-003",
+          "scope": "class",
+          "category": "Classes",
+          "class": "hunter",
+          "spec": null,
+          "group": null,
+          "text": "Damage on all ranks of Arcane Shot reduced by approximately 30%.",
+          "notes": [],
+          "subjects": [
+            {
+              "name": "Arcane Shot",
+              "type": "spell",
+              "kind": "ability",
+              "class": "hunter",
+              "tree": "marksmanship",
+              "icon": "ability_impalingbolt",
+              "source": "client",
+              "verified": true
+            }
+          ],
+          "tags": [
+            "class:hunter"
+          ]
+        },
+        {
+          "id": "2026-12-04-004",
+          "scope": "class",
+          "category": "Classes",
+          "class": "hunter",
+          "spec": null,
+          "group": null,
+          "text": "Hunter’s Mark now grants 90 Ranged Attack Power at max rank (was 143), with lower ranks reduced proportionately.",
+          "notes": [],
+          "subjects": [
+            {
+              "name": "Hunter's Mark",
+              "type": "spell",
+              "kind": "ability",
+              "class": "hunter",
+              "tree": "marksmanship",
+              "icon": "ability_hunter_snipershot",
+              "source": "client",
+              "verified": true
+            }
+          ],
+          "tags": [
+            "class:hunter"
+          ]
+        },
+        {
+          "id": "2026-12-04-005",
+          "scope": "class",
+          "category": "Classes",
+          "class": "hunter",
+          "spec": null,
+          "group": null,
+          "text": "Trueshot Aura now grants 90 Ranged Attack Power at max rank (was 100), with lower ranks reduced proportionately.",
+          "notes": [],
+          "subjects": [
+            {
+              "name": "Trueshot Aura",
+              "type": "spell",
+              "kind": "talent",
+              "class": "hunter",
+              "tree": "marksmanship",
+              "icon": "ability_trueshot",
+              "source": "client",
+              "verified": true
+            }
+          ],
+          "tags": [
+            "class:hunter",
+            "spec:hunter/marksmanship",
+            "talent"
+          ]
+        },
+        {
+          "id": "2026-12-04-006",
+          "scope": "class",
+          "category": "Classes",
+          "class": "hunter",
+          "spec": null,
+          "group": null,
+          "text": "Lone Wolf now increases damage done while the Hunter has no pet by 15% (was 20%).",
+          "notes": [],
+          "subjects": [
+            {
+              "name": "Lone Wolf",
+              "type": "spell",
+              "kind": "talent",
+              "class": "hunter",
+              "tree": "marksmanship",
+              "icon": "ability_mount_whitedirewolf",
+              "source": "client",
+              "verified": true
+            }
+          ],
+          "tags": [
+            "class:hunter",
+            "spec:hunter/marksmanship",
+            "talent"
+          ]
+        },
+        {
+          "id": "2026-12-04-007",
+          "scope": "class",
+          "category": "Classes",
+          "class": "hunter",
+          "spec": null,
+          "group": null,
+          "text": "Volley now has a 30 second cooldown.",
+          "notes": [],
+          "subjects": [
+            {
+              "name": "Volley",
+              "type": "spell",
+              "kind": "ability",
+              "class": "hunter",
+              "tree": "marksmanship",
+              "icon": "ability_marksmanship",
+              "source": "client",
+              "verified": true
+            }
+          ],
+          "tags": [
+            "class:hunter"
+          ]
+        },
+        {
+          "id": "2026-12-04-008",
+          "scope": "class",
+          "category": "Classes",
+          "class": "hunter",
+          "spec": null,
+          "group": null,
+          "text": "Summon Hawk damage reduced by approximately 25%.",
+          "notes": [
+            "Developers’ notes: This change accounts for an unintended increase to pet damage that was part of a previous fix."
+          ],
+          "subjects": [
+            {
+              "name": "Summon Hawk",
+              "type": "spell",
+              "kind": "talent",
+              "class": "hunter",
+              "tree": "beast-mastery",
+              "icon": "ability_hunter_animalhandler",
+              "source": "client",
+              "verified": true
+            }
+          ],
+          "tags": [
+            "class:hunter",
+            "spec:hunter/beast-mastery",
+            "talent"
+          ]
+        },
+        {
+          "id": "2026-12-04-009",
+          "scope": "general",
+          "category": "Dungeons",
+          "class": null,
+          "spec": null,
+          "group": "Blackmaw Hold",
+          "text": "Elder Bloodmane's Purge spell can no longer remove player buffs.",
+          "notes": [],
+          "subjects": [],
+          "tags": [
+            "dungeons"
+          ]
+        },
+        {
+          "id": "2026-12-04-010",
+          "scope": "general",
+          "category": "Quests",
+          "class": null,
+          "spec": null,
+          "group": null,
+          "text": "Reginald Windsor is now immune to Sap and other similar effects during the quest \"The Great Masquerade.\"",
+          "notes": [],
+          "subjects": [
+            {
+              "name": "Sap",
+              "type": "spell",
+              "kind": "ability",
+              "class": "rogue",
+              "tree": "subtlety",
+              "icon": "ability_sap",
+              "source": "client",
+              "verified": true
+            }
+          ],
+          "tags": [
+            "class:rogue",
+            "quests"
+          ]
+        }
+      ]
+    },
     {
       "date": "2026-12-04",
       "kind": "dev",
@@ -86,6 +357,59 @@
             "talent",
             "pvp",
             "ui"
+          ]
+        },
+        {
+          "id": "2026-12-04-d002",
+          "scope": "general",
+          "category": "Dev Posts",
+          "class": null,
+          "spec": null,
+          "group": null,
+          "text": "Reply in “Class Tuning Incoming – December 4, 7”",
+          "notes": [
+            "Fixed the typo there. One of those changes is to Garrote."
+          ],
+          "url": "https://us.forums.blizzard.com/en/wow/t/class-tuning-incoming-%E2%80%93-december-4-7/2438971/537",
+          "author": "Kaivax",
+          "authorTitle": "Community Manager",
+          "postNumber": 537,
+          "subjects": [
+            {
+              "name": "Garrote",
+              "type": "spell",
+              "kind": "ability",
+              "class": "rogue",
+              "tree": "assassination",
+              "icon": "ability_rogue_garrote",
+              "source": "client",
+              "verified": true
+            }
+          ],
+          "tags": [
+            "class:rogue",
+            "other"
+          ]
+        },
+        {
+          "id": "2026-12-04-d003",
+          "scope": "general",
+          "category": "Dev Posts",
+          "class": null,
+          "spec": null,
+          "group": null,
+          "text": "Subscription Purchase Issue - December 4",
+          "notes": [
+            "A few hours ago, some players encountered an issue while attempting to purchase game time in World of Warcraft: Forever. The issue resulted in a very long delay between the completion of the purchase and the game time being applied to the account.",
+            "We have resolved the issue and have seen that players are no longer experiencing delays. We apologize for the inconvenience."
+          ],
+          "url": "https://us.forums.blizzard.com/en/wow/t/subscription-purchase-issue-december-4/2439601/1",
+          "author": "Kaivax",
+          "authorTitle": "Community Manager",
+          "postNumber": 1,
+          "subjects": [],
+          "tags": [
+            "systems"
           ]
         }
       ]
@@ -1652,12 +1976,21 @@
             {
               "name": "Improved Wrath",
               "type": "spell",
+              "kind": "spell",
+              "class": null,
+              "tree": null,
+              "icon": "spell_nature_starfall",
+              "source": "client",
+              "verified": false
+            },
+            {
+              "name": "Starlight Wrath",
+              "type": "spell",
               "kind": "talent",
               "class": "druid",
               "tree": "balance",
               "icon": "spell_nature_abolishmagic",
-              "source": "client",
-              "verified": true
+              "source": "client"
             },
             {
               "name": "Starfire",
@@ -1691,12 +2024,21 @@
             {
               "name": "Improved Moonfire",
               "type": "spell",
+              "kind": "spell",
+              "class": null,
+              "tree": null,
+              "icon": "spell_nature_starfall",
+              "source": "client",
+              "verified": true
+            },
+            {
+              "name": "Moon and Stars",
+              "type": "spell",
               "kind": "talent",
               "class": "druid",
               "tree": "balance",
               "icon": "spell_nature_starfall",
-              "source": "client",
-              "verified": true
+              "source": "client"
             },
             {
               "name": "Starfire",

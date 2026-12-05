@@ -510,6 +510,7 @@
     "class": null,
     "icon": "inv_jewelry_necklace_37"
   },
+  "bloodmane's purge": null,
   "bloodmaster's ring": {
     "name": "Bloodmaster's Ring",
     "type": "item",
@@ -1477,6 +1478,7 @@
     "type": "spell",
     "icon": "spell_shadow_ritualofsacrifice"
   },
+  "elder bloodmane's purge": null,
   "elemental alacrity": {
     "name": "Elemental Alacrity",
     "type": "spell",
@@ -3317,6 +3319,13 @@
   "moving": null,
   "mrrglrlrlrmgrr": null,
   "muculet rot": null,
+  "multi-shot": {
+    "name": "Multi-Shot",
+    "type": "spell",
+    "kind": "ability",
+    "class": "hunter",
+    "icon": "ability_upgrademoonglaive"
+  },
   "multiple": null,
   "murdaloc": null,
   "murder": {
@@ -3926,6 +3935,7 @@
   },
   "reflection: this": null,
   "reflexes: agility": null,
+  "reginald windsor": null,
   "regrowth": {
     "name": "Regrowth",
     "type": "spell",
