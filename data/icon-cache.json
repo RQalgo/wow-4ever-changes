@@ -365,6 +365,14 @@
   },
   "bite: base": null,
   "bite: replaces berserk": null,
+  "black dragonflight molt": {
+    "name": "Black Dragonflight Molt",
+    "type": "item",
+    "kind": "item",
+    "class": null,
+    "icon": "inv_misc_shadowegg"
+  },
+  "black drake": null,
   "black silk pack": {
     "name": "Black Silk Pack",
     "type": "item",
@@ -629,6 +637,7 @@
   },
   "burning crusade": null,
   "burning crusade-": null,
+  "buzzard gizzards": null,
   "cage door": null,
   "call of flame": {
     "name": "Call of Flame",
@@ -1082,6 +1091,13 @@
   "dawn": null,
   "dawn and dusk": null,
   "dead legacy talent": null,
+  "deadly poison": {
+    "name": "Deadly Poison",
+    "type": "spell",
+    "kind": "spell",
+    "class": "rogue",
+    "icon": "ability_rogue_dualweild"
+  },
   "deadly poison attack power": null,
   "deadmines": null,
   "deadwood key": {
@@ -1186,6 +1202,8 @@
     "class": "warlock",
     "icon": "spell_shadow_psychicscream"
   },
+  "demons": null,
+  "demons and beasts": null,
   "demoralizing roar": {
     "name": "Demoralizing Roar",
     "type": "spell",
@@ -1245,6 +1263,7 @@
     "class": "druid",
     "icon": "ability_racial_bearform"
   },
+  "dire maul": null,
   "dire maul tribute": null,
   "dirty deeds": {
     "name": "Dirty Deeds",
@@ -1363,6 +1382,13 @@
     "icon": "inv_jewelry_ring_34"
   },
   "doomguard xarkul": null,
+  "draconic infused emblem": {
+    "name": "Draconic Infused Emblem",
+    "type": "item",
+    "kind": "item",
+    "class": null,
+    "icon": "inv_jewelry_talisman_09"
+  },
   "dragonmaw orcs": null,
   "drain life": {
     "name": "Drain Life",
@@ -1739,6 +1765,7 @@
     "class": "mage",
     "icon": "ability_mage_wintersgrasp"
   },
+  "finishing move": null,
   "fire blast": {
     "name": "Fire Blast",
     "type": "spell",
@@ -1882,6 +1909,7 @@
   "forsaken": null,
   "forum right this way": null,
   "frame manager": null,
+  "frenzied black drake": null,
   "friday": null,
   "friend of the library": null,
   "friendly": null,
@@ -2748,6 +2776,13 @@
     "icon": "spell_arcane_mindmastery"
   },
   "inspect": null,
+  "instant poison": {
+    "name": "Instant Poison",
+    "type": "spell",
+    "kind": "spell",
+    "class": "rogue",
+    "icon": "ability_poisons"
+  },
   "instant poison attack power": null,
   "instantly": null,
   "instead": null,
@@ -3079,6 +3114,7 @@
     "class": null,
     "icon": "ability_thunderbolt"
   },
+  "maelstrom": null,
   "maelstrom weapon": {
     "name": "Maelstrom Weapon",
     "type": "spell",
@@ -3260,6 +3296,7 @@
   },
   "minor wizard oils": null,
   "miran": null,
+  "mishta": null,
   "miss": null,
   "missile barrage": {
     "name": "Missile Barrage",
@@ -3539,6 +3576,13 @@
     "icon": "ability_mount_jungletiger"
   },
   "pathfinding: this": null,
+  "pattern: cenarion herb bag": {
+    "name": "Pattern: Cenarion Herb Bag",
+    "type": "item",
+    "kind": "item",
+    "class": null,
+    "icon": "inv_scroll_03"
+  },
   "pattern: centaur hoofwarmers": {
     "name": "Pattern: Centaur Hoofwarmers",
     "type": "item",
@@ -3644,6 +3688,7 @@
     "class": null,
     "icon": "spell_nature_acid_01"
   },
+  "poisoned": null,
   "poisons": {
     "name": "Poisons",
     "type": "spell",
@@ -3662,6 +3707,20 @@
   "poor copper vein": null,
   "portal room": null,
   "potion": null,
+  "potion of beast slaying": {
+    "name": "Potion of Beast Slaying",
+    "type": "item",
+    "kind": "item",
+    "class": null,
+    "icon": "inv_alchemy_80_potion02yellow"
+  },
+  "potion of demon slaying": {
+    "name": "Potion of Demon Slaying",
+    "type": "item",
+    "kind": "item",
+    "class": null,
+    "icon": "inv_potion_27"
+  },
   "pouch of violet dust": {
     "name": "Pouch of Violet Dust",
     "type": "item",
@@ -4050,6 +4109,13 @@
     "name": "Reverence",
     "type": "spell",
     "icon": "spell_holy_divineillumination"
+  },
+  "revive": {
+    "name": "Revive",
+    "type": "spell",
+    "kind": "ability",
+    "class": "druid",
+    "icon": "ability_druid_lunarguidance"
   },
   "revoke": null,
   "ride": null,
@@ -5100,6 +5166,7 @@
     "class": "shaman",
     "icon": "spell_fire_sealoffire"
   },
+  "tribute": null,
   "troggs in the loch": null,
   "trueshot aura": {
     "name": "Trueshot Aura",
@@ -5398,6 +5465,13 @@
   },
   "whispering wood": null,
   "white": null,
+  "whitemane's chapeau": {
+    "name": "Whitemane's Chapeau",
+    "type": "item",
+    "kind": "item",
+    "class": null,
+    "icon": "inv_helmet_12"
+  },
   "whiteout staff": {
     "name": "Whiteout Staff",
     "type": "item",

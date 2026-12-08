@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-05T02:51:38Z",
+  "generatedAt": "2026-12-08T04:15:40Z",
   "source": {
     "title": "WoW: Forever Hotfixes",
     "url": "https://news.blizzard.com/en-us/article/24315281"
@@ -22,6 +22,1090 @@
     }
   ],
   "days": [
+    {
+      "date": "2026-12-07",
+      "kind": "hotfix",
+      "title": null,
+      "sourceUrl": "https://news.blizzard.com/en-us/article/24315281",
+      "label": "December 7, 2026",
+      "changes": [
+        {
+          "id": "2026-12-07-001",
+          "scope": "class",
+          "category": "Classes",
+          "class": null,
+          "spec": null,
+          "group": null,
+          "text": "Fixed an issue where some Priest and Hunter talents from the early development of Forever were unintentionally accessible. Talent points spent on these talents have been refunded.",
+          "notes": [
+            "Developers’ notes: Over the last couple of weeks, we’ve seen an increasing number of WoW: Forever players completing their leveling journey to 60. We’ve gotten a great deal of data about how the classes are faring, in addition to feedback directly from players that lines up with the data. We’ve come to the conclusion that a round of class tuning is in order, to bring those that are under- and over-performing closer together. Previously posted Hunter changes went live last week, and the remainder of these changes went live thereafter, detailed below."
+          ],
+          "subjects": [],
+          "tags": [
+            "class:hunter",
+            "class:priest",
+            "talent",
+            "bugfix"
+          ]
+        },
+        {
+          "id": "2026-12-07-002",
+          "scope": "class",
+          "category": "Classes",
+          "class": "druid",
+          "spec": null,
+          "group": null,
+          "text": "Natural Reaction Dodge bonus increased to 2/4/6/8/10% (was 1/2/3/4/5%).",
+          "notes": [],
+          "subjects": [],
+          "tags": [
+            "class:druid"
+          ]
+        },
+        {
+          "id": "2026-12-07-003",
+          "scope": "class",
+          "category": "Classes",
+          "class": "druid",
+          "spec": null,
+          "group": null,
+          "text": "Thick Hide armor per level increased to 1/2/3 (was 0.66/1.33/2).",
+          "notes": [],
+          "subjects": [
+            {
+              "name": "Thick Hide",
+              "type": "spell",
+              "kind": "talent",
+              "class": "druid",
+              "tree": "feral",
+              "icon": "inv_misc_pelt_bear_03",
+              "source": "client",
+              "verified": true
+            }
+          ],
+          "tags": [
+            "class:druid",
+            "spec:druid/feral",
+            "talent"
+          ]
+        },
+        {
+          "id": "2026-12-07-004",
+          "scope": "class",
+          "category": "Classes",
+          "class": "druid",
+          "spec": null,
+          "group": null,
+          "text": "Lacerate weapon damage per stack increased to 20% (was 10%).",
+          "notes": [],
+          "subjects": [
+            {
+              "name": "Lacerate",
+              "type": "spell",
+              "kind": "talent",
+              "class": "druid",
+              "tree": "feral",
+              "icon": "ability_druid_lacerate",
+              "source": "client",
+              "verified": true
+            }
+          ],
+          "tags": [
+            "class:druid",
+            "spec:druid/feral",
+            "talent"
+          ]
+        },
+        {
+          "id": "2026-12-07-005",
+          "scope": "class",
+          "category": "Classes",
+          "class": "druid",
+          "spec": null,
+          "group": null,
+          "text": "Maul threat generated is now on a multiplier of 1.2 (was 1.75).",
+          "notes": [],
+          "subjects": [
+            {
+              "name": "Maul",
+              "type": "spell",
+              "kind": "ability",
+              "class": "druid",
+              "tree": "feral",
+              "icon": "ability_druid_maul",
+              "source": "client",
+              "verified": true
+            }
+          ],
+          "tags": [
+            "class:druid"
+          ]
+        },
+        {
+          "id": "2026-12-07-006",
+          "scope": "class",
+          "category": "Classes",
+          "class": "druid",
+          "spec": null,
+          "group": null,
+          "text": "Lacerate weapon damage threat generated is now on a multiplier of 1.5 (was 3.33).",
+          "notes": [],
+          "subjects": [
+            {
+              "name": "Lacerate",
+              "type": "spell",
+              "kind": "talent",
+              "class": "druid",
+              "tree": "feral",
+              "icon": "ability_druid_lacerate",
+              "source": "client",
+              "verified": true
+            }
+          ],
+          "tags": [
+            "class:druid",
+            "spec:druid/feral",
+            "talent"
+          ]
+        },
+        {
+          "id": "2026-12-07-007",
+          "scope": "class",
+          "category": "Classes",
+          "class": "druid",
+          "spec": null,
+          "group": null,
+          "text": "Lacerate damage-over-time threat generated is now on a multiplier of 2.3 (was 3.33).",
+          "notes": [],
+          "subjects": [
+            {
+              "name": "Lacerate",
+              "type": "spell",
+              "kind": "talent",
+              "class": "druid",
+              "tree": "feral",
+              "icon": "ability_druid_lacerate",
+              "source": "client",
+              "verified": true
+            }
+          ],
+          "tags": [
+            "class:druid",
+            "spec:druid/feral",
+            "talent"
+          ]
+        },
+        {
+          "id": "2026-12-07-008",
+          "scope": "class",
+          "category": "Classes",
+          "class": "druid",
+          "spec": null,
+          "group": null,
+          "text": "Primal Bite threat generated is now on a multiplier of 2.1 (was 3).",
+          "notes": [],
+          "subjects": [
+            {
+              "name": "Primal Bite",
+              "type": "spell",
+              "kind": "talent",
+              "class": "druid",
+              "tree": "feral",
+              "icon": "ability_racial_cannibalize",
+              "source": "client",
+              "verified": true
+            }
+          ],
+          "tags": [
+            "class:druid",
+            "spec:druid/feral",
+            "talent"
+          ]
+        },
+        {
+          "id": "2026-12-07-009",
+          "scope": "class",
+          "category": "Classes",
+          "class": "paladin",
+          "spec": null,
+          "group": null,
+          "text": "Righteous Fury bonus to all threat generated increased to 80% (was 33%).",
+          "notes": [],
+          "subjects": [
+            {
+              "name": "Righteous Fury",
+              "type": "spell",
+              "kind": "ability",
+              "class": "paladin",
+              "tree": "protection",
+              "icon": "spell_holy_sealoffury",
+              "source": "client",
+              "verified": true
+            }
+          ],
+          "tags": [
+            "class:paladin"
+          ]
+        },
+        {
+          "id": "2026-12-07-010",
+          "scope": "class",
+          "category": "Classes",
+          "class": "paladin",
+          "spec": null,
+          "group": null,
+          "text": "Damage from Seal of Fury, Judgement of Fury, and Holy Shield reduced by approximately 18%.",
+          "notes": [],
+          "subjects": [
+            {
+              "name": "Seal of Fury",
+              "type": "spell",
+              "kind": "ability",
+              "class": "paladin",
+              "tree": "protection",
+              "icon": "spell_holy_retributionaura",
+              "source": "client",
+              "verified": true
+            },
+            {
+              "name": "Judgement of Fury",
+              "type": "spell",
+              "kind": "ability",
+              "class": "paladin",
+              "tree": "protection",
+              "icon": "spell_holy_retributionaura",
+              "source": "client",
+              "verified": true
+            },
+            {
+              "name": "Holy Shield",
+              "type": "spell",
+              "kind": "talent",
+              "class": "paladin",
+              "tree": "protection",
+              "icon": "spell_holy_blessingofprotection",
+              "source": "client",
+              "verified": true
+            }
+          ],
+          "tags": [
+            "class:paladin",
+            "spec:paladin/protection",
+            "talent"
+          ]
+        },
+        {
+          "id": "2026-12-07-011",
+          "scope": "class",
+          "category": "Classes",
+          "class": "paladin",
+          "spec": null,
+          "group": null,
+          "text": "Seal of Fury will now convert 100% of the damage it deals into an absorb (was 50%).",
+          "notes": [],
+          "subjects": [
+            {
+              "name": "Seal of Fury",
+              "type": "spell",
+              "kind": "ability",
+              "class": "paladin",
+              "tree": "protection",
+              "icon": "spell_holy_retributionaura",
+              "source": "client",
+              "verified": true
+            }
+          ],
+          "tags": [
+            "class:paladin"
+          ]
+        },
+        {
+          "id": "2026-12-07-012",
+          "scope": "class",
+          "category": "Classes",
+          "class": "paladin",
+          "spec": null,
+          "group": null,
+          "text": "Improved Righteous Fury now reduces damage taken while Righteous Fury is active by 4/8/12% (was 3/6/9%).",
+          "notes": [],
+          "subjects": [
+            {
+              "name": "Improved Righteous Fury",
+              "type": "spell",
+              "kind": "talent",
+              "class": "paladin",
+              "tree": "protection",
+              "icon": "spell_holy_sealoffury",
+              "source": "client",
+              "verified": true
+            },
+            {
+              "name": "Righteous Fury",
+              "type": "spell",
+              "kind": "ability",
+              "class": "paladin",
+              "tree": "protection",
+              "icon": "spell_holy_sealoffury",
+              "source": "client",
+              "verified": true
+            }
+          ],
+          "tags": [
+            "class:paladin",
+            "spec:paladin/protection",
+            "talent"
+          ]
+        },
+        {
+          "id": "2026-12-07-013",
+          "scope": "class",
+          "category": "Classes",
+          "class": "paladin",
+          "spec": "holy",
+          "group": null,
+          "text": "Holy Shock base healing value before modifiers increased by 20%.",
+          "notes": [],
+          "subjects": [
+            {
+              "name": "Holy Shock",
+              "type": "spell",
+              "kind": "talent",
+              "class": "paladin",
+              "tree": "holy",
+              "icon": "spell_holy_searinglight",
+              "source": "client",
+              "verified": true
+            }
+          ],
+          "tags": [
+            "class:paladin",
+            "spec:paladin/holy",
+            "talent"
+          ]
+        },
+        {
+          "id": "2026-12-07-014",
+          "scope": "class",
+          "category": "Classes",
+          "class": "paladin",
+          "spec": "holy",
+          "group": null,
+          "text": "Oath of Light’s benefits increased by approximately 50%.",
+          "notes": [],
+          "subjects": [
+            {
+              "name": "Oath of Light",
+              "type": "spell",
+              "kind": "talent",
+              "class": "paladin",
+              "tree": "holy",
+              "icon": "spell_holy_greaterblessingoflight",
+              "source": "client",
+              "verified": true
+            }
+          ],
+          "tags": [
+            "class:paladin",
+            "spec:paladin/holy",
+            "talent"
+          ]
+        },
+        {
+          "id": "2026-12-07-015",
+          "scope": "class",
+          "category": "Classes",
+          "class": "priest",
+          "spec": "shadow",
+          "group": null,
+          "text": "Shadow Weaving now increases the Priest’s Shadow damage by 3% per stack (was 2% per stack).",
+          "notes": [],
+          "subjects": [
+            {
+              "name": "Shadow Weaving",
+              "type": "spell",
+              "kind": "talent",
+              "class": "priest",
+              "tree": "shadow",
+              "icon": "spell_shadow_blackplague",
+              "source": "client",
+              "verified": true
+            }
+          ],
+          "tags": [
+            "class:priest",
+            "spec:priest/shadow",
+            "talent"
+          ]
+        },
+        {
+          "id": "2026-12-07-016",
+          "scope": "class",
+          "category": "Classes",
+          "class": "priest",
+          "spec": "shadow",
+          "group": null,
+          "text": "Improved Mind Flay now increases Mind Flay damage per subsequent tick by 18/25% (was 10/20%).",
+          "notes": [],
+          "subjects": [
+            {
+              "name": "Improved Mind Flay",
+              "type": "spell",
+              "kind": "talent",
+              "class": "priest",
+              "tree": "shadow",
+              "icon": "spell_shadow_soulleech_2",
+              "source": "client",
+              "verified": true
+            },
+            {
+              "name": "Mind Flay",
+              "type": "spell",
+              "kind": "talent",
+              "class": "priest",
+              "tree": "shadow",
+              "icon": "spell_shadow_siphonmana",
+              "source": "client",
+              "verified": true
+            }
+          ],
+          "tags": [
+            "class:priest",
+            "spec:priest/shadow",
+            "talent"
+          ]
+        },
+        {
+          "id": "2026-12-07-017",
+          "scope": "class",
+          "category": "Classes",
+          "class": "rogue",
+          "spec": null,
+          "group": null,
+          "text": "Eviscerate damage increased by 11%.",
+          "notes": [],
+          "subjects": [
+            {
+              "name": "Eviscerate",
+              "type": "spell",
+              "kind": "ability",
+              "class": "rogue",
+              "tree": "assassination",
+              "icon": "ability_rogue_eviscerate",
+              "source": "client",
+              "verified": true
+            }
+          ],
+          "tags": [
+            "class:rogue"
+          ]
+        },
+        {
+          "id": "2026-12-07-018",
+          "scope": "class",
+          "category": "Classes",
+          "class": "rogue",
+          "spec": null,
+          "group": null,
+          "text": "Deadly Poison damage increased by 35%.",
+          "notes": [],
+          "subjects": [
+            {
+              "name": "Deadly Poison",
+              "type": "spell",
+              "kind": "spell",
+              "class": null,
+              "tree": null,
+              "icon": "ability_rogue_dualweild",
+              "source": "client",
+              "verified": true
+            }
+          ],
+          "tags": [
+            "class:rogue"
+          ]
+        },
+        {
+          "id": "2026-12-07-019",
+          "scope": "class",
+          "category": "Classes",
+          "class": "rogue",
+          "spec": null,
+          "group": null,
+          "text": "Instant Poison damage increased by 20%.",
+          "notes": [],
+          "subjects": [
+            {
+              "name": "Instant Poison",
+              "type": "spell",
+              "kind": "spell",
+              "class": null,
+              "tree": null,
+              "icon": "ability_poisons",
+              "source": "client",
+              "verified": true
+            }
+          ],
+          "tags": [
+            "class:rogue"
+          ]
+        },
+        {
+          "id": "2026-12-07-020",
+          "scope": "class",
+          "category": "Classes",
+          "class": "rogue",
+          "spec": null,
+          "group": null,
+          "text": "Garrote damage increased by 18%.",
+          "notes": [],
+          "subjects": [
+            {
+              "name": "Garrote",
+              "type": "spell",
+              "kind": "ability",
+              "class": "rogue",
+              "tree": "assassination",
+              "icon": "ability_rogue_garrote",
+              "source": "client",
+              "verified": true
+            }
+          ],
+          "tags": [
+            "class:rogue"
+          ]
+        },
+        {
+          "id": "2026-12-07-021",
+          "scope": "class",
+          "category": "Classes",
+          "class": "rogue",
+          "spec": null,
+          "group": null,
+          "text": "Rupture damage increased by 18%.",
+          "notes": [],
+          "subjects": [
+            {
+              "name": "Rupture",
+              "type": "spell",
+              "kind": "ability",
+              "class": "rogue",
+              "tree": "assassination",
+              "icon": "ability_rogue_rupture",
+              "source": "client",
+              "verified": true
+            }
+          ],
+          "tags": [
+            "class:rogue"
+          ]
+        },
+        {
+          "id": "2026-12-07-022",
+          "scope": "class",
+          "category": "Classes",
+          "class": "rogue",
+          "spec": "assassination",
+          "group": null,
+          "text": "Mutilate damage increased to 100% weapon damage (was 90%) and now deals 50% increased damage to Poisoned targets (was 20%).",
+          "notes": [],
+          "subjects": [
+            {
+              "name": "Mutilate",
+              "type": "spell",
+              "kind": "talent",
+              "class": "rogue",
+              "tree": "assassination",
+              "icon": "ability_rogue_deadlybrew",
+              "source": "client",
+              "verified": true
+            }
+          ],
+          "tags": [
+            "class:rogue",
+            "spec:rogue/assassination",
+            "talent"
+          ]
+        },
+        {
+          "id": "2026-12-07-023",
+          "scope": "class",
+          "category": "Classes",
+          "class": "rogue",
+          "spec": "assassination",
+          "group": "Combat",
+          "text": "Aggression now increases Eviscerate and Sinister Strike damage by 10/20/30% (was 5/10/15%).",
+          "notes": [],
+          "subjects": [
+            {
+              "name": "Aggression",
+              "type": "spell",
+              "kind": "talent",
+              "class": "rogue",
+              "tree": "combat",
+              "icon": "ability_racial_avatar",
+              "source": "client",
+              "verified": true
+            },
+            {
+              "name": "Eviscerate",
+              "type": "spell",
+              "kind": "ability",
+              "class": "rogue",
+              "tree": "assassination",
+              "icon": "ability_rogue_eviscerate",
+              "source": "client",
+              "verified": true
+            },
+            {
+              "name": "Sinister Strike",
+              "type": "spell",
+              "kind": "ability",
+              "class": "rogue",
+              "tree": "combat",
+              "icon": "spell_shadow_ritualofsacrifice",
+              "source": "client",
+              "verified": true
+            }
+          ],
+          "tags": [
+            "class:rogue",
+            "spec:rogue/assassination",
+            "spec:rogue/combat",
+            "talent"
+          ]
+        },
+        {
+          "id": "2026-12-07-024",
+          "scope": "class",
+          "category": "Classes",
+          "class": "rogue",
+          "spec": "subtlety",
+          "group": null,
+          "text": "Hemorrhage now deals 145% weapon damage (was 100%), increased to 210% with a dagger equipped (was 145%), and increases Rupture and Garrote damage done by the Rogue by 40% (was 15%).",
+          "notes": [],
+          "subjects": [
+            {
+              "name": "Hemorrhage",
+              "type": "spell",
+              "kind": "talent",
+              "class": "rogue",
+              "tree": "subtlety",
+              "icon": "spell_shadow_lifedrain",
+              "source": "client",
+              "verified": true
+            },
+            {
+              "name": "Rupture",
+              "type": "spell",
+              "kind": "ability",
+              "class": "rogue",
+              "tree": "assassination",
+              "icon": "ability_rogue_rupture",
+              "source": "client",
+              "verified": true
+            },
+            {
+              "name": "Garrote",
+              "type": "spell",
+              "kind": "ability",
+              "class": "rogue",
+              "tree": "assassination",
+              "icon": "ability_rogue_garrote",
+              "source": "client",
+              "verified": true
+            }
+          ],
+          "tags": [
+            "class:rogue",
+            "spec:rogue/subtlety",
+            "talent"
+          ]
+        },
+        {
+          "id": "2026-12-07-025",
+          "scope": "class",
+          "category": "Classes",
+          "class": "rogue",
+          "spec": "subtlety",
+          "group": null,
+          "text": "Boot Knife now also decreases the cost of your next Finishing Move by 10 Energy when it triggers.",
+          "notes": [],
+          "subjects": [
+            {
+              "name": "Boot Knife",
+              "type": "spell",
+              "kind": "talent",
+              "class": "rogue",
+              "tree": "subtlety",
+              "icon": "inv_sword_32",
+              "source": "client",
+              "verified": true
+            }
+          ],
+          "tags": [
+            "class:rogue",
+            "spec:rogue/subtlety",
+            "talent"
+          ]
+        },
+        {
+          "id": "2026-12-07-026",
+          "scope": "class",
+          "category": "Classes",
+          "class": "rogue",
+          "spec": "subtlety",
+          "group": null,
+          "text": "Death Mark’s cap on stored damage has been increased by 50%.",
+          "notes": [],
+          "subjects": [
+            {
+              "name": "Death Mark",
+              "type": "spell",
+              "kind": "talent",
+              "class": "rogue",
+              "tree": "subtlety",
+              "icon": "ability_creature_cursed_02",
+              "source": "client",
+              "verified": true
+            }
+          ],
+          "tags": [
+            "class:rogue",
+            "spec:rogue/subtlety",
+            "talent"
+          ]
+        },
+        {
+          "id": "2026-12-07-027",
+          "scope": "class",
+          "category": "Classes",
+          "class": "shaman",
+          "spec": "elemental",
+          "group": null,
+          "text": "Call of Thunder talent now also reduces the mana cost of Lightning Bolt and Chain Lightning by 50%.",
+          "notes": [],
+          "subjects": [
+            {
+              "name": "Call of Thunder",
+              "type": "spell",
+              "kind": "talent",
+              "class": "shaman",
+              "tree": "elemental",
+              "icon": "spell_nature_callstorm",
+              "source": "client",
+              "verified": true
+            },
+            {
+              "name": "Lightning Bolt",
+              "type": "spell",
+              "kind": "ability",
+              "class": "shaman",
+              "tree": null,
+              "icon": "spell_nature_lightning",
+              "source": "client",
+              "verified": true
+            },
+            {
+              "name": "Chain Lightning",
+              "type": "spell",
+              "kind": "ability",
+              "class": "shaman",
+              "tree": null,
+              "icon": "spell_nature_chainlightning",
+              "source": "client",
+              "verified": true
+            }
+          ],
+          "tags": [
+            "class:shaman",
+            "spec:shaman/elemental",
+            "talent"
+          ]
+        },
+        {
+          "id": "2026-12-07-028",
+          "scope": "class",
+          "category": "Classes",
+          "class": "shaman",
+          "spec": "elemental",
+          "group": null,
+          "text": "Lightning Mastery cooldown reduced to 2 minutes (was 3 minutes).",
+          "notes": [],
+          "subjects": [
+            {
+              "name": "Lightning Mastery",
+              "type": "spell",
+              "kind": "talent",
+              "class": "shaman",
+              "tree": "elemental",
+              "icon": "spell_nature_unrelentingstorm",
+              "source": "client",
+              "verified": true
+            }
+          ],
+          "tags": [
+            "class:shaman",
+            "spec:shaman/elemental",
+            "talent"
+          ]
+        },
+        {
+          "id": "2026-12-07-029",
+          "scope": "class",
+          "category": "Classes",
+          "class": "shaman",
+          "spec": "enhancement",
+          "group": null,
+          "text": "Maelstrom Weapon now also increases Spell Hit chance by 1/3/5/7/9% and increases damage done by Lightning Bolt per stack of Maelstrom by 3/6/9/12/15%.",
+          "notes": [],
+          "subjects": [
+            {
+              "name": "Maelstrom Weapon",
+              "type": "spell",
+              "kind": "talent",
+              "class": "shaman",
+              "tree": "enhancement",
+              "icon": "spell_shaman_maelstromweapon",
+              "source": "client",
+              "verified": true
+            },
+            {
+              "name": "Lightning Bolt",
+              "type": "spell",
+              "kind": "ability",
+              "class": "shaman",
+              "tree": null,
+              "icon": "spell_nature_lightning",
+              "source": "client",
+              "verified": true
+            }
+          ],
+          "tags": [
+            "class:shaman",
+            "spec:shaman/enhancement",
+            "talent"
+          ]
+        },
+        {
+          "id": "2026-12-07-030",
+          "scope": "class",
+          "category": "Classes",
+          "class": null,
+          "spec": null,
+          "group": null,
+          "text": "Developers’ notes: We anticipate doing additional tuning in the future as more players hit 60 and begin to obtain stronger gear from various sources. We will let you know when those changes are coming.",
+          "notes": [],
+          "subjects": [],
+          "tags": [
+            "other"
+          ]
+        },
+        {
+          "id": "2026-12-07-031",
+          "scope": "general",
+          "category": "Dungeons",
+          "class": null,
+          "spec": null,
+          "group": null,
+          "text": "Bind-on-Pickup rewards from encounters are now restricted to players that were present when the boss was defeated. This includes the Tribute chest at the end of Dire Maul.",
+          "notes": [],
+          "subjects": [],
+          "tags": [
+            "dungeons"
+          ]
+        },
+        {
+          "id": "2026-12-07-032",
+          "scope": "general",
+          "category": "Items",
+          "class": null,
+          "spec": null,
+          "group": null,
+          "text": "Fixed an issue where Potion of Demon Slaying and Potion of Beast Slaying weren't granting Ranged Attack Power against Demons and Beasts respectively.",
+          "notes": [],
+          "subjects": [
+            {
+              "name": "Potion of Demon Slaying",
+              "type": "item",
+              "kind": "item",
+              "class": null,
+              "tree": null,
+              "icon": "inv_potion_27",
+              "source": "client",
+              "verified": true
+            },
+            {
+              "name": "Potion of Beast Slaying",
+              "type": "item",
+              "kind": "item",
+              "class": null,
+              "tree": null,
+              "icon": "inv_alchemy_80_potion02yellow",
+              "source": "client",
+              "verified": true
+            }
+          ],
+          "tags": [
+            "bugfix",
+            "items"
+          ]
+        },
+        {
+          "id": "2026-12-07-033",
+          "scope": "general",
+          "category": "Items",
+          "class": null,
+          "spec": null,
+          "group": null,
+          "text": "Fixed an issue where some items were not displaying the expertise they were granting the player (e.g. the 5-piece bonus on the Deathbone set). This was a visual bug that has now been fixed.",
+          "notes": [],
+          "subjects": [],
+          "tags": [
+            "bugfix",
+            "items"
+          ]
+        },
+        {
+          "id": "2026-12-07-034",
+          "scope": "general",
+          "category": "Items",
+          "class": null,
+          "spec": null,
+          "group": null,
+          "text": "Draconic Infused Emblem no longer activates off of every Soul Link damage transfer if the damage transfer is 0.",
+          "notes": [],
+          "subjects": [
+            {
+              "name": "Draconic Infused Emblem",
+              "type": "item",
+              "kind": "item",
+              "class": null,
+              "tree": null,
+              "icon": "inv_jewelry_talisman_09",
+              "source": "wowhead"
+            },
+            {
+              "name": "Soul Link",
+              "type": "spell",
+              "kind": "talent",
+              "class": "warlock",
+              "tree": "demonology",
+              "icon": "spell_shadow_gathershadows",
+              "source": "client",
+              "verified": true
+            }
+          ],
+          "tags": [
+            "class:warlock",
+            "spec:warlock/demonology",
+            "talent",
+            "items"
+          ]
+        },
+        {
+          "id": "2026-12-07-035",
+          "scope": "general",
+          "category": "Items",
+          "class": null,
+          "spec": null,
+          "group": null,
+          "text": "Whitemane's Chapeau now correctly reduces the casting time of the Druid spell Revive.",
+          "notes": [],
+          "subjects": [
+            {
+              "name": "Whitemane's Chapeau",
+              "type": "item",
+              "kind": "item",
+              "class": null,
+              "tree": null,
+              "icon": "inv_helmet_12",
+              "source": "wowhead"
+            },
+            {
+              "name": "Revive",
+              "type": "spell",
+              "kind": "ability",
+              "class": "druid",
+              "tree": "restoration",
+              "icon": "ability_druid_lunarguidance",
+              "source": "client",
+              "verified": true
+            }
+          ],
+          "tags": [
+            "class:druid",
+            "items"
+          ]
+        },
+        {
+          "id": "2026-12-07-036",
+          "scope": "general",
+          "category": "Professions",
+          "class": null,
+          "spec": null,
+          "group": "Tailoring",
+          "text": "Fixed a bug that prevented Pattern: Cenarion Herb Bag from being visible on Mishta's vendor list.",
+          "notes": [],
+          "subjects": [
+            {
+              "name": "Pattern: Cenarion Herb Bag",
+              "type": "item",
+              "kind": "item",
+              "class": null,
+              "tree": null,
+              "icon": "inv_scroll_03",
+              "source": "client",
+              "verified": true
+            }
+          ],
+          "tags": [
+            "bugfix",
+            "items",
+            "professions"
+          ]
+        },
+        {
+          "id": "2026-12-07-037",
+          "scope": "general",
+          "category": "Quests",
+          "class": null,
+          "spec": null,
+          "group": null,
+          "text": "Burning Steppes - The Black Dragonflight Molt now drops for all party members when obtained from the Frenzied Black Drake for the quest \"A Taste of Flame.\"",
+          "notes": [],
+          "subjects": [
+            {
+              "name": "Black Dragonflight Molt",
+              "type": "item",
+              "kind": "item",
+              "class": null,
+              "tree": null,
+              "icon": "inv_misc_shadowegg",
+              "source": "client",
+              "verified": true
+            }
+          ],
+          "tags": [
+            "items",
+            "quests"
+          ]
+        },
+        {
+          "id": "2026-12-07-038",
+          "scope": "general",
+          "category": "Quests",
+          "class": null,
+          "spec": null,
+          "group": null,
+          "text": "Badlands - The quests \"Badlands Reagent Run\" now show the locations of more buzzards to obtain Buzzard Gizzards. There are also more buzzards available in the zone.",
+          "notes": [],
+          "subjects": [],
+          "tags": [
+            "quests"
+          ]
+        }
+      ]
+    },
     {
       "date": "2026-12-04",
       "kind": "hotfix",
