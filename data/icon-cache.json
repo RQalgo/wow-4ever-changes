@@ -71,6 +71,13 @@
   "alliance outrunners": null,
   "alliance-equivalent": null,
   "altar of the deeps": null,
+  "alterac manna biscuit": {
+    "name": "Alterac Manna Biscuit",
+    "type": "item",
+    "kind": "item",
+    "class": null,
+    "icon": "inv_misc_food_33"
+  },
   "alterac valley": null,
   "ambush": {
     "name": "Ambush",
@@ -93,6 +100,13 @@
     "icon": "spell_holy_flashheal"
   },
   "analog targeting": null,
+  "ankh of life": {
+    "name": "Ankh of Life",
+    "type": "item",
+    "kind": "item",
+    "class": null,
+    "icon": "spell_holy_prayerofhealing02"
+  },
   "another": null,
   "answer": null,
   "anticipation": {
@@ -151,6 +165,13 @@
   },
   "archival panel": null,
   "area of effect": null,
+  "arena grand master": {
+    "name": "Arena Grand Master",
+    "type": "item",
+    "kind": "item",
+    "class": null,
+    "icon": "inv_misc_armorkit_04"
+  },
   "armor kits": null,
   "arrangement: many": null,
   "arrows": {
@@ -160,6 +181,7 @@
     "class": null,
     "icon": "inv_ammo_arrow_01"
   },
+  "artisan": null,
   "artisan's precision": {
     "name": "Artisan's Precision",
     "type": "spell",
@@ -447,6 +469,13 @@
   "blast: mana": null,
   "blast: redesigned": null,
   "blast: this": null,
+  "blazing emblem": {
+    "name": "Blazing Emblem",
+    "type": "item",
+    "kind": "item",
+    "class": null,
+    "icon": "inv_jewelry_talisman_01"
+  },
   "bleeds": null,
   "blessed band of light": {
     "name": "Blessed Band of Light",
@@ -994,6 +1023,13 @@
   "crow effigy": null,
   "crowd control": null,
   "crystal lake": null,
+  "crystal restore": {
+    "name": "Crystal Restore",
+    "type": "item",
+    "kind": "item",
+    "class": null,
+    "icon": "inv_misc_gem_diamond_02"
+  },
   "cultivated": null,
   "cultivation": {
     "name": "Cultivation",
@@ -1070,6 +1106,7 @@
     "type": "spell",
     "icon": "spell_holy_powerinfusion_shadow"
   },
+  "darkmoon": null,
   "darkmoon faire": null,
   "darkshire": null,
   "darkspear": {
@@ -1158,8 +1195,17 @@
     "class": "warrior",
     "icon": "ability_warrior_innerrage"
   },
+  "defias enforcer's garb": null,
   "defias messenger": null,
+  "defiler's talisman": {
+    "name": "Defiler's Talisman",
+    "type": "item",
+    "kind": "item",
+    "class": null,
+    "icon": "inv_jewelry_talisman_05"
+  },
   "deflection's parry": null,
+  "delivery receipts": null,
   "demon armor": {
     "name": "Demon Armor",
     "type": "spell",
@@ -1367,6 +1413,7 @@
   "doctor zum'rah": null,
   "dodging": null,
   "does": null,
+  "dokimi": null,
   "don julio's band": {
     "name": "Don Julio's Band",
     "type": "item",
@@ -1408,6 +1455,13 @@
     "icon": "spell_shadow_haunting"
   },
   "draught of predatory senses": null,
+  "dreadfrost saber": {
+    "name": "Dreadfrost Saber",
+    "type": "item",
+    "kind": "item",
+    "class": null,
+    "icon": "inv_weapon_shortblade_79"
+  },
   "dream eater": {
     "name": "Dream Eater",
     "type": "spell",
@@ -1561,12 +1615,20 @@
   "enemies and npcs": null,
   "enemy": null,
   "energy": null,
+  "enforcer's garb": null,
   "enrage": {
     "name": "Enrage",
     "type": "spell",
     "kind": "talent",
     "class": "warrior",
     "icon": "spell_shadow_unholyfrenzy"
+  },
+  "enriched manna biscuit": {
+    "name": "Enriched Manna Biscuit",
+    "type": "item",
+    "kind": "item",
+    "class": null,
+    "icon": "inv_misc_food_33"
   },
   "ensorcelled parchment": {
     "name": "Ensorcelled Parchment",
@@ -1626,6 +1688,7 @@
   },
   "expeditionary force": null,
   "experience": null,
+  "expert": null,
   "expertise": null,
   "explore": null,
   "explore the legacy system": null,
@@ -1902,6 +1965,8 @@
   "forever starts in the wow portal room": null,
   "forever works": null,
   "forever- the future of skyborne visual updates": null,
+  "forged delivery receipts": null,
+  "forger's quills": null,
   "forging forever": null,
   "form only": null,
   "form: the": null,
@@ -2104,6 +2169,13 @@
     "icon": "inv_misc_gift_05"
   },
   "gnomes": null,
+  "gnomish harm prevention belt": {
+    "name": "Gnomish Harm Prevention Belt",
+    "type": "item",
+    "kind": "item",
+    "class": null,
+    "icon": "inv_belt_06"
+  },
   "goblin deviled clams": {
     "name": "Goblin Deviled Clams",
     "type": "item",
@@ -2120,6 +2192,7 @@
   },
   "gold": null,
   "gold mine": null,
+  "golden power cores": null,
   "gor'marok": null,
   "gore drinker": {
     "name": "Gore Drinker",
@@ -2244,6 +2317,13 @@
     "type": "spell",
     "icon": "inv_misc_enggizmos_27"
   },
+  "health funnel": {
+    "name": "Health Funnel",
+    "type": "spell",
+    "kind": "ability",
+    "class": "warlock",
+    "icon": "spell_shadow_lifedrain"
+  },
   "health regeneration": {
     "name": "Health Regeneration",
     "type": "spell",
@@ -2251,6 +2331,7 @@
     "class": null,
     "icon": "spell_holy_healingaura"
   },
+  "health scaling": null,
   "healthstone": {
     "name": "Healthstone",
     "type": "item",
@@ -2442,6 +2523,13 @@
     "icon": "spell_frost_frostblast"
   },
   "ice trap": null,
+  "iceblade hacker": {
+    "name": "Iceblade Hacker",
+    "type": "item",
+    "kind": "item",
+    "class": null,
+    "icon": "inv_axe_03"
+  },
   "icon for improved stings": null,
   "icon for predator's edge": null,
   "idol of ferocity": {
@@ -2827,6 +2915,13 @@
   "item restoration": null,
   "ivar the foul": null,
   "jaina": null,
+  "jang'thraze the protector": {
+    "name": "Jang'thraze the Protector",
+    "type": "item",
+    "kind": "item",
+    "class": null,
+    "icon": "inv_sword_43"
+  },
   "jarien": null,
   "jarien and sothos": null,
   "jasperlode mine": null,
@@ -2841,6 +2936,7 @@
   "jokes": null,
   "jom-jom": null,
   "josh greenfield": null,
+  "journeyman": null,
   "journeyman campfire kit": {
     "name": "Journeyman Campfire Kit",
     "type": "item",
@@ -2854,6 +2950,7 @@
     "icon": "spell_nature_swiftness"
   },
   "journeyman riding skill": null,
+  "journeyman writ": null,
   "judgement": null,
   "judgement of command": {
     "name": "Judgement of Command",
@@ -2959,7 +3056,15 @@
   "legacy system in world of warcraft": null,
   "legacy talent": null,
   "legashi": null,
+  "leonard porter": null,
   "leopard prowler": null,
+  "lesser arcanum of constitution": {
+    "name": "Lesser Arcanum of Constitution",
+    "type": "item",
+    "kind": "item",
+    "class": null,
+    "icon": "inv_misc_gem_03"
+  },
   "lesser heal": {
     "name": "Lesser Heal",
     "type": "spell",
@@ -3128,6 +3233,13 @@
     "class": null,
     "icon": "inv_jewelry_talisman_03"
   },
+  "mageweave cloth": {
+    "name": "Mageweave Cloth",
+    "type": "item",
+    "kind": "item",
+    "class": null,
+    "icon": "inv_fabric_mageweave_01"
+  },
   "magic": null,
   "magician's cord": {
     "name": "Magician's Cord",
@@ -3141,6 +3253,13 @@
   "main": null,
   "main hand weapon": null,
   "major mattingly": null,
+  "major recombobulator": {
+    "name": "Major Recombobulator",
+    "type": "item",
+    "kind": "item",
+    "class": null,
+    "icon": "inv_misc_enggizmos_09"
+  },
   "malduko cloudcrush": null,
   "malediction": {
     "name": "Malediction",
@@ -3179,6 +3298,14 @@
   },
   "map": null,
   "maraudine scouts": null,
+  "marcy baker": null,
+  "mark of the red flight": {
+    "name": "Mark of the Red Flight",
+    "type": "item",
+    "kind": "item",
+    "class": null,
+    "icon": "inv_misc_monsterscales_15"
+  },
   "marks of honor": null,
   "marshals": null,
   "mass salvation": null,
@@ -3228,6 +3355,7 @@
   "maximum mana": null,
   "mayhoa skyhoof": null,
   "meet the new skyborne": null,
+  "meilosh": null,
   "members of the horde": null,
   "mend pet": {
     "name": "Mend Pet",
@@ -3252,6 +3380,7 @@
     "class": "priest",
     "icon": "spell_nature_enchantarmor"
   },
+  "merchant's favor": null,
   "might of stormwind": {
     "name": "Might of Stormwind",
     "type": "spell",
@@ -3287,6 +3416,13 @@
     "type": "item",
     "icon": "inv_potion_106"
   },
+  "minor recombobulator": {
+    "name": "Minor Recombobulator",
+    "type": "item",
+    "kind": "item",
+    "class": null,
+    "icon": "inv_gizmo_07"
+  },
   "minor wizard oil": {
     "name": "Minor Wizard Oil",
     "type": "item",
@@ -3311,6 +3447,13 @@
   "money transactions in wow": null,
   "moon": null,
   "moon and stars": null,
+  "mooncloth boots": {
+    "name": "Mooncloth Boots",
+    "type": "item",
+    "kind": "item",
+    "class": null,
+    "icon": "inv_boots_05"
+  },
   "moonfury": {
     "name": "Moonfury",
     "type": "spell",
@@ -3331,6 +3474,13 @@
     "icon": "spell_nature_forceofnature"
   },
   "moonkin form: the": null,
+  "moonsilver blade": {
+    "name": "Moonsilver Blade",
+    "type": "item",
+    "kind": "item",
+    "class": "paladin",
+    "icon": "inv_sword_25"
+  },
   "morbent's bane": {
     "name": "Morbent's Bane",
     "type": "item",
@@ -3443,6 +3593,13 @@
     "type": "item",
     "icon": "inv_misc_pocketwatch_01"
   },
+  "night dragon's breath": {
+    "name": "Night Dragon's Breath",
+    "type": "item",
+    "kind": "item",
+    "class": null,
+    "icon": "inv_misc_food_45"
+  },
   "night elves": null,
   "night watchman's torch": {
     "name": "Night Watchman's Torch",
@@ -3520,6 +3677,20 @@
     "type": "spell",
     "icon": "ability_warrior_warcry"
   },
+  "orb of dar'orahil": {
+    "name": "Orb of Dar'Orahil",
+    "type": "item",
+    "kind": "item",
+    "class": "warlock",
+    "icon": "inv_misc_orb_03"
+  },
+  "orb of noh'orahil": {
+    "name": "Orb of Noh'Orahil",
+    "type": "item",
+    "kind": "item",
+    "class": "warlock",
+    "icon": "inv_misc_orb_03"
+  },
   "orc command": null,
   "orcish war leggings": {
     "name": "Orcish War Leggings",
@@ -3530,6 +3701,7 @@
   },
   "order and windshaper skyborne": null,
   "order skyborne": null,
+  "ott in tarren mill": null,
   "our": null,
   "our world of warcraft": null,
   "out episode": null,
@@ -3590,6 +3762,13 @@
     "class": null,
     "icon": "inv_scroll_06"
   },
+  "pattern: stormshroud pants": {
+    "name": "Pattern: Stormshroud Pants",
+    "type": "item",
+    "kind": "item",
+    "class": null,
+    "icon": "inv_scroll_03"
+  },
   "pdt": null,
   "peace tea": {
     "name": "Peace Tea",
@@ -3619,6 +3798,7 @@
   "perk the quick and the dead": null,
   "pesterhide snarler": null,
   "pet happiness": null,
+  "pet health scaling": null,
   "pet move": null,
   "pets": null,
   "pickpocketing": null,
@@ -3738,6 +3918,7 @@
   },
   "pounce stun": null,
   "pounce: base": null,
+  "power cores": null,
   "power in light": {
     "name": "Power in Light",
     "type": "spell",
@@ -3906,6 +4087,7 @@
   "ramstein the gorger": null,
   "range": null,
   "ranged attack power": null,
+  "ranged hit chance": null,
   "rank of mana tide totem": null,
   "rank points": {
     "name": "Rank Points",
@@ -3926,6 +4108,13 @@
   "ravage: weapon": null,
   "ray traced shadows": null,
   "razorfen downs": null,
+  "razorlash root": {
+    "name": "Razorlash Root",
+    "type": "item",
+    "kind": "item",
+    "class": null,
+    "icon": "inv_misc_herb_07"
+  },
   "rb": null,
   "reaction dodge": null,
   "read leyline": {
@@ -4090,6 +4279,13 @@
     "class": "shaman",
     "icon": "spell_nature_manaregentotem"
   },
+  "restoring balm": {
+    "name": "Restoring Balm",
+    "type": "item",
+    "kind": "item",
+    "class": null,
+    "icon": "inv_potion_01"
+  },
   "rethgar deathgate": null,
   "retribution aura": {
     "name": "Retribution Aura",
@@ -4177,6 +4373,13 @@
   "row of the holy tree": null,
   "rt": null,
   "ruins of lordaeron": null,
+  "runecloth": {
+    "name": "Runecloth",
+    "type": "item",
+    "kind": "item",
+    "class": null,
+    "icon": "inv_fabric_purplefire_01"
+  },
   "runed golden rod": {
     "name": "Runed Golden Rod",
     "type": "item",
@@ -4280,6 +4483,13 @@
     "class": null,
     "icon": "ability_rogue_disguise"
   },
+  "schematic: gyrofreeze ice reflector": {
+    "name": "Schematic: Gyrofreeze Ice Reflector",
+    "type": "item",
+    "kind": "item",
+    "class": null,
+    "icon": "inv_scroll_03"
+  },
   "scout": null,
   "scroll of liminal passage": {
     "name": "Scroll of Liminal Passage",
@@ -4314,6 +4524,7 @@
     "class": "paladin",
     "icon": "ability_thunderbolt"
   },
+  "sealed journeyman writ": null,
   "seals": {
     "name": "Seals",
     "type": "spell",
@@ -4517,6 +4728,13 @@
   "silence resolve": null,
   "silithid hive drone": null,
   "silithus": null,
+  "silk cloth": {
+    "name": "Silk Cloth",
+    "type": "item",
+    "kind": "item",
+    "class": null,
+    "icon": "inv_fabric_silk_01"
+  },
   "simple flour": {
     "name": "Simple Flour",
     "type": "item",
@@ -4828,6 +5046,7 @@
   "subtlety: this": null,
   "succubus": null,
   "succubus and incubus": null,
+  "sugar": null,
   "sumi": null,
   "summit of eternity": null,
   "summon hawk": {
@@ -4912,6 +5131,13 @@
     "icon": "ability_meleedamage"
   },
   "sylvanas windrunner": null,
+  "symbol of life": {
+    "name": "Symbol of Life",
+    "type": "item",
+    "kind": "item",
+    "class": null,
+    "icon": "inv_jewelry_talisman_06"
+  },
   "system in world of warcraft": null,
   "tab targeting": null,
   "taillasher eggs": null,
@@ -4932,6 +5158,13 @@
   "talent: composure": null,
   "talent: flash of steel": null,
   "talenting": null,
+  "talisman of arathor": {
+    "name": "Talisman of Arathor",
+    "type": "item",
+    "kind": "item",
+    "class": null,
+    "icon": "inv_jewelry_talisman_05"
+  },
   "tame beast": {
     "name": "Tame Beast",
     "type": "spell",
@@ -4953,10 +5186,12 @@
   "target": null,
   "target action sides: swaps": null,
   "target modifier sides: swaps": null,
+  "tarren mill": null,
   "tastyfish": null,
   "taurajo to thunder bluff": null,
   "tauren": null,
   "tauren warriors": null,
+  "tea": null,
   "tear: moved": null,
   "techbot": null,
   "templar's bulwark": {
@@ -4968,6 +5203,13 @@
   "temporary economy holds for rmt": null,
   "terrace: vitrix": null,
   "terry longdrink": null,
+  "tessa's tonic": {
+    "name": "Tessa's Tonic",
+    "type": "item",
+    "kind": "item",
+    "class": null,
+    "icon": "inv_potion_46"
+  },
   "testing the wow forever beta": null,
   "text for self": null,
   "thadd and garion wendell": null,
@@ -5077,6 +5319,7 @@
   },
   "to classic": null,
   "today": null,
+  "tooltip": null,
   "tooltip of life tap": null,
   "toron rockhoof": null,
   "total": null,
@@ -5224,6 +5467,7 @@
     "class": null,
     "icon": "inv_wand_03"
   },
+  "two": null,
   "two-handed weapon specialization": {
     "name": "Two-Handed Weapon Specialization",
     "type": "spell",
@@ -5241,6 +5485,7 @@
     "icon": "spell_nature_stoneclawtotem"
   },
   "uncommon": null,
+  "undead": null,
   "undead priest's dark sacrifice": null,
   "under": null,
   "under baseline abilities": null,
@@ -5387,6 +5632,13 @@
     "class": null,
     "icon": "ability_warstomp"
   },
+  "warblade of caer darrow": {
+    "name": "Warblade of Caer Darrow",
+    "type": "item",
+    "kind": "item",
+    "class": null,
+    "icon": "inv_sword_39"
+  },
   "warchief's blessing": {
     "name": "Warchief's Blessing",
     "type": "spell",
@@ -5454,8 +5706,16 @@
   "welcome to the wow": null,
   "welcome to world of warcraft: forever": null,
   "well-fed": null,
+  "werg thickblade": null,
   "wetlands": null,
   "whether": null,
+  "whipper root tuber": {
+    "name": "Whipper Root Tuber",
+    "type": "item",
+    "kind": "item",
+    "class": null,
+    "icon": "inv_misc_food_55"
+  },
   "whirlwind": {
     "name": "Whirlwind",
     "type": "spell",
@@ -5544,6 +5804,13 @@
     "class": "druid",
     "icon": "inv_helmet_04"
   },
+  "wool cloth": {
+    "name": "Wool Cloth",
+    "type": "item",
+    "kind": "item",
+    "class": null,
+    "icon": "inv_fabric_wool_01"
+  },
   "word pain": null,
   "wording": null,
   "world buffs": null,
@@ -5564,6 +5831,7 @@
   "wrath": null,
   "wrathvine": null,
   "xaryu": null,
+  "xizzer fizzbolt": null,
   "xp adjustment": null,
   "xp to gold": null,
   "xp-to-gold": null,
@@ -5573,6 +5841,7 @@
   "you for testing the wow forever beta": null,
   "you'll": null,
   "you're": null,
+  "you're hired": null,
   "young diemetradons": null,
   "your": null,
   "your clearcasting": null,

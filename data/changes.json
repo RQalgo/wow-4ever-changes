@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T04:15:40Z",
+  "generatedAt": "2026-12-09T03:42:25Z",
   "source": {
     "title": "WoW: Forever Hotfixes",
     "url": "https://news.blizzard.com/en-us/article/24315281"
@@ -22,6 +22,1254 @@
     }
   ],
   "days": [
+    {
+      "date": "2026-12-08",
+      "kind": "hotfix",
+      "title": null,
+      "sourceUrl": "https://news.blizzard.com/en-us/article/24315281",
+      "label": "December 8, 2026",
+      "changes": [
+        {
+          "id": "2026-12-08-001",
+          "scope": "class",
+          "category": "Classes",
+          "class": "hunter",
+          "spec": null,
+          "group": null,
+          "text": "Fixed an issue where Hunter pets were not gaining the correct amount of hit from their master. Hunter pets were gaining too much hit chance, and now they gain hit chance from the Hunter's Ranged Hit Chance.",
+          "notes": [],
+          "subjects": [],
+          "tags": [
+            "class:hunter",
+            "bugfix"
+          ]
+        },
+        {
+          "id": "2026-12-08-002",
+          "scope": "class",
+          "category": "Classes",
+          "class": "hunter",
+          "spec": null,
+          "group": null,
+          "text": "Fixed an issue where Summon Hawk's damage was previously reduced by too much.",
+          "notes": [
+            "Developers’ notes: The following spells have been updated to reflect the impact of the previously implemented increase in player stamina."
+          ],
+          "subjects": [
+            {
+              "name": "Summon Hawk",
+              "type": "spell",
+              "kind": "talent",
+              "class": "hunter",
+              "tree": "beast-mastery",
+              "icon": "ability_hunter_animalhandler",
+              "source": "client",
+              "verified": true
+            }
+          ],
+          "tags": [
+            "class:hunter",
+            "spec:hunter/beast-mastery",
+            "talent",
+            "bugfix"
+          ]
+        },
+        {
+          "id": "2026-12-08-003",
+          "scope": "class",
+          "category": "Classes",
+          "class": "hunter",
+          "spec": null,
+          "group": null,
+          "text": "All Pet Base Health increased by 25%.",
+          "notes": [],
+          "subjects": [],
+          "tags": [
+            "class:hunter"
+          ]
+        },
+        {
+          "id": "2026-12-08-004",
+          "scope": "class",
+          "category": "Classes",
+          "class": "hunter",
+          "spec": null,
+          "group": null,
+          "text": "All Pet Health Scaling increased by 25%.",
+          "notes": [],
+          "subjects": [],
+          "tags": [
+            "class:hunter"
+          ]
+        },
+        {
+          "id": "2026-12-08-005",
+          "scope": "class",
+          "category": "Classes",
+          "class": "hunter",
+          "spec": null,
+          "group": null,
+          "text": "Pet auto attack damage reduced by 20%. This is a fix to a bug that caused pets to unintentionally receive an increase to the damage they dealt.",
+          "notes": [],
+          "subjects": [],
+          "tags": [
+            "class:hunter"
+          ]
+        },
+        {
+          "id": "2026-12-08-006",
+          "scope": "class",
+          "category": "Classes",
+          "class": "hunter",
+          "spec": null,
+          "group": null,
+          "text": "Mend Pet healing increased by 25%.",
+          "notes": [],
+          "subjects": [
+            {
+              "name": "Mend Pet",
+              "type": "spell",
+              "kind": "ability",
+              "class": "hunter",
+              "tree": "beast-mastery",
+              "icon": "ability_hunter_mendpet",
+              "source": "client",
+              "verified": true
+            }
+          ],
+          "tags": [
+            "class:hunter"
+          ]
+        },
+        {
+          "id": "2026-12-08-007",
+          "scope": "class",
+          "category": "Classes",
+          "class": "paladin",
+          "spec": null,
+          "group": null,
+          "text": "Fixed a bug where some Paladins could fail to correctly learn Apprentice riding when they obtained their level 40 mount. If your character is in a state where they don't have Apprentice riding and you have completed the affiliated quests, attempting to mount your class mount will grant Apprentice riding and fix-up your character.",
+          "notes": [],
+          "subjects": [],
+          "tags": [
+            "class:paladin",
+            "bugfix",
+            "quests"
+          ]
+        },
+        {
+          "id": "2026-12-08-008",
+          "scope": "class",
+          "category": "Classes",
+          "class": "warlock",
+          "spec": null,
+          "group": null,
+          "text": "Fixed a bug where some Warlocks could fail to correctly learn Apprentice riding when they obtained their level 40 mount. If your character is in a state where they don't have Apprentice riding and you have completed the affiliated quests, attempting to mount your class mount will grant Apprentice riding and fix-up your character.",
+          "notes": [
+            "Developers’ notes: The following spells have been updated to reflect the impact of the previously implemented increase in player stamina."
+          ],
+          "subjects": [],
+          "tags": [
+            "class:warlock",
+            "bugfix",
+            "quests"
+          ]
+        },
+        {
+          "id": "2026-12-08-009",
+          "scope": "class",
+          "category": "Classes",
+          "class": "warlock",
+          "spec": null,
+          "group": null,
+          "text": "All Pet Base Health increased by 25%.",
+          "notes": [],
+          "subjects": [],
+          "tags": [
+            "class:warlock"
+          ]
+        },
+        {
+          "id": "2026-12-08-010",
+          "scope": "class",
+          "category": "Classes",
+          "class": "warlock",
+          "spec": null,
+          "group": null,
+          "text": "All Pet Health Scaling increased by 25%.",
+          "notes": [],
+          "subjects": [],
+          "tags": [
+            "class:warlock"
+          ]
+        },
+        {
+          "id": "2026-12-08-011",
+          "scope": "class",
+          "category": "Classes",
+          "class": "warlock",
+          "spec": null,
+          "group": null,
+          "text": "Pet auto attack damage reduced by 20%. This is a fix to a bug that caused pets to unintentionally receive an increase to the damage they dealt.",
+          "notes": [],
+          "subjects": [],
+          "tags": [
+            "class:warlock"
+          ]
+        },
+        {
+          "id": "2026-12-08-012",
+          "scope": "class",
+          "category": "Classes",
+          "class": "warlock",
+          "spec": null,
+          "group": null,
+          "text": "Health Funnel healing increased by 25%.",
+          "notes": [],
+          "subjects": [
+            {
+              "name": "Health Funnel",
+              "type": "spell",
+              "kind": "ability",
+              "class": "warlock",
+              "tree": "demonology",
+              "icon": "spell_shadow_lifedrain",
+              "source": "client",
+              "verified": true
+            }
+          ],
+          "tags": [
+            "class:warlock"
+          ]
+        },
+        {
+          "id": "2026-12-08-013",
+          "scope": "general",
+          "category": "Items and Spells",
+          "class": null,
+          "spec": null,
+          "group": null,
+          "text": "Fixed a bug where Iceblade Hacker, Warblade of Caer Darrow, Dreadfrost Saber, and the Defias Enforcer's Garb set bonus could be incorrectly activated by non-damaging attacks or could be incorrectly activated twice by Execute.",
+          "notes": [],
+          "subjects": [
+            {
+              "name": "Iceblade Hacker",
+              "type": "spell",
+              "kind": "spell",
+              "class": null,
+              "tree": null,
+              "icon": "spell_shadow_chilltouch",
+              "source": "client",
+              "verified": false
+            },
+            {
+              "name": "Warblade of Caer Darrow",
+              "type": "spell",
+              "kind": "spell",
+              "class": null,
+              "tree": null,
+              "icon": "spell_frost_chillingblast",
+              "source": "client",
+              "verified": false
+            },
+            {
+              "name": "Dreadfrost Saber",
+              "type": "spell",
+              "kind": "spell",
+              "class": null,
+              "tree": null,
+              "icon": "trade_engineering",
+              "source": "client",
+              "verified": false
+            },
+            {
+              "name": "Execute",
+              "type": "spell",
+              "kind": "ability",
+              "class": "warrior",
+              "tree": "fury",
+              "icon": "inv_sword_48",
+              "source": "client",
+              "verified": true
+            }
+          ],
+          "tags": [
+            "class:warrior",
+            "bugfix"
+          ]
+        },
+        {
+          "id": "2026-12-08-014",
+          "scope": "general",
+          "category": "Items and Spells",
+          "class": null,
+          "spec": null,
+          "group": null,
+          "text": "The Revelation Enchant is no longer incorrectly consumed by the initial cast of Holy Shock and Light's Vigil, preventing those spells from critically striking. Now it should cause both a Holy Shock on a Light's Vigil target to critically strike and the Light's Vigil to critically strike.",
+          "notes": [
+            "Developers’ notes: The following items and spells have been updated to correct for the impact of the previously implemented increase in player stamina."
+          ],
+          "subjects": [
+            {
+              "name": "Holy Shock",
+              "type": "spell",
+              "kind": "talent",
+              "class": "paladin",
+              "tree": "holy",
+              "icon": "spell_holy_searinglight",
+              "source": "client",
+              "verified": true
+            },
+            {
+              "name": "Light's Vigil",
+              "type": "spell",
+              "kind": "talent",
+              "class": "paladin",
+              "tree": "holy",
+              "icon": "ability_paladin_judgementofthepure",
+              "source": "client",
+              "verified": true
+            }
+          ],
+          "tags": [
+            "class:paladin",
+            "spec:paladin/holy",
+            "talent",
+            "other"
+          ]
+        },
+        {
+          "id": "2026-12-08-015",
+          "scope": "general",
+          "category": "Items and Spells",
+          "class": null,
+          "spec": null,
+          "group": null,
+          "text": "All ranks of Healthstone healing increased by 25%.",
+          "notes": [],
+          "subjects": [
+            {
+              "name": "Healthstone",
+              "type": "spell",
+              "kind": "spell",
+              "class": null,
+              "tree": null,
+              "icon": "inv_stone_04",
+              "source": "client",
+              "verified": true
+            }
+          ],
+          "tags": [
+            "other"
+          ]
+        },
+        {
+          "id": "2026-12-08-016",
+          "scope": "general",
+          "category": "Items and Spells",
+          "class": null,
+          "spec": null,
+          "group": null,
+          "text": "Whipper Root Tuber healing increased by 25%.",
+          "notes": [],
+          "subjects": [
+            {
+              "name": "Whipper Root Tuber",
+              "type": "item",
+              "kind": "item",
+              "class": null,
+              "tree": null,
+              "icon": "inv_misc_food_55",
+              "source": "wowhead"
+            }
+          ],
+          "tags": [
+            "items"
+          ]
+        },
+        {
+          "id": "2026-12-08-017",
+          "scope": "general",
+          "category": "Items and Spells",
+          "class": null,
+          "spec": null,
+          "group": null,
+          "text": "Enriched Manna Biscuit healing increased by 25%.",
+          "notes": [],
+          "subjects": [
+            {
+              "name": "Enriched Manna Biscuit",
+              "type": "spell",
+              "kind": "spell",
+              "class": null,
+              "tree": null,
+              "icon": "inv_misc_fork&knife",
+              "source": "client",
+              "verified": false
+            }
+          ],
+          "tags": [
+            "other"
+          ]
+        },
+        {
+          "id": "2026-12-08-018",
+          "scope": "general",
+          "category": "Items and Spells",
+          "class": null,
+          "spec": null,
+          "group": null,
+          "text": "Alterac Manna Biscuit healing increased by 25%.",
+          "notes": [],
+          "subjects": [
+            {
+              "name": "Alterac Manna Biscuit",
+              "type": "spell",
+              "kind": "spell",
+              "class": null,
+              "tree": null,
+              "icon": "inv_misc_fork&knife",
+              "source": "client",
+              "verified": false
+            }
+          ],
+          "tags": [
+            "other"
+          ]
+        },
+        {
+          "id": "2026-12-08-019",
+          "scope": "general",
+          "category": "Items and Spells",
+          "class": null,
+          "spec": null,
+          "group": null,
+          "text": "Lesser Arcanum of Constitution Health increased by 50%. Tooltip will be updated at a later date.",
+          "notes": [],
+          "subjects": [
+            {
+              "name": "Lesser Arcanum of Constitution",
+              "type": "item",
+              "kind": "item",
+              "class": null,
+              "tree": null,
+              "icon": "inv_misc_gem_03",
+              "source": "client",
+              "verified": true
+            }
+          ],
+          "tags": [
+            "items",
+            "ui"
+          ]
+        },
+        {
+          "id": "2026-12-08-020",
+          "scope": "general",
+          "category": "Items and Spells",
+          "class": null,
+          "spec": null,
+          "group": null,
+          "text": "Ankh of Life healing increased by 25%.",
+          "notes": [],
+          "subjects": [
+            {
+              "name": "Ankh of Life",
+              "type": "item",
+              "kind": "item",
+              "class": null,
+              "tree": null,
+              "icon": "spell_holy_prayerofhealing02",
+              "source": "wowhead"
+            }
+          ],
+          "tags": [
+            "items"
+          ]
+        },
+        {
+          "id": "2026-12-08-021",
+          "scope": "general",
+          "category": "Items and Spells",
+          "class": null,
+          "spec": null,
+          "group": null,
+          "text": "Major Recombobulator healing increased by 25%.",
+          "notes": [],
+          "subjects": [
+            {
+              "name": "Major Recombobulator",
+              "type": "item",
+              "kind": "item",
+              "class": null,
+              "tree": null,
+              "icon": "inv_misc_enggizmos_09",
+              "source": "wowhead"
+            }
+          ],
+          "tags": [
+            "items"
+          ]
+        },
+        {
+          "id": "2026-12-08-022",
+          "scope": "general",
+          "category": "Items and Spells",
+          "class": null,
+          "spec": null,
+          "group": null,
+          "text": "Minor Recombobulator healing increased by 25%.",
+          "notes": [],
+          "subjects": [
+            {
+              "name": "Minor Recombobulator",
+              "type": "item",
+              "kind": "item",
+              "class": null,
+              "tree": null,
+              "icon": "inv_gizmo_07",
+              "source": "wowhead"
+            }
+          ],
+          "tags": [
+            "items"
+          ]
+        },
+        {
+          "id": "2026-12-08-023",
+          "scope": "general",
+          "category": "Items and Spells",
+          "class": null,
+          "spec": null,
+          "group": null,
+          "text": "Orb of Noh'Orahil and Orb of Dar'Orahil healing increased by 25%.",
+          "notes": [],
+          "subjects": [
+            {
+              "name": "Orb of Noh'Orahil",
+              "type": "item",
+              "kind": "item",
+              "class": null,
+              "tree": null,
+              "icon": "inv_misc_orb_03",
+              "source": "client",
+              "verified": true
+            },
+            {
+              "name": "Orb of Dar'Orahil",
+              "type": "item",
+              "kind": "item",
+              "class": null,
+              "tree": null,
+              "icon": "inv_misc_orb_03",
+              "source": "client",
+              "verified": true
+            }
+          ],
+          "tags": [
+            "items"
+          ]
+        },
+        {
+          "id": "2026-12-08-024",
+          "scope": "general",
+          "category": "Items and Spells",
+          "class": null,
+          "spec": null,
+          "group": null,
+          "text": "Arena Grand Master's absorb increased by 25%.",
+          "notes": [],
+          "subjects": [
+            {
+              "name": "Arena Grand Master",
+              "type": "spell",
+              "kind": "spell",
+              "class": null,
+              "tree": null,
+              "icon": "inv_misc_armorkit_03",
+              "source": "client",
+              "verified": false
+            }
+          ],
+          "tags": [
+            "pvp"
+          ]
+        },
+        {
+          "id": "2026-12-08-025",
+          "scope": "general",
+          "category": "Items and Spells",
+          "class": null,
+          "spec": null,
+          "group": null,
+          "text": "Mark of the Red Flight's Fire damage absorb increased by 25%.",
+          "notes": [],
+          "subjects": [
+            {
+              "name": "Mark of the Red Flight",
+              "type": "item",
+              "kind": "item",
+              "class": null,
+              "tree": null,
+              "icon": "inv_misc_monsterscales_15",
+              "source": "wowhead"
+            }
+          ],
+          "tags": [
+            "items"
+          ]
+        },
+        {
+          "id": "2026-12-08-026",
+          "scope": "general",
+          "category": "Items and Spells",
+          "class": null,
+          "spec": null,
+          "group": null,
+          "text": "All versions of the Talisman of Arathor and Defiler's Talisman absorb increased by 25%.",
+          "notes": [],
+          "subjects": [
+            {
+              "name": "Talisman of Arathor",
+              "type": "item",
+              "kind": "item",
+              "class": null,
+              "tree": null,
+              "icon": "inv_jewelry_talisman_05",
+              "source": "client",
+              "verified": true
+            },
+            {
+              "name": "Defiler's Talisman",
+              "type": "item",
+              "kind": "item",
+              "class": null,
+              "tree": null,
+              "icon": "inv_jewelry_talisman_05",
+              "source": "client",
+              "verified": true
+            }
+          ],
+          "tags": [
+            "items"
+          ]
+        },
+        {
+          "id": "2026-12-08-027",
+          "scope": "general",
+          "category": "Items and Spells",
+          "class": null,
+          "spec": null,
+          "group": null,
+          "text": "Gnomish Harm Prevention Belt absorb increased by 25%.",
+          "notes": [],
+          "subjects": [
+            {
+              "name": "Gnomish Harm Prevention Belt",
+              "type": "item",
+              "kind": "item",
+              "class": null,
+              "tree": null,
+              "icon": "inv_belt_06",
+              "source": "wowhead"
+            }
+          ],
+          "tags": [
+            "items"
+          ]
+        },
+        {
+          "id": "2026-12-08-028",
+          "scope": "general",
+          "category": "Items and Spells",
+          "class": null,
+          "spec": null,
+          "group": null,
+          "text": "Blazing Emblem's Fire damage absorb increased by 25%.",
+          "notes": [],
+          "subjects": [
+            {
+              "name": "Blazing Emblem",
+              "type": "spell",
+              "kind": "spell",
+              "class": null,
+              "tree": null,
+              "icon": "spell_fire_firearmor",
+              "source": "client",
+              "verified": false
+            }
+          ],
+          "tags": [
+            "other"
+          ]
+        },
+        {
+          "id": "2026-12-08-029",
+          "scope": "general",
+          "category": "Items and Spells",
+          "class": null,
+          "spec": null,
+          "group": null,
+          "text": "Jang'thraze the Protector absorb proc increased by 25%.",
+          "notes": [],
+          "subjects": [
+            {
+              "name": "Jang'thraze the Protector",
+              "type": "item",
+              "kind": "item",
+              "class": null,
+              "tree": null,
+              "icon": "inv_sword_43",
+              "source": "client",
+              "verified": true
+            }
+          ],
+          "tags": [
+            "items"
+          ]
+        },
+        {
+          "id": "2026-12-08-030",
+          "scope": "general",
+          "category": "Items and Spells",
+          "class": null,
+          "spec": null,
+          "group": null,
+          "text": "Tea with Sugar healing increased by 25%. Mana increase not increased. Tooltip will be updated at a later date.",
+          "notes": [],
+          "subjects": [],
+          "tags": [
+            "ui"
+          ]
+        },
+        {
+          "id": "2026-12-08-031",
+          "scope": "general",
+          "category": "Items and Spells",
+          "class": null,
+          "spec": null,
+          "group": null,
+          "text": "Crystal Restore healing increased by 25%.",
+          "notes": [],
+          "subjects": [
+            {
+              "name": "Crystal Restore",
+              "type": "spell",
+              "kind": "spell",
+              "class": null,
+              "tree": null,
+              "icon": "inv_misc_gem_diamond_02",
+              "source": "client",
+              "verified": true
+            }
+          ],
+          "tags": [
+            "other"
+          ]
+        },
+        {
+          "id": "2026-12-08-032",
+          "scope": "general",
+          "category": "Items and Spells",
+          "class": null,
+          "spec": null,
+          "group": null,
+          "text": "Night Dragon's Breath healing increased by 25%.",
+          "notes": [],
+          "subjects": [
+            {
+              "name": "Night Dragon's Breath",
+              "type": "item",
+              "kind": "item",
+              "class": null,
+              "tree": null,
+              "icon": "inv_misc_food_45",
+              "source": "wowhead"
+            }
+          ],
+          "tags": [
+            "items"
+          ]
+        },
+        {
+          "id": "2026-12-08-033",
+          "scope": "general",
+          "category": "Items and Spells",
+          "class": null,
+          "spec": null,
+          "group": null,
+          "text": "Razorlash Root healing increased by 25%. Mana increase not increased. Tooltip will be updated at a later date.",
+          "notes": [],
+          "subjects": [
+            {
+              "name": "Razorlash Root",
+              "type": "spell",
+              "kind": "spell",
+              "class": null,
+              "tree": null,
+              "icon": "inv_misc_herb_07",
+              "source": "client",
+              "verified": true
+            }
+          ],
+          "tags": [
+            "ui"
+          ]
+        },
+        {
+          "id": "2026-12-08-034",
+          "scope": "general",
+          "category": "Items and Spells",
+          "class": null,
+          "spec": null,
+          "group": null,
+          "text": "Restoring Balm healing increased by 25%.",
+          "notes": [],
+          "subjects": [
+            {
+              "name": "Restoring Balm",
+              "type": "item",
+              "kind": "item",
+              "class": null,
+              "tree": null,
+              "icon": "inv_potion_01",
+              "source": "client",
+              "verified": true
+            }
+          ],
+          "tags": [
+            "items"
+          ]
+        },
+        {
+          "id": "2026-12-08-035",
+          "scope": "general",
+          "category": "Items and Spells",
+          "class": null,
+          "spec": null,
+          "group": null,
+          "text": "Tessa's Tonic healing increased by 25%. Mana increase not increased. Tooltip will be updated at a later date.",
+          "notes": [],
+          "subjects": [
+            {
+              "name": "Tessa's Tonic",
+              "type": "spell",
+              "kind": "spell",
+              "class": null,
+              "tree": null,
+              "icon": "inv_potion_46",
+              "source": "client",
+              "verified": true
+            }
+          ],
+          "tags": [
+            "ui"
+          ]
+        },
+        {
+          "id": "2026-12-08-036",
+          "scope": "general",
+          "category": "Professions",
+          "class": null,
+          "spec": null,
+          "group": null,
+          "text": "Developers’ notes: The crafting cost of many recipes from reputations have been significantly reduced, the reputation gains they provide have been increased, and their required level has been increased to match the required level of each tier of profession skill.",
+          "notes": [],
+          "subjects": [],
+          "tags": [
+            "professions"
+          ]
+        },
+        {
+          "id": "2026-12-08-037",
+          "scope": "general",
+          "category": "Professions",
+          "class": null,
+          "spec": null,
+          "group": null,
+          "text": "Craftsman’s Writs are now one-time completion quests (were daily).",
+          "notes": [],
+          "subjects": [],
+          "tags": [
+            "professions",
+            "quests"
+          ]
+        },
+        {
+          "id": "2026-12-08-038",
+          "scope": "general",
+          "category": "Professions",
+          "class": null,
+          "spec": null,
+          "group": null,
+          "text": "Reputation gains from Craftsman’s Writs are being increased:",
+          "notes": [],
+          "subjects": [],
+          "tags": [
+            "professions"
+          ]
+        },
+        {
+          "id": "2026-12-08-039",
+          "scope": "general",
+          "category": "Professions",
+          "class": null,
+          "spec": null,
+          "group": null,
+          "text": "Journeyman writs now give 175 reputation (was 75) and up to 1 gold (was 50 silver).",
+          "notes": [],
+          "subjects": [],
+          "tags": [
+            "professions"
+          ]
+        },
+        {
+          "id": "2026-12-08-040",
+          "scope": "general",
+          "category": "Professions",
+          "class": null,
+          "spec": null,
+          "group": null,
+          "text": "Expert writs now give 225 reputation (was 125) and up to 2 gold 50 silver (was 1 gold). Expert writs now require level 20.",
+          "notes": [],
+          "subjects": [],
+          "tags": [
+            "professions"
+          ]
+        },
+        {
+          "id": "2026-12-08-041",
+          "scope": "general",
+          "category": "Professions",
+          "class": null,
+          "spec": null,
+          "group": null,
+          "text": "Artisan writs now give 300 reputation (was 200) and up to 6 gold (was 2 gold). Artisan writs now require level 35.",
+          "notes": [],
+          "subjects": [],
+          "tags": [
+            "professions"
+          ]
+        },
+        {
+          "id": "2026-12-08-042",
+          "scope": "general",
+          "category": "Professions",
+          "class": null,
+          "spec": null,
+          "group": null,
+          "text": "Two new one-time quests are now available from Dokimi and Marcy Baker.",
+          "notes": [
+            "“You’re Hired!”, which requires completion of “Shipping Label”. This quest asks you to turn in 3 additional stocked Waylaid Crates, and grants 3000 reputation, 25 Merchant’s Favor, and a Sealed Journeyman Writ.",
+            "“Special Deliveries”, which requires completion of “You’re Hired!“. This quest asks you to fulfill 3 Craftsman’s Writs, and grants 4000 reputation, 30 Merchant’s Favor, and rewards you with your choice between a Sealed Journeyman, Expert, or Artisan Writ.",
+            "Developers’ notes: Completion progress will be retroactive for writs fulfilled after this change even if you are not yet on the quest “Special Deliveries”."
+          ],
+          "subjects": [],
+          "tags": [
+            "professions",
+            "quests"
+          ]
+        },
+        {
+          "id": "2026-12-08-043",
+          "scope": "general",
+          "category": "Professions",
+          "class": null,
+          "spec": null,
+          "group": null,
+          "text": "Adjusted the distribution of Waylaid Crates and Craftsman’s Writs such that writs are slightly more common than before.",
+          "notes": [],
+          "subjects": [],
+          "tags": [
+            "professions"
+          ]
+        },
+        {
+          "id": "2026-12-08-044",
+          "scope": "general",
+          "category": "Professions",
+          "class": null,
+          "spec": null,
+          "group": null,
+          "text": "The destination for Craftsman’s Writs will now be marked on your map even if you do not yet have the requested item.",
+          "notes": [],
+          "subjects": [],
+          "tags": [
+            "professions"
+          ]
+        },
+        {
+          "id": "2026-12-08-045",
+          "scope": "general",
+          "category": "Professions",
+          "class": null,
+          "spec": null,
+          "group": null,
+          "text": "Fixed a bug that caused the stocking of Wool Cloth, Silk Cloth, Mageweave Cloth, Runecloth, and Golden Power Cores to grant a lower tier turn-in crate than intended.",
+          "notes": [
+            "Developers’ notes: The primary goal with the changes above is to alleviate the high barrier of entry that disproportionately affects recipes at higher tiers of crafting, in addition to making the system more intuitive and approachable. As before, you can choose to use Forged Delivery Receipts and Forger’s Quills to your advantage, but you may find completion of Craftsman’s Writs alongside these new quests to be a more lucrative path towards your goals. We recognize that an undesired consequence of these changes is the difficulty in seeing at-a-glance whether any given writ has already been completed. We’re investigating ways to surface this information in a future update."
+          ],
+          "subjects": [
+            {
+              "name": "Wool Cloth",
+              "type": "item",
+              "kind": "item",
+              "class": null,
+              "tree": null,
+              "icon": "inv_fabric_wool_01",
+              "source": "client",
+              "verified": true
+            },
+            {
+              "name": "Silk Cloth",
+              "type": "item",
+              "kind": "item",
+              "class": null,
+              "tree": null,
+              "icon": "inv_fabric_silk_01",
+              "source": "client",
+              "verified": true
+            },
+            {
+              "name": "Mageweave Cloth",
+              "type": "item",
+              "kind": "item",
+              "class": null,
+              "tree": null,
+              "icon": "inv_fabric_mageweave_01",
+              "source": "client",
+              "verified": true
+            },
+            {
+              "name": "Runecloth",
+              "type": "item",
+              "kind": "item",
+              "class": null,
+              "tree": null,
+              "icon": "inv_fabric_purplefire_01",
+              "source": "client",
+              "verified": true
+            }
+          ],
+          "tags": [
+            "bugfix",
+            "items",
+            "professions",
+            "quests"
+          ]
+        },
+        {
+          "id": "2026-12-08-046",
+          "scope": "general",
+          "category": "Professions",
+          "class": null,
+          "spec": null,
+          "group": "Engineering",
+          "text": "Schematic: Gyrofreeze Ice Reflector can again be purchased from Xizzer Fizzbolt.",
+          "notes": [],
+          "subjects": [
+            {
+              "name": "Schematic: Gyrofreeze Ice Reflector",
+              "type": "item",
+              "kind": "item",
+              "class": null,
+              "tree": null,
+              "icon": "inv_scroll_03",
+              "source": "client",
+              "verified": true
+            }
+          ],
+          "tags": [
+            "items",
+            "professions"
+          ]
+        },
+        {
+          "id": "2026-12-08-047",
+          "scope": "general",
+          "category": "Professions",
+          "class": null,
+          "spec": null,
+          "group": "Engineering › Leatherworking",
+          "text": "Pattern: Stormshroud Pants can again be purchased from Leonard Porter and Werg Thickblade.",
+          "notes": [],
+          "subjects": [
+            {
+              "name": "Pattern: Stormshroud Pants",
+              "type": "item",
+              "kind": "item",
+              "class": null,
+              "tree": null,
+              "icon": "inv_scroll_03",
+              "source": "client",
+              "verified": true
+            }
+          ],
+          "tags": [
+            "items",
+            "professions"
+          ]
+        },
+        {
+          "id": "2026-12-08-048",
+          "scope": "general",
+          "category": "Professions",
+          "class": null,
+          "spec": null,
+          "group": "Tailoring",
+          "text": "Mooncloth Boots is now correctly learned upon completion of the quest \"Sacred Cloth\". If you are missing this recipe, you can speak with Meilosh while above 240 Tailoring to learn it again.",
+          "notes": [],
+          "subjects": [
+            {
+              "name": "Mooncloth Boots",
+              "type": "item",
+              "kind": "item",
+              "class": null,
+              "tree": null,
+              "icon": "inv_boots_05",
+              "source": "client",
+              "verified": true
+            },
+            {
+              "name": "Tailoring",
+              "type": "spell",
+              "kind": "spell",
+              "class": null,
+              "tree": null,
+              "icon": "trade_tailoring",
+              "source": "client",
+              "verified": true
+            }
+          ],
+          "tags": [
+            "items",
+            "professions",
+            "quests"
+          ]
+        },
+        {
+          "id": "2026-12-08-049",
+          "scope": "general",
+          "category": "Quests",
+          "class": null,
+          "spec": null,
+          "group": null,
+          "text": "The document box obtained from the quest \"More Valuable Than Gold\" now binds on pickup.",
+          "notes": [],
+          "subjects": [],
+          "tags": [
+            "quests"
+          ]
+        },
+        {
+          "id": "2026-12-08-050",
+          "scope": "general",
+          "category": "Quests",
+          "class": null,
+          "spec": null,
+          "group": null,
+          "text": "Danitha Morr will now more reliably offer you a replacement Symbol of Life should you misplace it at any point during the \"A Lesson in Divinity\" paladin questline in Bandarion Keep.",
+          "notes": [],
+          "subjects": [
+            {
+              "name": "Symbol of Life",
+              "type": "spell",
+              "kind": "spell",
+              "class": null,
+              "tree": null,
+              "icon": "spell_holy_resurrection",
+              "source": "client",
+              "verified": false
+            }
+          ],
+          "tags": [
+            "quests"
+          ]
+        },
+        {
+          "id": "2026-12-08-051",
+          "scope": "general",
+          "category": "Quests",
+          "class": null,
+          "spec": null,
+          "group": null,
+          "text": "The Moonsilver Blade needed for the paladin quest \"Old Fire-Eye\" can no longer be sold to vendors. If you have misplaced your Moonsilver Blade, you may speak with Ott in Tarren Mill to purchase a replacement.",
+          "notes": [],
+          "subjects": [
+            {
+              "name": "Moonsilver Blade",
+              "type": "item",
+              "kind": "item",
+              "class": null,
+              "tree": null,
+              "icon": "inv_sword_25",
+              "source": "client",
+              "verified": true
+            }
+          ],
+          "tags": [
+            "items",
+            "quests"
+          ]
+        },
+        {
+          "id": "2026-12-08-052",
+          "scope": "general",
+          "category": "Races",
+          "class": null,
+          "spec": null,
+          "group": null,
+          "text": "Touch of the Grave now does 4% of the Undead's maximum health as damage (was 5%) and now heals for 25% more (healing unchanged).",
+          "notes": [
+            "Developers’ notes: This corrects for the impact of the previously implemented increase in player stamina, making the damage dealt the same as before, but the healing now reflects the size of players’ health pools."
+          ],
+          "subjects": [
+            {
+              "name": "Touch of the Grave",
+              "type": "spell",
+              "kind": "spell",
+              "class": null,
+              "tree": null,
+              "icon": "spell_shadow_fingerofdeath",
+              "source": "client",
+              "verified": true
+            }
+          ],
+          "tags": [
+            "races"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2026-12-08",
+      "kind": "dev",
+      "title": null,
+      "sourceUrl": null,
+      "label": "December 8, 2026",
+      "changes": [
+        {
+          "id": "2026-12-08-d001",
+          "scope": "general",
+          "category": "Dev Posts",
+          "class": null,
+          "spec": null,
+          "group": null,
+          "text": "Reply in “Darkmoon decks still cant be used?”",
+          "notes": [
+            "We’ve double-checked this and it is set to become active and available tomorrow, about two hours before the raids go live."
+          ],
+          "url": "https://us.forums.blizzard.com/en/wow/t/darkmoon-decks-still-cant-be-used/2443604/16",
+          "author": "Kaivax",
+          "authorTitle": "Community Manager",
+          "postNumber": 16,
+          "subjects": [],
+          "tags": [
+            "other"
+          ]
+        }
+      ]
+    },
     {
       "date": "2026-12-07",
       "kind": "hotfix",
