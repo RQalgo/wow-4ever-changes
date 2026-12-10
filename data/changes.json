@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-09T03:42:25Z",
+  "generatedAt": "2026-12-10T09:27:08Z",
   "source": {
     "title": "WoW: Forever Hotfixes",
     "url": "https://news.blizzard.com/en-us/article/24315281"
@@ -22,6 +22,258 @@
     }
   ],
   "days": [
+    {
+      "date": "2026-12-09",
+      "kind": "hotfix",
+      "title": null,
+      "sourceUrl": "https://news.blizzard.com/en-us/article/24315281",
+      "label": "December 9, 2026",
+      "changes": [
+        {
+          "id": "2026-12-09-001",
+          "scope": "general",
+          "category": "Dungeons",
+          "class": null,
+          "spec": null,
+          "group": "Stratholme",
+          "text": "Premium Grimm Tobacco should now consistently spawn Ezra Grimm.",
+          "notes": [],
+          "subjects": [],
+          "tags": [
+            "dungeons"
+          ]
+        },
+        {
+          "id": "2026-12-09-002",
+          "scope": "general",
+          "category": "Dungeons",
+          "class": null,
+          "spec": null,
+          "group": "Stratholme",
+          "text": "Grand Crusader Dathrohan should now always transform when his health reaches 40%.",
+          "notes": [],
+          "subjects": [],
+          "tags": [
+            "dungeons"
+          ]
+        },
+        {
+          "id": "2026-12-09-003",
+          "scope": "general",
+          "category": "Items and Spells",
+          "class": null,
+          "spec": null,
+          "group": null,
+          "text": "The Warchief’s Blessing, Might of Stormwind, and Rallying Cry of the Dragonslayer world buffs now affect players in all capital cities (Orgrimmar, Undercity, Thunder Bluff, Stormwind, Ironforge, and Darnassus).",
+          "notes": [],
+          "subjects": [
+            {
+              "name": "Warchief's Blessing",
+              "type": "spell",
+              "kind": "spell",
+              "class": null,
+              "tree": null,
+              "icon": "spell_arcane_teleportorgrimmar",
+              "source": "client",
+              "verified": true
+            },
+            {
+              "name": "Might of Stormwind",
+              "type": "spell",
+              "kind": "spell",
+              "class": null,
+              "tree": null,
+              "icon": "spell_arcane_teleportstormwind",
+              "source": "client",
+              "verified": true
+            },
+            {
+              "name": "Rallying Cry of the Dragonslayer",
+              "type": "spell",
+              "kind": "spell",
+              "class": null,
+              "tree": null,
+              "icon": "inv_misc_head_dragon_01",
+              "source": "client",
+              "verified": true
+            }
+          ],
+          "tags": [
+            "other"
+          ]
+        },
+        {
+          "id": "2026-12-09-004",
+          "scope": "general",
+          "category": "Items and Spells",
+          "class": null,
+          "spec": null,
+          "group": null,
+          "text": "Warchief’s Blessing and Might of Stormwind no longer affect players in Durotar, The Barrens, Elwynn Forest, Westfall, or Redridge Mountains.",
+          "notes": [
+            "Developers’ notes: These adjustments stem from our goal of protecting and nurturing social experiences, leaning in on the shared moment of celebrating in capital cities where players naturally gather before heading off to their next adventure. We also want all of the cities to be relevant places for obtaining these powerful benefits - not just Stormwind and Orgrimmar. We also recognize that having the Warchief’s Blessing and Might of Stormwind go to the low-level human and orc zones in a realmless world meant that low-level characters were perpetually powered up in a way that trivialized the early leveling experience and could create pressure to level only in those zones. A new character can still travel to their nearby capital city to obtain this buff."
+          ],
+          "subjects": [
+            {
+              "name": "Warchief's Blessing",
+              "type": "spell",
+              "kind": "spell",
+              "class": null,
+              "tree": null,
+              "icon": "spell_arcane_teleportorgrimmar",
+              "source": "client",
+              "verified": true
+            },
+            {
+              "name": "Might of Stormwind",
+              "type": "spell",
+              "kind": "spell",
+              "class": null,
+              "tree": null,
+              "icon": "spell_arcane_teleportstormwind",
+              "source": "client",
+              "verified": true
+            }
+          ],
+          "tags": [
+            "other"
+          ]
+        },
+        {
+          "id": "2026-12-09-005",
+          "scope": "general",
+          "category": "Items and Spells",
+          "class": null,
+          "spec": null,
+          "group": null,
+          "text": "Darkmoon Faire Decks are now operational.",
+          "notes": [],
+          "subjects": [],
+          "tags": [
+            "events"
+          ]
+        },
+        {
+          "id": "2026-12-09-006",
+          "scope": "general",
+          "category": "Professions",
+          "class": null,
+          "spec": null,
+          "group": "Enchanting",
+          "text": "Enchant Bracer - Lesser Deflection and Enchant Necklace - Deflection now grant their stated +5 Defense (was incorrectly +2).",
+          "notes": [],
+          "subjects": [
+            {
+              "name": "Lesser Deflection",
+              "type": "spell",
+              "kind": "spell",
+              "class": null,
+              "tree": null,
+              "icon": "temp",
+              "source": "wowhead"
+            },
+            {
+              "name": "Deflection",
+              "type": "spell",
+              "kind": "talent",
+              "class": "rogue",
+              "tree": "combat",
+              "icon": "ability_parry",
+              "source": "client",
+              "verified": true
+            },
+            {
+              "name": "Defense",
+              "type": "spell",
+              "kind": "spell",
+              "class": null,
+              "tree": null,
+              "icon": "ability_racial_shadowmeld",
+              "source": "client",
+              "verified": true
+            }
+          ],
+          "tags": [
+            "class:rogue",
+            "spec:rogue/combat",
+            "talent",
+            "professions"
+          ]
+        },
+        {
+          "id": "2026-12-09-007",
+          "scope": "general",
+          "category": "Quests",
+          "class": null,
+          "spec": null,
+          "group": null,
+          "text": "“The Man in the Iron Chains\" can now be handed in to Mason Connery at the entrance to Alcaz Prison after being freed from his cell near the final boss of the dungeon.",
+          "notes": [],
+          "subjects": [],
+          "tags": [
+            "dungeons",
+            "quests"
+          ]
+        },
+        {
+          "id": "2026-12-09-008",
+          "scope": "general",
+          "category": "Quests",
+          "class": null,
+          "spec": null,
+          "group": null,
+          "text": "Paladin players may now purchase \"The Bloody Missive\" quest starter item from Bartender Lillian at the Theramore Inn if they fail to loot the item or lose the item after completing the quest \"Elrick, Paladin of the Silver Hand\".",
+          "notes": [],
+          "subjects": [],
+          "tags": [
+            "class:paladin",
+            "quests"
+          ]
+        },
+        {
+          "id": "2026-12-09-009",
+          "scope": "general",
+          "category": "Quests",
+          "class": null,
+          "spec": null,
+          "group": null,
+          "text": "Searing Gorge - Significantly reduced the time it takes for players to be eligible to loot the Twilight Artifact for the quest \"Release Them\".",
+          "notes": [],
+          "subjects": [],
+          "tags": [
+            "quests"
+          ]
+        },
+        {
+          "id": "2026-12-09-010",
+          "scope": "general",
+          "category": "Quests",
+          "class": null,
+          "spec": null,
+          "group": null,
+          "text": "Adjusted the respawn time for Magregan Deepshadow for \"Amulet of Secrets\".",
+          "notes": [],
+          "subjects": [],
+          "tags": [
+            "quests"
+          ]
+        },
+        {
+          "id": "2026-12-09-011",
+          "scope": "general",
+          "category": "Quests",
+          "class": null,
+          "spec": null,
+          "group": null,
+          "text": "Improved the ability for Carved Figurine to be interactable by gamepad users on the quest “Wet Job”.",
+          "notes": [],
+          "subjects": [],
+          "tags": [
+            "quests"
+          ]
+        }
+      ]
+    },
     {
       "date": "2026-12-08",
       "kind": "hotfix",
