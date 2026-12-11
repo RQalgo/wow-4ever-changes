@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-11T05:47:39Z",
+  "generatedAt": "2026-12-11T23:16:06Z",
   "source": {
     "title": "WoW: Forever Hotfixes",
     "url": "https://news.blizzard.com/en-us/article/24315281"
@@ -22,6 +22,48 @@
     }
   ],
   "days": [
+    {
+      "date": "2026-12-11",
+      "kind": "dev",
+      "title": null,
+      "sourceUrl": null,
+      "label": "December 11, 2026",
+      "changes": [
+        {
+          "id": "2026-12-11-d001",
+          "scope": "general",
+          "category": "Dev Posts",
+          "class": null,
+          "spec": null,
+          "group": null,
+          "text": "Adjustments to Consumables are Now Live - December 11",
+          "notes": [
+            "Over the first 48 hours of raids and the adjustments that we made to encounters yesterday, we’ve been keeping a close eye on raid consumable usage and costs. We want preparing for raid night to feel rewarding, and we want to keep gathering, Alchemy, and endgame dungeons meaningful.",
+            "Combined with shorter, smoother boss encounters reducing wipe re-buffs and mana strain, we’ve completed a set of…"
+          ],
+          "url": "https://us.forums.blizzard.com/en/wow/t/adjustments-to-consumables-are-now-live-december-11/2447585/1",
+          "author": "Kaivax",
+          "authorTitle": "Community Manager",
+          "postNumber": 1,
+          "subjects": [
+            {
+              "name": "Alchemy",
+              "type": "spell",
+              "kind": "spell",
+              "class": null,
+              "tree": null,
+              "icon": "trade_alchemy",
+              "source": "client",
+              "verified": true
+            }
+          ],
+          "tags": [
+            "dungeons",
+            "professions"
+          ]
+        }
+      ]
+    },
     {
       "date": "2026-12-10",
       "kind": "hotfix",

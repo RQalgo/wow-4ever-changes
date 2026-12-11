@@ -31,6 +31,7 @@
   "addressed": null,
   "addressing": null,
   "adjustments": null,
+  "adjustments to consumables": null,
   "advanced": null,
   "adventure": null,
   "adventure in wow": null,
@@ -69,6 +70,13 @@
   "ala'ro": null,
   "alba fairmoon": null,
   "alcaz prison": null,
+  "alchemy": {
+    "name": "Alchemy",
+    "type": "spell",
+    "kind": "spell",
+    "class": null,
+    "icon": "trade_alchemy"
+  },
   "alliance in eu roleplay-pvp": null,
   "alliance outrunners": null,
   "alliance-equivalent": null,
@@ -910,6 +918,7 @@
   "combat potion": null,
   "combat text": null,
   "combat text for self": null,
+  "combined": null,
   "combo": {
     "name": "Combo",
     "type": "spell",
@@ -1678,6 +1687,7 @@
   },
   "elite": null,
   "elite guards": null,
+  "elixirs": null,
   "elusiveness": {
     "name": "Elusiveness",
     "type": "spell",
@@ -3320,6 +3330,7 @@
     "class": "warrior",
     "icon": "ability_warrior_secondwind"
   },
+  "live": null,
   "location": null,
   "locations": null,
   "loch modan": null,
