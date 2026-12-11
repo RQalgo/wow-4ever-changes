@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-10T09:27:08Z",
+  "generatedAt": "2026-12-11T05:47:39Z",
   "source": {
     "title": "WoW: Forever Hotfixes",
     "url": "https://news.blizzard.com/en-us/article/24315281"
@@ -22,6 +22,1339 @@
     }
   ],
   "days": [
+    {
+      "date": "2026-12-10",
+      "kind": "hotfix",
+      "title": null,
+      "sourceUrl": "https://news.blizzard.com/en-us/article/24315281",
+      "label": "December 10, 2026",
+      "changes": [
+        {
+          "id": "2026-12-10-001",
+          "scope": "class",
+          "category": "Classes",
+          "class": "hunter",
+          "spec": null,
+          "group": null,
+          "text": "Fixed an issue where Explosive Trap was not hitting consistently on targets.",
+          "notes": [],
+          "subjects": [
+            {
+              "name": "Explosive Trap",
+              "type": "spell",
+              "kind": "ability",
+              "class": "hunter",
+              "tree": "survival",
+              "icon": "spell_fire_selfdestruct",
+              "source": "client",
+              "verified": true
+            }
+          ],
+          "tags": [
+            "class:hunter",
+            "bugfix"
+          ]
+        },
+        {
+          "id": "2026-12-10-002",
+          "scope": "class",
+          "category": "Classes",
+          "class": "hunter",
+          "spec": null,
+          "group": null,
+          "text": "Fixed an issue where Explosive Trap was not able to be present on targets by multiple Hunters at the same time.",
+          "notes": [],
+          "subjects": [
+            {
+              "name": "Explosive Trap",
+              "type": "spell",
+              "kind": "ability",
+              "class": "hunter",
+              "tree": "survival",
+              "icon": "spell_fire_selfdestruct",
+              "source": "client",
+              "verified": true
+            }
+          ],
+          "tags": [
+            "class:hunter",
+            "bugfix"
+          ]
+        },
+        {
+          "id": "2026-12-10-003",
+          "scope": "class",
+          "category": "Classes",
+          "class": "hunter",
+          "spec": null,
+          "group": null,
+          "text": "Fixed an issue where Explosive Trap was not activating Entrapment.",
+          "notes": [],
+          "subjects": [
+            {
+              "name": "Explosive Trap",
+              "type": "spell",
+              "kind": "ability",
+              "class": "hunter",
+              "tree": "survival",
+              "icon": "spell_fire_selfdestruct",
+              "source": "client",
+              "verified": true
+            },
+            {
+              "name": "Entrapment",
+              "type": "spell",
+              "kind": "talent",
+              "class": "hunter",
+              "tree": "survival",
+              "icon": "spell_nature_stranglevines",
+              "source": "client",
+              "verified": true
+            }
+          ],
+          "tags": [
+            "class:hunter",
+            "spec:hunter/survival",
+            "talent",
+            "bugfix"
+          ]
+        },
+        {
+          "id": "2026-12-10-004",
+          "scope": "class",
+          "category": "Classes",
+          "class": "hunter",
+          "spec": null,
+          "group": null,
+          "text": "Fixed an issue where Frost Trap was not able to be present on targets by multiple Hunters at the same time.",
+          "notes": [],
+          "subjects": [
+            {
+              "name": "Frost Trap",
+              "type": "spell",
+              "kind": "ability",
+              "class": "hunter",
+              "tree": "survival",
+              "icon": "spell_frost_freezingbreath",
+              "source": "client",
+              "verified": true
+            }
+          ],
+          "tags": [
+            "class:hunter",
+            "bugfix"
+          ]
+        },
+        {
+          "id": "2026-12-10-005",
+          "scope": "general",
+          "category": "Dungeons and Raids",
+          "class": null,
+          "spec": null,
+          "group": "Blackrock Spire",
+          "text": "Rend Blackhand, Pyroguard Emberseer, and Lord Valthalak are now classified as Elite.",
+          "notes": [],
+          "subjects": [],
+          "tags": [
+            "dungeons"
+          ]
+        },
+        {
+          "id": "2026-12-10-006",
+          "scope": "general",
+          "category": "Dungeons and Raids",
+          "class": null,
+          "spec": null,
+          "group": "Blackrock Spire",
+          "text": "Chromatic Elite Guards now respawn with General Drakkisath.",
+          "notes": [],
+          "subjects": [],
+          "tags": [
+            "dungeons"
+          ]
+        },
+        {
+          "id": "2026-12-10-007",
+          "scope": "general",
+          "category": "Dungeons and Raids",
+          "class": null,
+          "spec": null,
+          "group": "Ruins of Lordaeron",
+          "text": "Ghoul Plague has had its effect reduced.",
+          "notes": [],
+          "subjects": [
+            {
+              "name": "Ghoul Plague",
+              "type": "spell",
+              "kind": "spell",
+              "class": null,
+              "tree": null,
+              "icon": "spell_holy_harmundeadaura",
+              "source": "client",
+              "verified": true
+            }
+          ],
+          "tags": [
+            "other"
+          ]
+        },
+        {
+          "id": "2026-12-10-008",
+          "scope": "general",
+          "category": "Dungeons and Raids",
+          "class": null,
+          "spec": null,
+          "group": null,
+          "text": "Developers’ notes: We want WoW Forever raids to have a steady and satisfying difficulty curve. Raid encounters should generally be approachable for a wide variety of raid groups, particularly those who are experiencing success in endgame dungeons such as Upper Blackrock Spire, Stratholme, Scholomance, and Shaper's Terrace. Being able to make appreciable progress through a large raid like Hyjal Summit or Barrow Deeps in your first foray into the dungeon should be the goal for those groups. Many of the early bosses in the raids simply do too much damage or have too much health, and the healing requirements are higher than we'd like.",
+          "notes": [],
+          "subjects": [],
+          "tags": [
+            "dungeons"
+          ]
+        },
+        {
+          "id": "2026-12-10-009",
+          "scope": "general",
+          "category": "Dungeons and Raids",
+          "class": null,
+          "spec": null,
+          "group": "Barrow Deeps",
+          "text": "All enemies’ melee damage reduced by 25%.",
+          "notes": [],
+          "subjects": [],
+          "tags": [
+            "other"
+          ]
+        },
+        {
+          "id": "2026-12-10-010",
+          "scope": "general",
+          "category": "Dungeons and Raids",
+          "class": null,
+          "spec": null,
+          "group": "Barrow Deeps",
+          "text": "Deepfrost Webspinner’s Poison Spray damage reduced by 12%.",
+          "notes": [],
+          "subjects": [
+            {
+              "name": "Poison Spray",
+              "type": "spell",
+              "kind": "spell",
+              "class": null,
+              "tree": null,
+              "icon": "spell_nature_corrosivebreath",
+              "source": "client",
+              "verified": true
+            }
+          ],
+          "tags": [
+            "other"
+          ]
+        },
+        {
+          "id": "2026-12-10-011",
+          "scope": "general",
+          "category": "Dungeons and Raids",
+          "class": null,
+          "spec": null,
+          "group": "Barrow Deeps",
+          "text": "Deepfrost Matriarch’s Poison Charge periodic damage now ticks less frequently.",
+          "notes": [],
+          "subjects": [
+            {
+              "name": "Poison Charge",
+              "type": "spell",
+              "kind": "spell",
+              "class": null,
+              "tree": null,
+              "icon": "spell_nature_corrosivebreath",
+              "source": "client",
+              "verified": true
+            }
+          ],
+          "tags": [
+            "other"
+          ]
+        },
+        {
+          "id": "2026-12-10-012",
+          "scope": "general",
+          "category": "Dungeons and Raids",
+          "class": null,
+          "spec": null,
+          "group": "Barrow Deeps",
+          "text": "Deepscar Wendigo’s Frost Breath damage reduced by 10%.",
+          "notes": [],
+          "subjects": [
+            {
+              "name": "Frost Breath",
+              "type": "spell",
+              "kind": "spell",
+              "class": null,
+              "tree": null,
+              "icon": "spell_frost_frostnova",
+              "source": "client",
+              "verified": true
+            }
+          ],
+          "tags": [
+            "other"
+          ]
+        },
+        {
+          "id": "2026-12-10-013",
+          "scope": "general",
+          "category": "Dungeons and Raids",
+          "class": null,
+          "spec": null,
+          "group": "Barrow Deeps",
+          "text": "Deepscar Brute’s War Stomp damage reduced by 30%, Cleave damage reduced by 40%, Cleave now chains to 3 targets (was 5), and Execute damage reduced by 30%.",
+          "notes": [],
+          "subjects": [
+            {
+              "name": "War Stomp",
+              "type": "spell",
+              "kind": "spell",
+              "class": null,
+              "tree": null,
+              "icon": "ability_bullrush",
+              "source": "client",
+              "verified": false
+            },
+            {
+              "name": "Cleave",
+              "type": "spell",
+              "kind": "ability",
+              "class": "warrior",
+              "tree": "fury",
+              "icon": "ability_warrior_cleave",
+              "source": "client",
+              "verified": true
+            },
+            {
+              "name": "Execute",
+              "type": "spell",
+              "kind": "ability",
+              "class": "warrior",
+              "tree": "fury",
+              "icon": "inv_sword_48",
+              "source": "client",
+              "verified": true
+            }
+          ],
+          "tags": [
+            "class:warrior",
+            "other"
+          ]
+        },
+        {
+          "id": "2026-12-10-014",
+          "scope": "general",
+          "category": "Dungeons and Raids",
+          "class": null,
+          "spec": null,
+          "group": "Barrow Deeps",
+          "text": "Deepscar Hunter’s Rend Flesh damage reduced by 10%.",
+          "notes": [],
+          "subjects": [
+            {
+              "name": "Rend Flesh",
+              "type": "spell",
+              "kind": "spell",
+              "class": null,
+              "tree": null,
+              "icon": "ability_ghoulfrenzy",
+              "source": "client",
+              "verified": true
+            }
+          ],
+          "tags": [
+            "other"
+          ]
+        },
+        {
+          "id": "2026-12-10-015",
+          "scope": "general",
+          "category": "Dungeons and Raids",
+          "class": null,
+          "spec": null,
+          "group": "Barrow Deeps › Chillhowl",
+          "text": "Health reduced by 20%.",
+          "notes": [],
+          "subjects": [],
+          "tags": [
+            "other"
+          ]
+        },
+        {
+          "id": "2026-12-10-016",
+          "scope": "general",
+          "category": "Dungeons and Raids",
+          "class": null,
+          "spec": null,
+          "group": "Barrow Deeps › Chillhowl",
+          "text": "Blizzard damage reduced by 10%.",
+          "notes": [],
+          "subjects": [
+            {
+              "name": "Blizzard",
+              "type": "spell",
+              "kind": "ability",
+              "class": "mage",
+              "tree": "frost",
+              "icon": "spell_frost_icestorm",
+              "source": "client",
+              "verified": true
+            }
+          ],
+          "tags": [
+            "class:mage",
+            "other"
+          ]
+        },
+        {
+          "id": "2026-12-10-017",
+          "scope": "general",
+          "category": "Dungeons and Raids",
+          "class": null,
+          "spec": null,
+          "group": "Barrow Deeps › Chillhowl",
+          "text": "Fixed an issue that was causing Stalagmite Upheaval hitting a player twice from a single cast.",
+          "notes": [],
+          "subjects": [],
+          "tags": [
+            "bugfix"
+          ]
+        },
+        {
+          "id": "2026-12-10-018",
+          "scope": "general",
+          "category": "Dungeons and Raids",
+          "class": null,
+          "spec": null,
+          "group": "Barrow Deeps › Khalith the Dreadspinner",
+          "text": "Broodweaver Arrax health reduced by 10%.",
+          "notes": [],
+          "subjects": [],
+          "tags": [
+            "other"
+          ]
+        },
+        {
+          "id": "2026-12-10-019",
+          "scope": "general",
+          "category": "Dungeons and Raids",
+          "class": null,
+          "spec": null,
+          "group": "Barrow Deeps › Khalith the Dreadspinner",
+          "text": "Khalith the Dreadspinner health reduced by 10%.",
+          "notes": [],
+          "subjects": [],
+          "tags": [
+            "other"
+          ]
+        },
+        {
+          "id": "2026-12-10-020",
+          "scope": "general",
+          "category": "Dungeons and Raids",
+          "class": null,
+          "spec": null,
+          "group": "Barrow Deeps › Khalith the Dreadspinner",
+          "text": "Ruinous Blight initial hit damage reduced by 10%. Damage over time remains unchanged.",
+          "notes": [],
+          "subjects": [],
+          "tags": [
+            "other"
+          ]
+        },
+        {
+          "id": "2026-12-10-021",
+          "scope": "general",
+          "category": "Dungeons and Raids",
+          "class": null,
+          "spec": null,
+          "group": "Barrow Deeps › Amethrax",
+          "text": "Geode Pulse damage reduced by 10%.",
+          "notes": [],
+          "subjects": [
+            {
+              "name": "Geode Pulse",
+              "type": "spell",
+              "kind": "spell",
+              "class": null,
+              "tree": null,
+              "icon": "spell_mage_focusingcrystal",
+              "source": "wowhead"
+            }
+          ],
+          "tags": [
+            "other"
+          ]
+        },
+        {
+          "id": "2026-12-10-022",
+          "scope": "general",
+          "category": "Dungeons and Raids",
+          "class": null,
+          "spec": null,
+          "group": "Barrow Deeps › Elder Tangleclaw",
+          "text": "All four totems (Earth, Fire, Wind, Water) health reduced by 20%.",
+          "notes": [],
+          "subjects": [],
+          "tags": [
+            "other"
+          ]
+        },
+        {
+          "id": "2026-12-10-023",
+          "scope": "general",
+          "category": "Dungeons and Raids",
+          "class": null,
+          "spec": null,
+          "group": "Barrow Deeps › Elder Tangleclaw",
+          "text": "Elder Tangleclaw health reduced by 20%.",
+          "notes": [],
+          "subjects": [],
+          "tags": [
+            "other"
+          ]
+        },
+        {
+          "id": "2026-12-10-024",
+          "scope": "general",
+          "category": "Dungeons and Raids",
+          "class": null,
+          "spec": null,
+          "group": "Barrow Deeps › Elder Tangleclaw",
+          "text": "Crushing Waters health reduced by 20%.",
+          "notes": [],
+          "subjects": [
+            {
+              "name": "Crushing Waters",
+              "type": "spell",
+              "kind": "spell",
+              "class": null,
+              "tree": null,
+              "icon": "trade_engineering",
+              "source": "wowhead"
+            }
+          ],
+          "tags": [
+            "other"
+          ]
+        },
+        {
+          "id": "2026-12-10-025",
+          "scope": "general",
+          "category": "Dungeons and Raids",
+          "class": null,
+          "spec": null,
+          "group": "Barrow Deeps › Well of Sorrow",
+          "text": "Health reduced by 20%.",
+          "notes": [],
+          "subjects": [],
+          "tags": [
+            "other"
+          ]
+        },
+        {
+          "id": "2026-12-10-026",
+          "scope": "general",
+          "category": "Dungeons and Raids",
+          "class": null,
+          "spec": null,
+          "group": "Barrow Deeps › Well of Sorrow",
+          "text": "Power Overwhelming damage reduced by 20% per stack.",
+          "notes": [],
+          "subjects": [],
+          "tags": [
+            "other"
+          ]
+        },
+        {
+          "id": "2026-12-10-027",
+          "scope": "general",
+          "category": "Dungeons and Raids",
+          "class": null,
+          "spec": null,
+          "group": "Barrow Deeps › Well of Sorrow",
+          "text": "Corrupted Tears health reduced by 20%.",
+          "notes": [],
+          "subjects": [
+            {
+              "name": "Corrupted Tears",
+              "type": "spell",
+              "kind": "spell",
+              "class": null,
+              "tree": null,
+              "icon": "ability_creature_poison_06",
+              "source": "client",
+              "verified": true
+            }
+          ],
+          "tags": [
+            "other"
+          ]
+        },
+        {
+          "id": "2026-12-10-028",
+          "scope": "general",
+          "category": "Dungeons and Raids",
+          "class": null,
+          "spec": null,
+          "group": "Hyjal Summit",
+          "text": "All enemies’ melee damage reduced by 25%.",
+          "notes": [],
+          "subjects": [],
+          "tags": [
+            "other"
+          ]
+        },
+        {
+          "id": "2026-12-10-029",
+          "scope": "general",
+          "category": "Dungeons and Raids",
+          "class": null,
+          "spec": null,
+          "group": "Hyjal Summit",
+          "text": "Snow Giant Frostbolt Volley now impacts 10 targets (was 15) and damage increased by 20%.",
+          "notes": [],
+          "subjects": [
+            {
+              "name": "Frostbolt Volley",
+              "type": "spell",
+              "kind": "spell",
+              "class": null,
+              "tree": null,
+              "icon": "spell_frost_frostbolt02",
+              "source": "client",
+              "verified": true
+            }
+          ],
+          "tags": [
+            "other"
+          ]
+        },
+        {
+          "id": "2026-12-10-030",
+          "scope": "general",
+          "category": "Dungeons and Raids",
+          "class": null,
+          "spec": null,
+          "group": "Hyjal Summit",
+          "text": "Snow Giant Frostbolt Volley casts less frequently.",
+          "notes": [],
+          "subjects": [
+            {
+              "name": "Frostbolt Volley",
+              "type": "spell",
+              "kind": "spell",
+              "class": null,
+              "tree": null,
+              "icon": "spell_frost_frostbolt02",
+              "source": "client",
+              "verified": true
+            }
+          ],
+          "tags": [
+            "other"
+          ]
+        },
+        {
+          "id": "2026-12-10-031",
+          "scope": "general",
+          "category": "Dungeons and Raids",
+          "class": null,
+          "spec": null,
+          "group": "Hyjal Summit",
+          "text": "Snow Giant Frost Nova damage reduced by 50%.",
+          "notes": [],
+          "subjects": [
+            {
+              "name": "Frost Nova",
+              "type": "spell",
+              "kind": "ability",
+              "class": "mage",
+              "tree": "frost",
+              "icon": "spell_frost_frostnova",
+              "source": "client",
+              "verified": true
+            }
+          ],
+          "tags": [
+            "class:mage",
+            "other"
+          ]
+        },
+        {
+          "id": "2026-12-10-032",
+          "scope": "general",
+          "category": "Dungeons and Raids",
+          "class": null,
+          "spec": null,
+          "group": "Hyjal Summit › Bandalar",
+          "text": "Bandalar health reduced by 20%.",
+          "notes": [],
+          "subjects": [],
+          "tags": [
+            "other"
+          ]
+        },
+        {
+          "id": "2026-12-10-033",
+          "scope": "general",
+          "category": "Dungeons and Raids",
+          "class": null,
+          "spec": null,
+          "group": "Hyjal Summit › Bandalar",
+          "text": "Treants’ health reduced by 20%.",
+          "notes": [],
+          "subjects": [],
+          "tags": [
+            "other"
+          ]
+        },
+        {
+          "id": "2026-12-10-034",
+          "scope": "general",
+          "category": "Dungeons and Raids",
+          "class": null,
+          "spec": null,
+          "group": "Hyjal Summit › Bandalar",
+          "text": "Thorns aura damage reduced by 15%.",
+          "notes": [],
+          "subjects": [
+            {
+              "name": "Thorns",
+              "type": "spell",
+              "kind": "ability",
+              "class": "druid",
+              "tree": "balance",
+              "icon": "spell_nature_thorns",
+              "source": "client",
+              "verified": true
+            }
+          ],
+          "tags": [
+            "class:druid",
+            "other"
+          ]
+        },
+        {
+          "id": "2026-12-10-035",
+          "scope": "general",
+          "category": "Dungeons and Raids",
+          "class": null,
+          "spec": null,
+          "group": "Hyjal Summit › Time-Lost Battalion",
+          "text": "Chaotic Attack damage reduced by 10%.",
+          "notes": [],
+          "subjects": [
+            {
+              "name": "Chaotic Attack",
+              "type": "spell",
+              "kind": "spell",
+              "class": null,
+              "tree": null,
+              "icon": "creatureportrait_infernal_ball_02",
+              "source": "wowhead"
+            }
+          ],
+          "tags": [
+            "other"
+          ]
+        },
+        {
+          "id": "2026-12-10-036",
+          "scope": "general",
+          "category": "Dungeons and Raids",
+          "class": null,
+          "spec": null,
+          "group": "Hyjal Summit › Time-Lost Battalion",
+          "text": "Phasic Rend damage reduced by 10%.",
+          "notes": [],
+          "subjects": [
+            {
+              "name": "Phasic Rend",
+              "type": "spell",
+              "kind": "spell",
+              "class": null,
+              "tree": null,
+              "icon": "inv_jewelcrafting_90_reagent_purple",
+              "source": "wowhead"
+            }
+          ],
+          "tags": [
+            "other"
+          ]
+        },
+        {
+          "id": "2026-12-10-037",
+          "scope": "general",
+          "category": "Dungeons and Raids",
+          "class": null,
+          "spec": null,
+          "group": "Hyjal Summit › Old Gloomlurker",
+          "text": "Mist-Forgotten Horrors health reduced by 25%.",
+          "notes": [],
+          "subjects": [],
+          "tags": [
+            "other"
+          ]
+        },
+        {
+          "id": "2026-12-10-038",
+          "scope": "general",
+          "category": "Dungeons and Raids",
+          "class": null,
+          "spec": null,
+          "group": "Hyjal Summit › Old Gloomlurker",
+          "text": "Gruesome Wail damage reduced by 10%.",
+          "notes": [],
+          "subjects": [
+            {
+              "name": "Gruesome Wail",
+              "type": "spell",
+              "kind": "spell",
+              "class": null,
+              "tree": null,
+              "icon": "spell_shadow_deathscream",
+              "source": "client",
+              "verified": true
+            }
+          ],
+          "tags": [
+            "other"
+          ]
+        },
+        {
+          "id": "2026-12-10-039",
+          "scope": "general",
+          "category": "Dungeons and Raids",
+          "class": null,
+          "spec": null,
+          "group": "Hyjal Summit › Elder Minderel",
+          "text": "Ala'ro's health reduced by 10%.",
+          "notes": [],
+          "subjects": [],
+          "tags": [
+            "other"
+          ]
+        },
+        {
+          "id": "2026-12-10-040",
+          "scope": "general",
+          "category": "Dungeons and Raids",
+          "class": null,
+          "spec": null,
+          "group": "Hyjal Summit › Elder Minderel",
+          "text": "Elder Minderel's health reduced by 10%.",
+          "notes": [],
+          "subjects": [],
+          "tags": [
+            "other"
+          ]
+        },
+        {
+          "id": "2026-12-10-041",
+          "scope": "general",
+          "category": "Dungeons and Raids",
+          "class": null,
+          "spec": null,
+          "group": "Hyjal Summit › Elder Minderel",
+          "text": "Moonfire direct damage reduced by 10%.",
+          "notes": [],
+          "subjects": [
+            {
+              "name": "Moonfire",
+              "type": "spell",
+              "kind": "ability",
+              "class": "druid",
+              "tree": "balance",
+              "icon": "spell_nature_starfall",
+              "source": "client",
+              "verified": true
+            }
+          ],
+          "tags": [
+            "class:druid",
+            "other"
+          ]
+        },
+        {
+          "id": "2026-12-10-042",
+          "scope": "general",
+          "category": "Dungeons and Raids",
+          "class": null,
+          "spec": null,
+          "group": "Hyjal Summit › Elder Minderel",
+          "text": "Moonfire periodic damage reduced by 10%.",
+          "notes": [],
+          "subjects": [
+            {
+              "name": "Moonfire",
+              "type": "spell",
+              "kind": "ability",
+              "class": "druid",
+              "tree": "balance",
+              "icon": "spell_nature_starfall",
+              "source": "client",
+              "verified": true
+            }
+          ],
+          "tags": [
+            "class:druid",
+            "other"
+          ]
+        },
+        {
+          "id": "2026-12-10-043",
+          "scope": "general",
+          "category": "Dungeons and Raids",
+          "class": null,
+          "spec": null,
+          "group": "Hyjal Summit › Ancient of Decay",
+          "text": "Health reduced by 20%.",
+          "notes": [],
+          "subjects": [],
+          "tags": [
+            "other"
+          ]
+        },
+        {
+          "id": "2026-12-10-044",
+          "scope": "general",
+          "category": "Dungeons and Raids",
+          "class": null,
+          "spec": null,
+          "group": "Hyjal Summit › Ancient of Decay",
+          "text": "Mycosis damage reduced by 20%.",
+          "notes": [],
+          "subjects": [],
+          "tags": [
+            "other"
+          ]
+        },
+        {
+          "id": "2026-12-10-045",
+          "scope": "general",
+          "category": "Dungeons and Raids",
+          "class": null,
+          "spec": null,
+          "group": "Hyjal Summit › Gharalis",
+          "text": "Boiling Scream initial damage reduced by 10% and periodic damage reduced by 20%.",
+          "notes": [],
+          "subjects": [
+            {
+              "name": "Boiling Scream",
+              "type": "spell",
+              "kind": "spell",
+              "class": null,
+              "tree": null,
+              "icon": "ability_ironmaidens_corruptedblood",
+              "source": "client",
+              "verified": true
+            }
+          ],
+          "tags": [
+            "other"
+          ]
+        },
+        {
+          "id": "2026-12-10-046",
+          "scope": "general",
+          "category": "Dungeons and Raids",
+          "class": null,
+          "spec": null,
+          "group": "Hyjal Summit › Anara Chillwind",
+          "text": "Health reduced by 20%.",
+          "notes": [],
+          "subjects": [],
+          "tags": [
+            "other"
+          ]
+        },
+        {
+          "id": "2026-12-10-047",
+          "scope": "general",
+          "category": "Dungeons and Raids",
+          "class": null,
+          "spec": null,
+          "group": "Hyjal Summit › Anara Chillwind",
+          "text": "Lunar Cascade damage reduced by 20%.",
+          "notes": [],
+          "subjects": [
+            {
+              "name": "Lunar Cascade",
+              "type": "spell",
+              "kind": "spell",
+              "class": null,
+              "tree": null,
+              "icon": "spell_arcane_starfire",
+              "source": "client",
+              "verified": true
+            }
+          ],
+          "tags": [
+            "other"
+          ]
+        },
+        {
+          "id": "2026-12-10-048",
+          "scope": "general",
+          "category": "Dungeons and Raids",
+          "class": null,
+          "spec": null,
+          "group": "Hyjal Summit › Anara Chillwind",
+          "text": "Starfall impact time increased by 0.5 seconds.",
+          "notes": [],
+          "subjects": [
+            {
+              "name": "Starfall",
+              "type": "spell",
+              "kind": "ability",
+              "class": "druid",
+              "tree": "balance",
+              "icon": "ability_druid_starfall",
+              "source": "client",
+              "verified": true
+            }
+          ],
+          "tags": [
+            "class:druid",
+            "other"
+          ]
+        },
+        {
+          "id": "2026-12-10-049",
+          "scope": "general",
+          "category": "Dungeons and Raids",
+          "class": null,
+          "spec": null,
+          "group": "Hyjal Summit › Anara Chillwind",
+          "text": "Starfall now has a spell visual indicating its impact location.",
+          "notes": [],
+          "subjects": [
+            {
+              "name": "Starfall",
+              "type": "spell",
+              "kind": "ability",
+              "class": "druid",
+              "tree": "balance",
+              "icon": "ability_druid_starfall",
+              "source": "client",
+              "verified": true
+            }
+          ],
+          "tags": [
+            "class:druid",
+            "other"
+          ]
+        },
+        {
+          "id": "2026-12-10-050",
+          "scope": "general",
+          "category": "Dungeons and Raids",
+          "class": null,
+          "spec": null,
+          "group": "Hyjal Summit › Anara Chillwind",
+          "text": "Starfall now grabs the targets location when the cast completes and not slightly after.",
+          "notes": [],
+          "subjects": [
+            {
+              "name": "Starfall",
+              "type": "spell",
+              "kind": "ability",
+              "class": "druid",
+              "tree": "balance",
+              "icon": "ability_druid_starfall",
+              "source": "client",
+              "verified": true
+            }
+          ],
+          "tags": [
+            "class:druid",
+            "other"
+          ]
+        },
+        {
+          "id": "2026-12-10-051",
+          "scope": "general",
+          "category": "Dungeons and Raids",
+          "class": null,
+          "spec": null,
+          "group": "Hyjal Summit › Anara Chillwind",
+          "text": "Singularity periodic damage reduced by 20%.",
+          "notes": [],
+          "subjects": [
+            {
+              "name": "Singularity",
+              "type": "spell",
+              "kind": "spell",
+              "class": null,
+              "tree": null,
+              "icon": "ability_priest_cascade_shadow",
+              "source": "client",
+              "verified": true
+            }
+          ],
+          "tags": [
+            "other"
+          ]
+        },
+        {
+          "id": "2026-12-10-052",
+          "scope": "general",
+          "category": "Dungeons and Raids",
+          "class": null,
+          "spec": null,
+          "group": "Hyjal Summit › The Wild King",
+          "text": "Dreamfall damage reduced by 10%.",
+          "notes": [],
+          "subjects": [
+            {
+              "name": "Dreamfall",
+              "type": "spell",
+              "kind": "spell",
+              "class": null,
+              "tree": null,
+              "icon": "spell_druid_sunfall",
+              "source": "client",
+              "verified": true
+            }
+          ],
+          "tags": [
+            "other"
+          ]
+        },
+        {
+          "id": "2026-12-10-053",
+          "scope": "general",
+          "category": "Dungeons and Raids",
+          "class": null,
+          "spec": null,
+          "group": "Hyjal Summit › The Wild King",
+          "text": "Fixed an issue that sometimes prevented the Wild King from casting Dreamfall or Convoke the Spirits.",
+          "notes": [],
+          "subjects": [
+            {
+              "name": "Dreamfall",
+              "type": "spell",
+              "kind": "spell",
+              "class": null,
+              "tree": null,
+              "icon": "spell_druid_sunfall",
+              "source": "client",
+              "verified": true
+            },
+            {
+              "name": "Convoke the Spirits",
+              "type": "spell",
+              "kind": "spell",
+              "class": null,
+              "tree": null,
+              "icon": "spell_nature_wispsplode",
+              "source": "client",
+              "verified": true
+            }
+          ],
+          "tags": [
+            "bugfix"
+          ]
+        },
+        {
+          "id": "2026-12-10-054",
+          "scope": "general",
+          "category": "Enemies",
+          "class": null,
+          "spec": null,
+          "group": null,
+          "text": "Felbloood Scar - Ashen Acolyte will not always endlessly Shadow Bolt you from max range and should now have a chance to use additional spells in combat.",
+          "notes": [],
+          "subjects": [
+            {
+              "name": "Shadow Bolt",
+              "type": "spell",
+              "kind": "ability",
+              "class": "warlock",
+              "tree": "destruction",
+              "icon": "spell_shadow_shadowbolt",
+              "source": "client",
+              "verified": true
+            }
+          ],
+          "tags": [
+            "class:warlock",
+            "other"
+          ]
+        },
+        {
+          "id": "2026-12-10-055",
+          "scope": "general",
+          "category": "Enemies",
+          "class": null,
+          "spec": null,
+          "group": null,
+          "text": "Riverglades - Reduced the amount of healing from the Murloc Tideskimmer's Drink Healing Potion spell.",
+          "notes": [],
+          "subjects": [
+            {
+              "name": "Drink Healing Potion",
+              "type": "spell",
+              "kind": "spell",
+              "class": null,
+              "tree": null,
+              "icon": "spell_holy_heal",
+              "source": "client",
+              "verified": true
+            }
+          ],
+          "tags": [
+            "other"
+          ]
+        },
+        {
+          "id": "2026-12-10-056",
+          "scope": "general",
+          "category": "Enemies",
+          "class": null,
+          "spec": null,
+          "group": null,
+          "text": "Riverglades - Added a 1.5 second cast time to the Murloc Tideskimmer's Drink Healing Potion spell.",
+          "notes": [],
+          "subjects": [
+            {
+              "name": "Drink Healing Potion",
+              "type": "spell",
+              "kind": "spell",
+              "class": null,
+              "tree": null,
+              "icon": "spell_holy_heal",
+              "source": "client",
+              "verified": true
+            }
+          ],
+          "tags": [
+            "other"
+          ]
+        },
+        {
+          "id": "2026-12-10-057",
+          "scope": "general",
+          "category": "Items and Spells",
+          "class": null,
+          "spec": null,
+          "group": null,
+          "text": "The Draconic Infused Emblem is now correctly unique-equipped.",
+          "notes": [],
+          "subjects": [
+            {
+              "name": "Draconic Infused Emblem",
+              "type": "spell",
+              "kind": "spell",
+              "class": null,
+              "tree": null,
+              "icon": "inv_jewelry_talisman_09",
+              "source": "client",
+              "verified": true
+            }
+          ],
+          "tags": [
+            "other"
+          ]
+        },
+        {
+          "id": "2026-12-10-058",
+          "scope": "general",
+          "category": "Player versus Player",
+          "class": null,
+          "spec": null,
+          "group": "Warsong Gulch",
+          "text": "Increased honor gained from capturing the flag to 180 (was 80).",
+          "notes": [],
+          "subjects": [],
+          "tags": [
+            "pvp"
+          ]
+        },
+        {
+          "id": "2026-12-10-059",
+          "scope": "general",
+          "category": "Quests",
+          "class": null,
+          "spec": null,
+          "group": null,
+          "text": "Searing Gorge - \"Suntara Stones\" will now abandon if the Singed Letter is deleted, and vice versa. The Singed Letter object near Dorius' untimely demise is now available without having to escort Dorius to said demise first, if you have previously done so.",
+          "notes": [],
+          "subjects": [
+            {
+              "name": "Singed Letter",
+              "type": "item",
+              "kind": "item",
+              "class": null,
+              "tree": null,
+              "icon": "inv_letter_15",
+              "source": "client",
+              "verified": true
+            }
+          ],
+          "tags": [
+            "items",
+            "quests"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2026-12-10",
+      "kind": "dev",
+      "title": null,
+      "sourceUrl": null,
+      "label": "December 10, 2026",
+      "changes": [
+        {
+          "id": "2026-12-10-d001",
+          "scope": "general",
+          "category": "Dev Posts",
+          "class": null,
+          "spec": null,
+          "group": null,
+          "text": "The WoW Forever Podcast: Episode 10 - Game Design and Development Philosophy",
+          "notes": [],
+          "url": "https://us.forums.blizzard.com/en/wow/t/the-wow-forever-podcast-episode-10-game-design-and-development-philosophy/2446059/1",
+          "author": "Kaivax",
+          "authorTitle": "Community Manager",
+          "postNumber": 1,
+          "subjects": [],
+          "tags": [
+            "media"
+          ]
+        },
+        {
+          "id": "2026-12-10-d002",
+          "scope": "general",
+          "category": "Dev Posts",
+          "class": null,
+          "spec": null,
+          "group": null,
+          "text": "WoW Forever Raid Adjustments – December 10",
+          "notes": [
+            "It was a blast opening Barrow Deeps, Hyjal Summit, and Onyxia’s Lair yesterday and seeing so many players take their best shot(s) at the new encounters. We followed the proceedings very closely, and we’ve spent the last 24 hours developing some fine tuning for a few of the bosses that need it the most.",
+            "We want WoW Forever raids to have a steady and satisfying difficulty curve. Raid encounters…"
+          ],
+          "url": "https://us.forums.blizzard.com/en/wow/t/wow-forever-raid-adjustments-%E2%80%93-december-10/2446356/1",
+          "author": "Kaivax",
+          "authorTitle": "Community Manager",
+          "postNumber": 1,
+          "subjects": [],
+          "tags": [
+            "dungeons",
+            "quests"
+          ]
+        }
+      ]
+    },
     {
       "date": "2026-12-09",
       "kind": "hotfix",
