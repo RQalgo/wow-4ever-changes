@@ -15,6 +15,7 @@
   },
   "abomimable head": null,
   "about tech": null,
+  "absorb": null,
   "abyssal bubble": null,
   "accelerant": {
     "name": "Accelerant",
@@ -110,6 +111,8 @@
     "icon": "spell_holy_flashheal"
   },
   "analog targeting": null,
+  "ancient of decay": null,
+  "ancient of decay in hyjal summit": null,
   "ankh of life": {
     "name": "Ankh of Life",
     "type": "item",
@@ -190,6 +193,13 @@
     "kind": "spell",
     "class": null,
     "icon": "inv_ammo_arrow_01"
+  },
+  "arthas' tears": {
+    "name": "Arthas' Tears",
+    "type": "item",
+    "kind": "item",
+    "class": null,
+    "icon": "inv_misc_herb_13"
   },
   "artisan": null,
   "artisan's precision": {
@@ -518,6 +528,13 @@
     "class": "rogue",
     "icon": "inv_misc_ammo_gunpowder_01"
   },
+  "blindweed": {
+    "name": "Blindweed",
+    "type": "item",
+    "kind": "item",
+    "class": null,
+    "icon": "inv_misc_herb_14"
+  },
   "blink": {
     "name": "Blink",
     "type": "spell",
@@ -621,6 +638,7 @@
     "icon": "ability_ironmaidens_corruptedblood"
   },
   "bonsu": null,
+  "bonus to flash of light": null,
   "book bag": {
     "name": "Book Bag",
     "type": "item",
@@ -1087,6 +1105,13 @@
     "class": null,
     "icon": "inv_misc_gem_diamond_02"
   },
+  "crystal vial": {
+    "name": "Crystal Vial",
+    "type": "item",
+    "kind": "item",
+    "class": null,
+    "icon": "inv_potion_86"
+  },
   "cultivated": null,
   "cultivation": {
     "name": "Cultivation",
@@ -1158,6 +1183,13 @@
   "dark iron": null,
   "dark iron ambushers": null,
   "dark lady": null,
+  "dark rune": {
+    "name": "Dark Rune",
+    "type": "item",
+    "kind": "item",
+    "class": null,
+    "icon": "spell_shadow_sealofkings"
+  },
   "dark sacrifice": {
     "name": "Dark Sacrifice",
     "type": "spell",
@@ -1201,6 +1233,13 @@
     "icon": "inv_staff_22"
   },
   "deals": null,
+  "death lotus": {
+    "name": "Death Lotus",
+    "type": "item",
+    "kind": "item",
+    "class": null,
+    "icon": "inv_nulllotus_void"
+  },
   "death mark": {
     "name": "Death Mark",
     "type": "spell",
@@ -1227,6 +1266,7 @@
     "class": null,
     "icon": "ability_creature_cursed_02"
   },
+  "decay in hyjal summit": null,
   "december": null,
   "decrepit pylon protectors": null,
   "deep dives": null,
@@ -1365,6 +1405,13 @@
   "development philosophy": null,
   "development team": null,
   "deviate hides": null,
+  "devilsaur leather": {
+    "name": "Devilsaur Leather",
+    "type": "item",
+    "kind": "item",
+    "class": null,
+    "icon": "inv_misc_pelt_03"
+  },
   "devouring contagion": {
     "name": "Devouring Contagion",
     "type": "spell",
@@ -1421,6 +1468,7 @@
     "class": "shaman",
     "icon": "spell_nature_diseasecleansingtotem"
   },
+  "disenchanting": null,
   "disengage": {
     "name": "Disengage",
     "type": "spell",
@@ -1441,6 +1489,13 @@
     "kind": "ability",
     "class": "priest",
     "icon": "spell_holy_dispelmagic"
+  },
+  "distilled firewater": {
+    "name": "Distilled Firewater",
+    "type": "item",
+    "kind": "item",
+    "class": null,
+    "icon": "inv_potion_92"
   },
   "distract": {
     "name": "Distract",
@@ -1552,6 +1607,13 @@
     "kind": "spell",
     "class": null,
     "icon": "spell_druid_sunfall"
+  },
+  "dreamfoil": {
+    "name": "Dreamfoil",
+    "type": "item",
+    "kind": "item",
+    "class": null,
+    "icon": "inv_misc_herb_dreamfoil"
   },
   "dreamstate": {
     "name": "Dreamstate",
@@ -1687,6 +1749,90 @@
   },
   "elite": null,
   "elite guards": null,
+  "elixir of cunning": {
+    "name": "Elixir of Cunning",
+    "type": "item",
+    "kind": "item",
+    "class": null,
+    "icon": "inv_potion_166"
+  },
+  "elixir of ferocity": {
+    "name": "Elixir of Ferocity",
+    "type": "item",
+    "kind": "item",
+    "class": null,
+    "icon": "inv_potion_161"
+  },
+  "elixir of greater fortitude": {
+    "name": "Elixir of Greater Fortitude",
+    "type": "item",
+    "kind": "item",
+    "class": null,
+    "icon": "inv_potion_45"
+  },
+  "elixir of greater spirit": {
+    "name": "Elixir of Greater Spirit",
+    "type": "item",
+    "kind": "item",
+    "class": null,
+    "icon": "inv_potion_116"
+  },
+  "elixir of nature power": {
+    "name": "Elixir of Nature Power",
+    "type": "item",
+    "kind": "item",
+    "class": null,
+    "icon": "inv_potion_97"
+  },
+  "elixir of sages": {
+    "name": "Elixir of Sages",
+    "type": "item",
+    "kind": "item",
+    "class": null,
+    "icon": "inv_potion_165"
+  },
+  "elixir of shadow power": {
+    "name": "Elixir of Shadow Power",
+    "type": "item",
+    "kind": "item",
+    "class": null,
+    "icon": "inv_potion_48"
+  },
+  "elixir of the grizzly": {
+    "name": "Elixir of the Grizzly",
+    "type": "item",
+    "kind": "item",
+    "class": null,
+    "icon": "inv_potion_160"
+  },
+  "elixir of the owl": {
+    "name": "Elixir of the Owl",
+    "type": "item",
+    "kind": "item",
+    "class": null,
+    "icon": "inv_potion_164"
+  },
+  "elixir of the phalanx": {
+    "name": "Elixir of the Phalanx",
+    "type": "item",
+    "kind": "item",
+    "class": null,
+    "icon": "trade_alchemy_dpotion_a25"
+  },
+  "elixir of the whale": {
+    "name": "Elixir of the Whale",
+    "type": "item",
+    "kind": "item",
+    "class": null,
+    "icon": "inv_potion_163"
+  },
+  "elixir of wicked regeneration": {
+    "name": "Elixir of Wicked Regeneration",
+    "type": "item",
+    "kind": "item",
+    "class": null,
+    "icon": "trade_alchemy_dpotion_a22"
+  },
   "elixirs": null,
   "elusiveness": {
     "name": "Elusiveness",
@@ -1768,6 +1914,7 @@
   },
   "eww": null,
   "exalted": null,
+  "example": null,
   "excavation site: wetlands": null,
   "execute": {
     "name": "Execute",
@@ -1951,6 +2098,13 @@
     "class": "mage",
     "icon": "spell_fire_soulburn"
   },
+  "fire ward": {
+    "name": "Fire Ward",
+    "type": "spell",
+    "kind": "ability",
+    "class": "mage",
+    "icon": "spell_fire_firearmor"
+  },
   "fire-based and frost-based": null,
   "fireball": {
     "name": "Fireball",
@@ -2013,6 +2167,34 @@
     "type": "spell",
     "icon": "ability_rogue_restlessblades"
   },
+  "flask of chromatic resistance": {
+    "name": "Flask of Chromatic Resistance",
+    "type": "item",
+    "kind": "item",
+    "class": null,
+    "icon": "inv_potion_48"
+  },
+  "flask of distilled wisdom": {
+    "name": "Flask of Distilled Wisdom",
+    "type": "item",
+    "kind": "item",
+    "class": null,
+    "icon": "inv_potion_97"
+  },
+  "flask of supreme power": {
+    "name": "Flask of Supreme Power",
+    "type": "item",
+    "kind": "item",
+    "class": null,
+    "icon": "inv_potion_41"
+  },
+  "flask of the titans": {
+    "name": "Flask of the Titans",
+    "type": "item",
+    "kind": "item",
+    "class": null,
+    "icon": "inv_potion_62"
+  },
   "flawless execution": {
     "name": "Flawless Execution",
     "type": "spell",
@@ -2059,6 +2241,7 @@
   "forever podcast": null,
   "forever podcast ep": null,
   "forever podcast: episode": null,
+  "forever raid items update incoming": null,
   "forever raid overview": null,
   "forever revealed": null,
   "forever short story": null,
@@ -2248,6 +2431,13 @@
   "get ready": null,
   "get ready for raiding": null,
   "get to know the world of warcraft": null,
+  "ghost mushroom": {
+    "name": "Ghost Mushroom",
+    "type": "item",
+    "kind": "item",
+    "class": null,
+    "icon": "inv_mushroom_08"
+  },
   "ghost wolf": {
     "name": "Ghost Wolf",
     "type": "spell",
@@ -2326,6 +2516,13 @@
   "gold": null,
   "gold mine": null,
   "golden power cores": null,
+  "golden sansam": {
+    "name": "Golden Sansam",
+    "type": "item",
+    "kind": "item",
+    "class": null,
+    "icon": "inv_misc_herb_sansamroot"
+  },
   "gor'marok": null,
   "gore drinker": {
     "name": "Gore Drinker",
@@ -2345,7 +2542,21 @@
   "gravelsnout diggers": null,
   "gravelysnout digger": null,
   "grayson shadowbreaker in the stormwind cathedral": null,
+  "greater arcane elixir": {
+    "name": "Greater Arcane Elixir",
+    "type": "item",
+    "kind": "item",
+    "class": null,
+    "icon": "inv_potion_109"
+  },
   "greater blessing of salvation": null,
+  "greater cleric's elixir": {
+    "name": "Greater Cleric's Elixir",
+    "type": "item",
+    "kind": "item",
+    "class": null,
+    "icon": "inv_potion_150"
+  },
   "greater friend of the library": null,
   "greater heal": {
     "name": "Greater Heal",
@@ -2353,6 +2564,13 @@
     "kind": "ability",
     "class": "priest",
     "icon": "spell_holy_greaterheal"
+  },
+  "greater mageblood elixir": {
+    "name": "Greater Mageblood Elixir",
+    "type": "item",
+    "kind": "item",
+    "class": null,
+    "icon": "inv_potion_168"
   },
   "greater magic wand": {
     "name": "Greater Magic Wand",
@@ -2393,6 +2611,13 @@
   "grimm tobacco": null,
   "grimoires": null,
   "grol'bolar quarry": null,
+  "gromsblood": {
+    "name": "Gromsblood",
+    "type": "item",
+    "kind": "item",
+    "class": null,
+    "icon": "inv_misc_herb_16"
+  },
   "grounding totem": {
     "name": "Grounding Totem",
     "type": "spell",
@@ -2563,6 +2788,13 @@
     "type": "spell",
     "icon": "spell_holy_devineaegis"
   },
+  "holy light": {
+    "name": "Holy Light",
+    "type": "spell",
+    "kind": "ability",
+    "class": "paladin",
+    "icon": "spell_holy_holybolt"
+  },
   "holy nova": {
     "name": "Holy Nova",
     "type": "spell",
@@ -2619,6 +2851,13 @@
   "hotfixes update": null,
   "howl attack power": null,
   "huey sunnydale": null,
+  "huge emerald": {
+    "name": "Huge Emerald",
+    "type": "item",
+    "kind": "item",
+    "class": null,
+    "icon": "inv_misc_gem_emerald_01"
+  },
   "human": null,
   "human spirit": null,
   "human warriors": null,
@@ -2672,6 +2911,13 @@
     "kind": "item",
     "class": null,
     "icon": "inv_axe_03"
+  },
+  "icecap": {
+    "name": "Icecap",
+    "type": "item",
+    "kind": "item",
+    "class": null,
+    "icon": "inv_misc_herb_icecap"
   },
   "icon for improved stings": null,
   "icon for predator's edge": null,
@@ -3057,6 +3303,7 @@
   "issues resolved for invite-a-friend players": null,
   "item": null,
   "item restoration": null,
+  "items update incoming": null,
   "ivar the foul": null,
   "jaina": null,
   "jang'thraze the protector": {
@@ -3157,6 +3404,7 @@
     "class": "warrior",
     "icon": "spell_holy_ashestoashes"
   },
+  "lasts": null,
   "latest beta build": null,
   "launch time": null,
   "lava burst": {
@@ -3364,6 +3612,27 @@
     "class": null,
     "icon": "spell_arcane_starfire"
   },
+  "lunar fire": {
+    "name": "Lunar Fire",
+    "type": "spell",
+    "kind": "spell",
+    "class": null,
+    "icon": "spell_nature_starfall"
+  },
+  "lunar mark": {
+    "name": "Lunar Mark",
+    "type": "spell",
+    "kind": "spell",
+    "class": null,
+    "icon": "spell_nature_moonglow"
+  },
+  "lunar venting": {
+    "name": "Lunar Venting",
+    "type": "spell",
+    "kind": "spell",
+    "class": null,
+    "icon": "spell_nature_wispsplode"
+  },
   "luremaster": {
     "name": "Luremaster",
     "type": "spell",
@@ -3414,13 +3683,41 @@
   "magregan deepshadow": null,
   "main": null,
   "main hand weapon": null,
+  "major frenzy potion": {
+    "name": "Major Frenzy Potion",
+    "type": "item",
+    "kind": "item",
+    "class": null,
+    "icon": "inv_potione_6"
+  },
+  "major mana potion": {
+    "name": "Major Mana Potion",
+    "type": "item",
+    "kind": "item",
+    "class": null,
+    "icon": "inv_potion_76"
+  },
   "major mattingly": null,
+  "major mender's potion": {
+    "name": "Major Mender's Potion",
+    "type": "item",
+    "kind": "item",
+    "class": null,
+    "icon": "inv_potione_2"
+  },
   "major recombobulator": {
     "name": "Major Recombobulator",
     "type": "item",
     "kind": "item",
     "class": null,
     "icon": "inv_misc_enggizmos_09"
+  },
+  "major spellblasting potion": {
+    "name": "Major Spellblasting Potion",
+    "type": "item",
+    "kind": "item",
+    "class": null,
+    "icon": "inv_potione_4"
   },
   "malduko cloudcrush": null,
   "malediction": {
@@ -3429,6 +3726,13 @@
     "kind": "spell",
     "class": "warlock",
     "icon": "spell_shadow_curseofachimonde"
+  },
+  "malleable essence of nature": {
+    "name": "Malleable Essence of Nature",
+    "type": "item",
+    "kind": "item",
+    "class": null,
+    "icon": "ability_druid_cyclone"
   },
   "man in the iron chains": null,
   "mana burn": {
@@ -3439,6 +3743,13 @@
     "icon": "spell_shadow_manaburn"
   },
   "mana potions": null,
+  "mana shield": {
+    "name": "Mana Shield",
+    "type": "spell",
+    "kind": "ability",
+    "class": "mage",
+    "icon": "spell_shadow_detectlesserinvisibility"
+  },
   "mana tide totem": {
     "name": "Mana Tide Totem",
     "type": "spell",
@@ -3553,6 +3864,13 @@
     "class": null,
     "icon": "spell_arcane_teleportstormwind"
   },
+  "mighty rage potion": {
+    "name": "Mighty Rage Potion",
+    "type": "item",
+    "kind": "item",
+    "class": "warrior",
+    "icon": "inv_potion_41"
+  },
   "mild spices": {
     "name": "Mild Spices",
     "type": "item",
@@ -3609,6 +3927,7 @@
   "mmmmm": null,
   "model": null,
   "modifier sides: swaps": null,
+  "monday": null,
   "money trade": null,
   "money transactions in wow": null,
   "moon": null,
@@ -3674,6 +3993,13 @@
   "motes of unstable magic": null,
   "mother fang": null,
   "mount hyjal": null,
+  "mountain silversage": {
+    "name": "Mountain Silversage",
+    "type": "item",
+    "kind": "item",
+    "class": null,
+    "icon": "inv_misc_herb_mountainsilversage"
+  },
   "mounted players": null,
   "movement impairing effects": null,
   "moving": null,
@@ -4010,6 +4336,13 @@
   "pirate": null,
   "pit of refuse": null,
   "pix xizzix": null,
+  "plaguebloom": {
+    "name": "Plaguebloom",
+    "type": "item",
+    "kind": "item",
+    "class": null,
+    "icon": "inv_misc_herb_plaguebloom"
+  },
   "plainsrunning": {
     "name": "Plainsrunning",
     "type": "spell",
@@ -4274,6 +4607,7 @@
   "raging blows": null,
   "raid and party": null,
   "raid frame manager": null,
+  "raid items update incoming": null,
   "raid overview": null,
   "raid sizes": null,
   "rake": {
@@ -4303,6 +4637,7 @@
     "class": null,
     "icon": "inv_bannerpvp_03"
   },
+  "ranks": null,
   "ranks of imp's firebolt": null,
   "rare": null,
   "rattlegore": null,
@@ -4313,6 +4648,13 @@
   },
   "ravage and pounce": null,
   "ravage: weapon": null,
+  "raw winter squid": {
+    "name": "Raw Winter Squid",
+    "type": "item",
+    "kind": "item",
+    "class": null,
+    "icon": "inv_misc_fish_13"
+  },
   "ray traced shadows": null,
   "razorfen downs": null,
   "razorlash root": {
@@ -5236,6 +5578,20 @@
   },
   "stolen weapons": null,
   "stones in shen'dar highlands": null,
+  "stonescale eel": {
+    "name": "Stonescale Eel",
+    "type": "item",
+    "kind": "item",
+    "class": null,
+    "icon": "inv_misc_fish_11"
+  },
+  "stonescale oil": {
+    "name": "Stonescale Oil",
+    "type": "item",
+    "kind": "item",
+    "class": null,
+    "icon": "inv_potion_68"
+  },
   "stonetalon mountains": null,
   "storm crystals": null,
   "stormshroud armor": {
@@ -5320,6 +5676,20 @@
     "class": "warrior",
     "icon": "ability_warrior_sunder"
   },
+  "sungrass": {
+    "name": "Sungrass",
+    "type": "item",
+    "kind": "item",
+    "class": null,
+    "icon": "inv_misc_herb_18"
+  },
+  "superior mana potion": {
+    "name": "Superior Mana Potion",
+    "type": "item",
+    "kind": "item",
+    "class": null,
+    "icon": "inv_potion_74"
+  },
   "surveyors": null,
   "surveyour": null,
   "survive": null,
@@ -5373,6 +5743,7 @@
     "icon": "ability_meleedamage"
   },
   "sylvanas windrunner": null,
+  "sylvestris dusksong": null,
   "symbol of life": {
     "name": "Symbol of Life",
     "type": "item",
@@ -5777,10 +6148,12 @@
     "icon": "spell_holy_unyieldingfaith"
   },
   "up on classes": null,
+  "update incoming": null,
   "upper blackrock spire": null,
   "ursula deline": null,
   "use compact action bar": null,
   "users": null,
+  "vaelorian in hyjal summit": null,
   "valanaar": null,
   "vale screamers": null,
   "valthalak laid to rest": null,
@@ -6029,6 +6402,14 @@
   "winter's chill: bonus": null,
   "winter's chill: bonus to cone of cold": null,
   "winter's chill: redesigned": null,
+  "winterfall firewater": {
+    "name": "Winterfall Firewater",
+    "type": "item",
+    "kind": "item",
+    "class": null,
+    "icon": "inv_potion_92"
+  },
+  "winterspring": null,
   "wisp form": null,
   "witch doctor ti'ik": null,
   "witch doctor zum'rah": null,
@@ -6073,6 +6454,7 @@
   "wow forever beta celebration": null,
   "wow forever podcast": null,
   "wow forever podcast: episode": null,
+  "wow forever raid items update incoming": null,
   "wow portal room": null,
   "wrack": {
     "name": "Wrack",

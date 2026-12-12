@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-11T23:16:06Z",
+  "generatedAt": "2026-12-12T14:42:02Z",
   "source": {
     "title": "WoW: Forever Hotfixes",
     "url": "https://news.blizzard.com/en-us/article/24315281"
@@ -22,6 +22,1670 @@
     }
   ],
   "days": [
+    {
+      "date": "2026-12-11",
+      "kind": "hotfix",
+      "title": null,
+      "sourceUrl": "https://news.blizzard.com/en-us/article/24315281",
+      "label": "December 11, 2026",
+      "changes": [
+        {
+          "id": "2026-12-11-001",
+          "scope": "class",
+          "category": "Classes",
+          "class": null,
+          "spec": null,
+          "group": null,
+          "text": "Developers’ notes: Several damage absorb spells and Drain Life have been increased in effectiveness for their lower-rank versions, to better reflect current player Health calculations. The intent is to improve leveling gameplay without increasing player power at level 60.",
+          "notes": [],
+          "subjects": [
+            {
+              "name": "Drain Life",
+              "type": "spell",
+              "kind": "ability",
+              "class": "warlock",
+              "tree": "affliction",
+              "icon": "spell_shadow_lifedrain02",
+              "source": "client",
+              "verified": true
+            }
+          ],
+          "tags": [
+            "class:warlock"
+          ]
+        },
+        {
+          "id": "2026-12-11-002",
+          "scope": "class",
+          "category": "Classes",
+          "class": "mage",
+          "spec": null,
+          "group": null,
+          "text": "Ice Barrier base points of Ranks 1 and 2 increased by 20% and Rank 3 by 10%. Rank 4 unchanged.",
+          "notes": [],
+          "subjects": [
+            {
+              "name": "Ice Barrier",
+              "type": "spell",
+              "kind": "talent",
+              "class": "mage",
+              "tree": "frost",
+              "icon": "spell_ice_lament",
+              "source": "client",
+              "verified": true
+            }
+          ],
+          "tags": [
+            "class:mage",
+            "spec:mage/frost",
+            "talent"
+          ]
+        },
+        {
+          "id": "2026-12-11-003",
+          "scope": "class",
+          "category": "Classes",
+          "class": "mage",
+          "spec": null,
+          "group": null,
+          "text": "Mana Shield base points of Ranks 1-4 increased by 20% and Rank 5 by 8%. Rank 6 unchanged.",
+          "notes": [],
+          "subjects": [
+            {
+              "name": "Mana Shield",
+              "type": "spell",
+              "kind": "ability",
+              "class": "mage",
+              "tree": "arcane",
+              "icon": "spell_shadow_detectlesserinvisibility",
+              "source": "client",
+              "verified": true
+            }
+          ],
+          "tags": [
+            "class:mage"
+          ]
+        },
+        {
+          "id": "2026-12-11-004",
+          "scope": "class",
+          "category": "Classes",
+          "class": "mage",
+          "spec": null,
+          "group": null,
+          "text": "Fire Ward and Frost Ward base points of Ranks 1-3 increased by 30% and Rank 4 by 15%. Rank 5 unchanged.",
+          "notes": [],
+          "subjects": [
+            {
+              "name": "Fire Ward",
+              "type": "spell",
+              "kind": "ability",
+              "class": "mage",
+              "tree": "fire",
+              "icon": "spell_fire_firearmor",
+              "source": "client",
+              "verified": true
+            },
+            {
+              "name": "Frost Ward",
+              "type": "spell",
+              "kind": "ability",
+              "class": "mage",
+              "tree": "frost",
+              "icon": "spell_frost_frostward",
+              "source": "client",
+              "verified": true
+            }
+          ],
+          "tags": [
+            "class:mage"
+          ]
+        },
+        {
+          "id": "2026-12-11-005",
+          "scope": "class",
+          "category": "Classes",
+          "class": "priest",
+          "spec": null,
+          "group": null,
+          "text": "Power Word: Shield base points of Ranks 1-6 increased by 30%, Rank 7 increased 20%, Rank 8 by 15%, and Rank 9 by 7%. Rank 10 unchanged.",
+          "notes": [],
+          "subjects": [
+            {
+              "name": "Power Word: Shield",
+              "type": "spell",
+              "kind": "ability",
+              "class": "priest",
+              "tree": "discipline",
+              "icon": "spell_holy_powerwordshield",
+              "source": "client",
+              "verified": true
+            }
+          ],
+          "tags": [
+            "class:priest"
+          ]
+        },
+        {
+          "id": "2026-12-11-006",
+          "scope": "class",
+          "category": "Classes",
+          "class": "warlock",
+          "spec": null,
+          "group": null,
+          "text": "Drain Life base points of Ranks 1-4 increased by 20% and Rank 5 by 9%. Rank 6 unchanged.",
+          "notes": [],
+          "subjects": [
+            {
+              "name": "Drain Life",
+              "type": "spell",
+              "kind": "ability",
+              "class": "warlock",
+              "tree": "affliction",
+              "icon": "spell_shadow_lifedrain02",
+              "source": "client",
+              "verified": true
+            }
+          ],
+          "tags": [
+            "class:warlock"
+          ]
+        },
+        {
+          "id": "2026-12-11-007",
+          "scope": "general",
+          "category": "Dungeons and Raids",
+          "class": null,
+          "spec": null,
+          "group": "Hyjal Summit › Anara Chillwind",
+          "text": "Singularity damage reduced by 35% and is now able to be resisted.",
+          "notes": [],
+          "subjects": [
+            {
+              "name": "Singularity",
+              "type": "spell",
+              "kind": "spell",
+              "class": null,
+              "tree": null,
+              "icon": "ability_priest_cascade_shadow",
+              "source": "client",
+              "verified": true
+            }
+          ],
+          "tags": [
+            "other"
+          ]
+        },
+        {
+          "id": "2026-12-11-008",
+          "scope": "general",
+          "category": "Dungeons and Raids",
+          "class": null,
+          "spec": null,
+          "group": "Hyjal Summit › Anara Chillwind",
+          "text": "Starfall damage reduced by 35% and is now able to be resisted",
+          "notes": [],
+          "subjects": [
+            {
+              "name": "Starfall",
+              "type": "spell",
+              "kind": "ability",
+              "class": "druid",
+              "tree": "balance",
+              "icon": "ability_druid_starfall",
+              "source": "client",
+              "verified": true
+            }
+          ],
+          "tags": [
+            "class:druid",
+            "other"
+          ]
+        },
+        {
+          "id": "2026-12-11-009",
+          "scope": "general",
+          "category": "Dungeons and Raids",
+          "class": null,
+          "spec": null,
+          "group": "Hyjal Summit › Anara Chillwind",
+          "text": "Starfall starting cooldown increased by 2 seconds.",
+          "notes": [],
+          "subjects": [
+            {
+              "name": "Starfall",
+              "type": "spell",
+              "kind": "ability",
+              "class": "druid",
+              "tree": "balance",
+              "icon": "ability_druid_starfall",
+              "source": "client",
+              "verified": true
+            }
+          ],
+          "tags": [
+            "class:druid",
+            "other"
+          ]
+        },
+        {
+          "id": "2026-12-11-010",
+          "scope": "general",
+          "category": "Dungeons and Raids",
+          "class": null,
+          "spec": null,
+          "group": "Hyjal Summit › Anara Chillwind",
+          "text": "Lunar Mark cooldown increased by 7 seconds.",
+          "notes": [],
+          "subjects": [
+            {
+              "name": "Lunar Mark",
+              "type": "spell",
+              "kind": "spell",
+              "class": null,
+              "tree": null,
+              "icon": "spell_nature_moonglow",
+              "source": "client",
+              "verified": true
+            }
+          ],
+          "tags": [
+            "other"
+          ]
+        },
+        {
+          "id": "2026-12-11-011",
+          "scope": "general",
+          "category": "Dungeons and Raids",
+          "class": null,
+          "spec": null,
+          "group": "Hyjal Summit › Anara Chillwind",
+          "text": "Lunar Mark now affects 5 targets (was of 6).",
+          "notes": [],
+          "subjects": [
+            {
+              "name": "Lunar Mark",
+              "type": "spell",
+              "kind": "spell",
+              "class": null,
+              "tree": null,
+              "icon": "spell_nature_moonglow",
+              "source": "client",
+              "verified": true
+            }
+          ],
+          "tags": [
+            "other"
+          ]
+        },
+        {
+          "id": "2026-12-11-012",
+          "scope": "general",
+          "category": "Dungeons and Raids",
+          "class": null,
+          "spec": null,
+          "group": "Hyjal Summit › Anara Chillwind",
+          "text": "Lunar Mark damage reduced by 4%.",
+          "notes": [],
+          "subjects": [
+            {
+              "name": "Lunar Mark",
+              "type": "spell",
+              "kind": "spell",
+              "class": null,
+              "tree": null,
+              "icon": "spell_nature_moonglow",
+              "source": "client",
+              "verified": true
+            }
+          ],
+          "tags": [
+            "other"
+          ]
+        },
+        {
+          "id": "2026-12-11-013",
+          "scope": "general",
+          "category": "Dungeons and Raids",
+          "class": null,
+          "spec": null,
+          "group": "Hyjal Summit › Anara Chillwind",
+          "text": "Lunar Fire cooldown decreased by 2 seconds.",
+          "notes": [],
+          "subjects": [
+            {
+              "name": "Lunar Fire",
+              "type": "spell",
+              "kind": "spell",
+              "class": null,
+              "tree": null,
+              "icon": "spell_nature_starfall",
+              "source": "client",
+              "verified": true
+            }
+          ],
+          "tags": [
+            "other"
+          ]
+        },
+        {
+          "id": "2026-12-11-014",
+          "scope": "general",
+          "category": "Dungeons and Raids",
+          "class": null,
+          "spec": null,
+          "group": "Hyjal Summit › Anara Chillwind",
+          "text": "Lunar Venting damage reduced by 35%.",
+          "notes": [],
+          "subjects": [
+            {
+              "name": "Lunar Venting",
+              "type": "spell",
+              "kind": "spell",
+              "class": null,
+              "tree": null,
+              "icon": "spell_nature_wispsplode",
+              "source": "client",
+              "verified": true
+            }
+          ],
+          "tags": [
+            "other"
+          ]
+        },
+        {
+          "id": "2026-12-11-015",
+          "scope": "general",
+          "category": "Enemies",
+          "class": null,
+          "spec": null,
+          "group": null,
+          "text": "Removed two enemies that spawned directly outside of the Barrow Deeps instance portal in Winterspring.",
+          "notes": [],
+          "subjects": [],
+          "tags": [
+            "dungeons"
+          ]
+        },
+        {
+          "id": "2026-12-11-016",
+          "scope": "general",
+          "category": "Professions",
+          "class": null,
+          "spec": null,
+          "group": null,
+          "text": "Developers’ notes: Over the first 48 hours of raids and the adjustments that we made to encounters yesterday, we’ve been keeping a close eye on raid consumable usage and costs. We want preparing for raid night to feel rewarding, and we want to keep gathering, Alchemy, and endgame dungeons meaningful. Combined with shorter, smoother boss encounters reducing wipe re-buffs and mana strain, we’ve completed a set of changes that should lower the crafting cost of the biggest raid consumables, reduce how often you need to refresh Elixirs mid-raid, and increase the flow of raid materials coming from endgame dungeons.",
+          "notes": [],
+          "subjects": [
+            {
+              "name": "Alchemy",
+              "type": "spell",
+              "kind": "spell",
+              "class": null,
+              "tree": null,
+              "icon": "trade_alchemy",
+              "source": "client",
+              "verified": true
+            }
+          ],
+          "tags": [
+            "dungeons",
+            "professions"
+          ]
+        },
+        {
+          "id": "2026-12-11-017",
+          "scope": "general",
+          "category": "Professions",
+          "class": null,
+          "spec": null,
+          "group": "Alchemy",
+          "text": "All stat-increase Elixirs with a 30-minute duration have had their duration increased to 1 hour. Elixirs that previously lasted 1 hour and all short-duration utility/novelty potions remain unchanged.",
+          "notes": [],
+          "subjects": [],
+          "tags": [
+            "professions"
+          ]
+        },
+        {
+          "id": "2026-12-11-018",
+          "scope": "general",
+          "category": "Professions",
+          "class": null,
+          "spec": null,
+          "group": "Alchemy",
+          "text": "Winterfall Firewater and Distilled Firewater now last 30 minutes (was 20 minutes).",
+          "notes": [],
+          "subjects": [
+            {
+              "name": "Winterfall Firewater",
+              "type": "item",
+              "kind": "item",
+              "class": null,
+              "tree": null,
+              "icon": "inv_potion_92",
+              "source": "client",
+              "verified": true
+            },
+            {
+              "name": "Distilled Firewater",
+              "type": "item",
+              "kind": "item",
+              "class": null,
+              "tree": null,
+              "icon": "inv_potion_92",
+              "source": "client",
+              "verified": true
+            }
+          ],
+          "tags": [
+            "items",
+            "professions"
+          ]
+        },
+        {
+          "id": "2026-12-11-019",
+          "scope": "general",
+          "category": "Professions",
+          "class": null,
+          "spec": null,
+          "group": "Alchemy",
+          "text": "Flask of the Titans now requires 20 Gromsblood (was 30) and 6 Stonescale Oil (was 10).",
+          "notes": [],
+          "subjects": [
+            {
+              "name": "Flask of the Titans",
+              "type": "item",
+              "kind": "item",
+              "class": null,
+              "tree": null,
+              "icon": "inv_potion_62",
+              "source": "client",
+              "verified": true
+            },
+            {
+              "name": "Gromsblood",
+              "type": "item",
+              "kind": "item",
+              "class": null,
+              "tree": null,
+              "icon": "inv_misc_herb_16",
+              "source": "client",
+              "verified": true
+            },
+            {
+              "name": "Stonescale Oil",
+              "type": "item",
+              "kind": "item",
+              "class": null,
+              "tree": null,
+              "icon": "inv_potion_68",
+              "source": "client",
+              "verified": true
+            }
+          ],
+          "tags": [
+            "items",
+            "professions"
+          ]
+        },
+        {
+          "id": "2026-12-11-020",
+          "scope": "general",
+          "category": "Professions",
+          "class": null,
+          "spec": null,
+          "group": "Alchemy",
+          "text": "Flask of Distilled Wisdom now requires 20 Dreamfoil (was 30) and 6 Icecap (was 10).",
+          "notes": [],
+          "subjects": [
+            {
+              "name": "Flask of Distilled Wisdom",
+              "type": "item",
+              "kind": "item",
+              "class": null,
+              "tree": null,
+              "icon": "inv_potion_97",
+              "source": "client",
+              "verified": true
+            },
+            {
+              "name": "Dreamfoil",
+              "type": "item",
+              "kind": "item",
+              "class": null,
+              "tree": null,
+              "icon": "inv_misc_herb_dreamfoil",
+              "source": "client",
+              "verified": true
+            },
+            {
+              "name": "Icecap",
+              "type": "item",
+              "kind": "item",
+              "class": null,
+              "tree": null,
+              "icon": "inv_misc_herb_icecap",
+              "source": "client",
+              "verified": true
+            }
+          ],
+          "tags": [
+            "items",
+            "professions"
+          ]
+        },
+        {
+          "id": "2026-12-11-021",
+          "scope": "general",
+          "category": "Professions",
+          "class": null,
+          "spec": null,
+          "group": "Alchemy",
+          "text": "Flask of Supreme Power now requires 20 Dreamfoil (was 30) and 6 Mountain Silversage (was 10).",
+          "notes": [],
+          "subjects": [
+            {
+              "name": "Flask of Supreme Power",
+              "type": "item",
+              "kind": "item",
+              "class": null,
+              "tree": null,
+              "icon": "inv_potion_41",
+              "source": "client",
+              "verified": true
+            },
+            {
+              "name": "Dreamfoil",
+              "type": "item",
+              "kind": "item",
+              "class": null,
+              "tree": null,
+              "icon": "inv_misc_herb_dreamfoil",
+              "source": "client",
+              "verified": true
+            },
+            {
+              "name": "Mountain Silversage",
+              "type": "item",
+              "kind": "item",
+              "class": null,
+              "tree": null,
+              "icon": "inv_misc_herb_mountainsilversage",
+              "source": "client",
+              "verified": true
+            }
+          ],
+          "tags": [
+            "items",
+            "professions"
+          ]
+        },
+        {
+          "id": "2026-12-11-022",
+          "scope": "general",
+          "category": "Professions",
+          "class": null,
+          "spec": null,
+          "group": "Alchemy",
+          "text": "Flask of Chromatic Resistance now requires 20 Icecap (was 30) and 6 Mountain Silversage (was 10).",
+          "notes": [],
+          "subjects": [
+            {
+              "name": "Flask of Chromatic Resistance",
+              "type": "item",
+              "kind": "item",
+              "class": null,
+              "tree": null,
+              "icon": "inv_potion_48",
+              "source": "client",
+              "verified": true
+            },
+            {
+              "name": "Icecap",
+              "type": "item",
+              "kind": "item",
+              "class": null,
+              "tree": null,
+              "icon": "inv_misc_herb_icecap",
+              "source": "client",
+              "verified": true
+            },
+            {
+              "name": "Mountain Silversage",
+              "type": "item",
+              "kind": "item",
+              "class": null,
+              "tree": null,
+              "icon": "inv_misc_herb_mountainsilversage",
+              "source": "client",
+              "verified": true
+            }
+          ],
+          "tags": [
+            "items",
+            "professions"
+          ]
+        },
+        {
+          "id": "2026-12-11-023",
+          "scope": "general",
+          "category": "Professions",
+          "class": null,
+          "spec": null,
+          "group": "Alchemy",
+          "text": "Greater Mageblood Elixir now requires 2 Blindweed (was 3) and 1 Arthas’ Tears (was 2).",
+          "notes": [],
+          "subjects": [
+            {
+              "name": "Greater Mageblood Elixir",
+              "type": "item",
+              "kind": "item",
+              "class": null,
+              "tree": null,
+              "icon": "inv_potion_168",
+              "source": "client",
+              "verified": true
+            },
+            {
+              "name": "Blindweed",
+              "type": "item",
+              "kind": "item",
+              "class": null,
+              "tree": null,
+              "icon": "inv_misc_herb_14",
+              "source": "client",
+              "verified": true
+            },
+            {
+              "name": "Arthas' Tears",
+              "type": "item",
+              "kind": "item",
+              "class": null,
+              "tree": null,
+              "icon": "inv_misc_herb_13",
+              "source": "client",
+              "verified": true
+            }
+          ],
+          "tags": [
+            "items",
+            "professions"
+          ]
+        },
+        {
+          "id": "2026-12-11-024",
+          "scope": "general",
+          "category": "Professions",
+          "class": null,
+          "spec": null,
+          "group": "Alchemy",
+          "text": "Elixir of the Phalanx now requires 2 Sungrass (was 4).",
+          "notes": [],
+          "subjects": [
+            {
+              "name": "Elixir of the Phalanx",
+              "type": "item",
+              "kind": "item",
+              "class": null,
+              "tree": null,
+              "icon": "trade_alchemy_dpotion_a25",
+              "source": "client",
+              "verified": true
+            },
+            {
+              "name": "Sungrass",
+              "type": "item",
+              "kind": "item",
+              "class": null,
+              "tree": null,
+              "icon": "inv_misc_herb_18",
+              "source": "client",
+              "verified": true
+            }
+          ],
+          "tags": [
+            "items",
+            "professions"
+          ]
+        },
+        {
+          "id": "2026-12-11-025",
+          "scope": "general",
+          "category": "Professions",
+          "class": null,
+          "spec": null,
+          "group": "Alchemy",
+          "text": "Elixir of Ferocity now requires 2 Gromsblood (was 3).",
+          "notes": [],
+          "subjects": [
+            {
+              "name": "Elixir of Ferocity",
+              "type": "item",
+              "kind": "item",
+              "class": null,
+              "tree": null,
+              "icon": "inv_potion_161",
+              "source": "client",
+              "verified": true
+            },
+            {
+              "name": "Gromsblood",
+              "type": "item",
+              "kind": "item",
+              "class": null,
+              "tree": null,
+              "icon": "inv_misc_herb_16",
+              "source": "client",
+              "verified": true
+            }
+          ],
+          "tags": [
+            "items",
+            "professions"
+          ]
+        },
+        {
+          "id": "2026-12-11-026",
+          "scope": "general",
+          "category": "Professions",
+          "class": null,
+          "spec": null,
+          "group": "Alchemy",
+          "text": "Elixir of Cunning now requires 1 Gromsblood (was 2).",
+          "notes": [],
+          "subjects": [
+            {
+              "name": "Elixir of Cunning",
+              "type": "item",
+              "kind": "item",
+              "class": null,
+              "tree": null,
+              "icon": "inv_potion_166",
+              "source": "client",
+              "verified": true
+            },
+            {
+              "name": "Gromsblood",
+              "type": "item",
+              "kind": "item",
+              "class": null,
+              "tree": null,
+              "icon": "inv_misc_herb_16",
+              "source": "client",
+              "verified": true
+            }
+          ],
+          "tags": [
+            "items",
+            "professions"
+          ]
+        },
+        {
+          "id": "2026-12-11-027",
+          "scope": "general",
+          "category": "Professions",
+          "class": null,
+          "spec": null,
+          "group": "Alchemy",
+          "text": "Elixir of the Grizzly now requires 2 Gromsblood (was 3).",
+          "notes": [],
+          "subjects": [
+            {
+              "name": "Elixir of the Grizzly",
+              "type": "item",
+              "kind": "item",
+              "class": null,
+              "tree": null,
+              "icon": "inv_potion_160",
+              "source": "client",
+              "verified": true
+            },
+            {
+              "name": "Gromsblood",
+              "type": "item",
+              "kind": "item",
+              "class": null,
+              "tree": null,
+              "icon": "inv_misc_herb_16",
+              "source": "client",
+              "verified": true
+            }
+          ],
+          "tags": [
+            "items",
+            "professions"
+          ]
+        },
+        {
+          "id": "2026-12-11-028",
+          "scope": "general",
+          "category": "Professions",
+          "class": null,
+          "spec": null,
+          "group": "Alchemy",
+          "text": "Elixir of the Whale now requires 2 Dreamfoil (was 3).",
+          "notes": [],
+          "subjects": [
+            {
+              "name": "Elixir of the Whale",
+              "type": "item",
+              "kind": "item",
+              "class": null,
+              "tree": null,
+              "icon": "inv_potion_163",
+              "source": "client",
+              "verified": true
+            },
+            {
+              "name": "Dreamfoil",
+              "type": "item",
+              "kind": "item",
+              "class": null,
+              "tree": null,
+              "icon": "inv_misc_herb_dreamfoil",
+              "source": "client",
+              "verified": true
+            }
+          ],
+          "tags": [
+            "items",
+            "professions"
+          ]
+        },
+        {
+          "id": "2026-12-11-029",
+          "scope": "general",
+          "category": "Professions",
+          "class": null,
+          "spec": null,
+          "group": "Alchemy",
+          "text": "Elixir of Sages now requires 3 Dreamfoil (was 4) and a Crystal Vial (was Imbued Vial).",
+          "notes": [],
+          "subjects": [
+            {
+              "name": "Elixir of Sages",
+              "type": "item",
+              "kind": "item",
+              "class": null,
+              "tree": null,
+              "icon": "inv_potion_165",
+              "source": "client",
+              "verified": true
+            },
+            {
+              "name": "Dreamfoil",
+              "type": "item",
+              "kind": "item",
+              "class": null,
+              "tree": null,
+              "icon": "inv_misc_herb_dreamfoil",
+              "source": "client",
+              "verified": true
+            },
+            {
+              "name": "Crystal Vial",
+              "type": "item",
+              "kind": "item",
+              "class": null,
+              "tree": null,
+              "icon": "inv_potion_86",
+              "source": "client",
+              "verified": true
+            }
+          ],
+          "tags": [
+            "items",
+            "professions"
+          ]
+        },
+        {
+          "id": "2026-12-11-030",
+          "scope": "general",
+          "category": "Professions",
+          "class": null,
+          "spec": null,
+          "group": "Alchemy",
+          "text": "Elixir of the Owl now requires 3 Dreamfoil (was 4) and a Crystal Vial (was Imbued Vial).",
+          "notes": [],
+          "subjects": [
+            {
+              "name": "Elixir of the Owl",
+              "type": "item",
+              "kind": "item",
+              "class": null,
+              "tree": null,
+              "icon": "inv_potion_164",
+              "source": "client",
+              "verified": true
+            },
+            {
+              "name": "Dreamfoil",
+              "type": "item",
+              "kind": "item",
+              "class": null,
+              "tree": null,
+              "icon": "inv_misc_herb_dreamfoil",
+              "source": "client",
+              "verified": true
+            },
+            {
+              "name": "Crystal Vial",
+              "type": "item",
+              "kind": "item",
+              "class": null,
+              "tree": null,
+              "icon": "inv_potion_86",
+              "source": "client",
+              "verified": true
+            }
+          ],
+          "tags": [
+            "items",
+            "professions"
+          ]
+        },
+        {
+          "id": "2026-12-11-031",
+          "scope": "general",
+          "category": "Professions",
+          "class": null,
+          "spec": null,
+          "group": "Alchemy",
+          "text": "Elixir of Shadow Power now requires 2 Ghost Mushroom (was 3).",
+          "notes": [],
+          "subjects": [
+            {
+              "name": "Elixir of Shadow Power",
+              "type": "item",
+              "kind": "item",
+              "class": null,
+              "tree": null,
+              "icon": "inv_potion_48",
+              "source": "client",
+              "verified": true
+            },
+            {
+              "name": "Ghost Mushroom",
+              "type": "item",
+              "kind": "item",
+              "class": null,
+              "tree": null,
+              "icon": "inv_mushroom_08",
+              "source": "client",
+              "verified": true
+            }
+          ],
+          "tags": [
+            "items",
+            "professions"
+          ]
+        },
+        {
+          "id": "2026-12-11-032",
+          "scope": "general",
+          "category": "Professions",
+          "class": null,
+          "spec": null,
+          "group": "Alchemy",
+          "text": "Greater Arcane Elixir now requires 2 Dreamfoil (was 3).",
+          "notes": [],
+          "subjects": [
+            {
+              "name": "Greater Arcane Elixir",
+              "type": "item",
+              "kind": "item",
+              "class": null,
+              "tree": null,
+              "icon": "inv_potion_109",
+              "source": "client",
+              "verified": true
+            },
+            {
+              "name": "Dreamfoil",
+              "type": "item",
+              "kind": "item",
+              "class": null,
+              "tree": null,
+              "icon": "inv_misc_herb_dreamfoil",
+              "source": "client",
+              "verified": true
+            }
+          ],
+          "tags": [
+            "items",
+            "professions"
+          ]
+        },
+        {
+          "id": "2026-12-11-033",
+          "scope": "general",
+          "category": "Professions",
+          "class": null,
+          "spec": null,
+          "group": "Alchemy",
+          "text": "Elixir of Nature Power now requires 3 Golden Sansam (was 4) and 1 Sungrass (was 2).",
+          "notes": [],
+          "subjects": [
+            {
+              "name": "Elixir of Nature Power",
+              "type": "item",
+              "kind": "item",
+              "class": null,
+              "tree": null,
+              "icon": "inv_potion_97",
+              "source": "client",
+              "verified": true
+            },
+            {
+              "name": "Golden Sansam",
+              "type": "item",
+              "kind": "item",
+              "class": null,
+              "tree": null,
+              "icon": "inv_misc_herb_sansamroot",
+              "source": "client",
+              "verified": true
+            },
+            {
+              "name": "Sungrass",
+              "type": "item",
+              "kind": "item",
+              "class": null,
+              "tree": null,
+              "icon": "inv_misc_herb_18",
+              "source": "client",
+              "verified": true
+            }
+          ],
+          "tags": [
+            "items",
+            "professions"
+          ]
+        },
+        {
+          "id": "2026-12-11-034",
+          "scope": "general",
+          "category": "Professions",
+          "class": null,
+          "spec": null,
+          "group": "Alchemy",
+          "text": "Elixir of Wicked Regeneration now requires 1 Dreamfoil (was 2).",
+          "notes": [],
+          "subjects": [
+            {
+              "name": "Elixir of Wicked Regeneration",
+              "type": "item",
+              "kind": "item",
+              "class": null,
+              "tree": null,
+              "icon": "trade_alchemy_dpotion_a22",
+              "source": "client",
+              "verified": true
+            },
+            {
+              "name": "Dreamfoil",
+              "type": "item",
+              "kind": "item",
+              "class": null,
+              "tree": null,
+              "icon": "inv_misc_herb_dreamfoil",
+              "source": "client",
+              "verified": true
+            }
+          ],
+          "tags": [
+            "items",
+            "professions"
+          ]
+        },
+        {
+          "id": "2026-12-11-035",
+          "scope": "general",
+          "category": "Professions",
+          "class": null,
+          "spec": null,
+          "group": "Alchemy",
+          "text": "Elixir of Greater Spirit now requires 2 Arthas’ Tears (was 3).",
+          "notes": [],
+          "subjects": [
+            {
+              "name": "Elixir of Greater Spirit",
+              "type": "item",
+              "kind": "item",
+              "class": null,
+              "tree": null,
+              "icon": "inv_potion_116",
+              "source": "client",
+              "verified": true
+            },
+            {
+              "name": "Arthas' Tears",
+              "type": "item",
+              "kind": "item",
+              "class": null,
+              "tree": null,
+              "icon": "inv_misc_herb_13",
+              "source": "client",
+              "verified": true
+            }
+          ],
+          "tags": [
+            "items",
+            "professions"
+          ]
+        },
+        {
+          "id": "2026-12-11-036",
+          "scope": "general",
+          "category": "Professions",
+          "class": null,
+          "spec": null,
+          "group": "Alchemy",
+          "text": "Greater Cleric’s Elixir now requires 2 Arthas’ Tears (was 3).",
+          "notes": [],
+          "subjects": [
+            {
+              "name": "Greater Cleric's Elixir",
+              "type": "item",
+              "kind": "item",
+              "class": null,
+              "tree": null,
+              "icon": "inv_potion_150",
+              "source": "client",
+              "verified": true
+            },
+            {
+              "name": "Arthas' Tears",
+              "type": "item",
+              "kind": "item",
+              "class": null,
+              "tree": null,
+              "icon": "inv_misc_herb_13",
+              "source": "client",
+              "verified": true
+            }
+          ],
+          "tags": [
+            "items",
+            "professions"
+          ]
+        },
+        {
+          "id": "2026-12-11-037",
+          "scope": "general",
+          "category": "Professions",
+          "class": null,
+          "spec": null,
+          "group": "Alchemy",
+          "text": "Elixir of Greater Fortitude now requires 3 Sungrass (was 4).",
+          "notes": [],
+          "subjects": [
+            {
+              "name": "Elixir of Greater Fortitude",
+              "type": "item",
+              "kind": "item",
+              "class": null,
+              "tree": null,
+              "icon": "inv_potion_45",
+              "source": "client",
+              "verified": true
+            },
+            {
+              "name": "Sungrass",
+              "type": "item",
+              "kind": "item",
+              "class": null,
+              "tree": null,
+              "icon": "inv_misc_herb_18",
+              "source": "client",
+              "verified": true
+            }
+          ],
+          "tags": [
+            "items",
+            "professions"
+          ]
+        },
+        {
+          "id": "2026-12-11-038",
+          "scope": "general",
+          "category": "Professions",
+          "class": null,
+          "spec": null,
+          "group": "Alchemy",
+          "text": "Distilled Firewater now requires 1 Gromsblood (was 2).",
+          "notes": [],
+          "subjects": [
+            {
+              "name": "Distilled Firewater",
+              "type": "item",
+              "kind": "item",
+              "class": null,
+              "tree": null,
+              "icon": "inv_potion_92",
+              "source": "client",
+              "verified": true
+            },
+            {
+              "name": "Gromsblood",
+              "type": "item",
+              "kind": "item",
+              "class": null,
+              "tree": null,
+              "icon": "inv_misc_herb_16",
+              "source": "client",
+              "verified": true
+            }
+          ],
+          "tags": [
+            "items",
+            "professions"
+          ]
+        },
+        {
+          "id": "2026-12-11-039",
+          "scope": "general",
+          "category": "Professions",
+          "class": null,
+          "spec": null,
+          "group": "Alchemy",
+          "text": "Major Mana Potion now requires 2 Dreamfoil (was 3) and 1 Icecap (was 2).",
+          "notes": [],
+          "subjects": [
+            {
+              "name": "Major Mana Potion",
+              "type": "item",
+              "kind": "item",
+              "class": null,
+              "tree": null,
+              "icon": "inv_potion_76",
+              "source": "client",
+              "verified": true
+            },
+            {
+              "name": "Dreamfoil",
+              "type": "item",
+              "kind": "item",
+              "class": null,
+              "tree": null,
+              "icon": "inv_misc_herb_dreamfoil",
+              "source": "client",
+              "verified": true
+            },
+            {
+              "name": "Icecap",
+              "type": "item",
+              "kind": "item",
+              "class": null,
+              "tree": null,
+              "icon": "inv_misc_herb_icecap",
+              "source": "client",
+              "verified": true
+            }
+          ],
+          "tags": [
+            "items",
+            "professions"
+          ]
+        },
+        {
+          "id": "2026-12-11-040",
+          "scope": "general",
+          "category": "Professions",
+          "class": null,
+          "spec": null,
+          "group": "Alchemy",
+          "text": "Superior Mana Potion now requires 1 Sungrass (was 2) and 1 Blindweed (was 2).",
+          "notes": [],
+          "subjects": [
+            {
+              "name": "Superior Mana Potion",
+              "type": "item",
+              "kind": "item",
+              "class": null,
+              "tree": null,
+              "icon": "inv_potion_74",
+              "source": "client",
+              "verified": true
+            },
+            {
+              "name": "Sungrass",
+              "type": "item",
+              "kind": "item",
+              "class": null,
+              "tree": null,
+              "icon": "inv_misc_herb_18",
+              "source": "client",
+              "verified": true
+            },
+            {
+              "name": "Blindweed",
+              "type": "item",
+              "kind": "item",
+              "class": null,
+              "tree": null,
+              "icon": "inv_misc_herb_14",
+              "source": "client",
+              "verified": true
+            }
+          ],
+          "tags": [
+            "items",
+            "professions"
+          ]
+        },
+        {
+          "id": "2026-12-11-041",
+          "scope": "general",
+          "category": "Professions",
+          "class": null,
+          "spec": null,
+          "group": "Alchemy",
+          "text": "Mighty Rage Potion now requires 2 Gromsblood (was 3).",
+          "notes": [],
+          "subjects": [
+            {
+              "name": "Mighty Rage Potion",
+              "type": "item",
+              "kind": "item",
+              "class": null,
+              "tree": null,
+              "icon": "inv_potion_41",
+              "source": "client",
+              "verified": true
+            },
+            {
+              "name": "Gromsblood",
+              "type": "item",
+              "kind": "item",
+              "class": null,
+              "tree": null,
+              "icon": "inv_misc_herb_16",
+              "source": "client",
+              "verified": true
+            }
+          ],
+          "tags": [
+            "items",
+            "professions"
+          ]
+        },
+        {
+          "id": "2026-12-11-042",
+          "scope": "general",
+          "category": "Professions",
+          "class": null,
+          "spec": null,
+          "group": "Alchemy",
+          "text": "Major Mender’s Potion now requires 2 Dreamfoil (was 3) and a Crystal Vial (was Imbued Vial).",
+          "notes": [],
+          "subjects": [
+            {
+              "name": "Major Mender's Potion",
+              "type": "item",
+              "kind": "item",
+              "class": null,
+              "tree": null,
+              "icon": "inv_potione_2",
+              "source": "client",
+              "verified": true
+            },
+            {
+              "name": "Dreamfoil",
+              "type": "item",
+              "kind": "item",
+              "class": null,
+              "tree": null,
+              "icon": "inv_misc_herb_dreamfoil",
+              "source": "client",
+              "verified": true
+            },
+            {
+              "name": "Crystal Vial",
+              "type": "item",
+              "kind": "item",
+              "class": null,
+              "tree": null,
+              "icon": "inv_potion_86",
+              "source": "client",
+              "verified": true
+            }
+          ],
+          "tags": [
+            "items",
+            "professions"
+          ]
+        },
+        {
+          "id": "2026-12-11-043",
+          "scope": "general",
+          "category": "Professions",
+          "class": null,
+          "spec": null,
+          "group": "Alchemy",
+          "text": "Major Frenzy Potion now requires 2 Plaguebloom (was 3) and a Crystal Vial (was Imbued Vial).",
+          "notes": [],
+          "subjects": [
+            {
+              "name": "Major Frenzy Potion",
+              "type": "item",
+              "kind": "item",
+              "class": null,
+              "tree": null,
+              "icon": "inv_potione_6",
+              "source": "client",
+              "verified": true
+            },
+            {
+              "name": "Plaguebloom",
+              "type": "item",
+              "kind": "item",
+              "class": null,
+              "tree": null,
+              "icon": "inv_misc_herb_plaguebloom",
+              "source": "client",
+              "verified": true
+            },
+            {
+              "name": "Crystal Vial",
+              "type": "item",
+              "kind": "item",
+              "class": null,
+              "tree": null,
+              "icon": "inv_potion_86",
+              "source": "client",
+              "verified": true
+            }
+          ],
+          "tags": [
+            "items",
+            "professions"
+          ]
+        },
+        {
+          "id": "2026-12-11-044",
+          "scope": "general",
+          "category": "Professions",
+          "class": null,
+          "spec": null,
+          "group": "Alchemy",
+          "text": "Major Spellblasting Potion now requires a Crystal Vial (was Imbued Vial).",
+          "notes": [],
+          "subjects": [
+            {
+              "name": "Major Spellblasting Potion",
+              "type": "item",
+              "kind": "item",
+              "class": null,
+              "tree": null,
+              "icon": "inv_potione_4",
+              "source": "client",
+              "verified": true
+            },
+            {
+              "name": "Crystal Vial",
+              "type": "item",
+              "kind": "item",
+              "class": null,
+              "tree": null,
+              "icon": "inv_potion_86",
+              "source": "client",
+              "verified": true
+            }
+          ],
+          "tags": [
+            "items",
+            "professions"
+          ]
+        },
+        {
+          "id": "2026-12-11-045",
+          "scope": "general",
+          "category": "Professions",
+          "class": null,
+          "spec": null,
+          "group": "Enchanting",
+          "text": "Disenchanting crafted raid items no longer grants a Malleable Essence of Nature.",
+          "notes": [],
+          "subjects": [
+            {
+              "name": "Malleable Essence of Nature",
+              "type": "item",
+              "kind": "item",
+              "class": null,
+              "tree": null,
+              "icon": "ability_druid_cyclone",
+              "source": "client",
+              "verified": true
+            }
+          ],
+          "tags": [
+            "dungeons",
+            "items",
+            "professions"
+          ]
+        },
+        {
+          "id": "2026-12-11-046",
+          "scope": "general",
+          "category": "Rewards",
+          "class": null,
+          "spec": null,
+          "group": "Damaged Undermine Supply Crate",
+          "text": "Now provides significantly increased yields across the crate’s material pool, with stronger weighting toward high-demand raiding herbs.",
+          "notes": [],
+          "subjects": [],
+          "tags": [
+            "other"
+          ]
+        },
+        {
+          "id": "2026-12-11-047",
+          "scope": "general",
+          "category": "Rewards",
+          "class": null,
+          "spec": null,
+          "group": "Damaged Undermine Supply Crate",
+          "text": "Now has a substantially increased chance to contain a rare bonus material in each crate.",
+          "notes": [],
+          "subjects": [],
+          "tags": [
+            "other"
+          ]
+        },
+        {
+          "id": "2026-12-11-048",
+          "scope": "general",
+          "category": "Rewards",
+          "class": null,
+          "spec": null,
+          "group": "Damaged Undermine Supply Crate",
+          "text": "Now contains Dark Rune and Death Lotus and an increased yield of existing rare drops.",
+          "notes": [],
+          "subjects": [
+            {
+              "name": "Dark Rune",
+              "type": "spell",
+              "kind": "spell",
+              "class": null,
+              "tree": null,
+              "icon": "inv_misc_rune_04",
+              "source": "client",
+              "verified": false
+            },
+            {
+              "name": "Death Lotus",
+              "type": "item",
+              "kind": "item",
+              "class": null,
+              "tree": null,
+              "icon": "inv_nulllotus_void",
+              "source": "client",
+              "verified": true
+            }
+          ],
+          "tags": [
+            "items"
+          ]
+        },
+        {
+          "id": "2026-12-11-049",
+          "scope": "general",
+          "category": "Rewards",
+          "class": null,
+          "spec": null,
+          "group": "Damaged Undermine Supply Crate",
+          "text": "No longer rewards Raw Winter Squid, Stonescale Eel, Devilsaur Leather, or Huge Emerald.",
+          "notes": [],
+          "subjects": [
+            {
+              "name": "Raw Winter Squid",
+              "type": "item",
+              "kind": "item",
+              "class": null,
+              "tree": null,
+              "icon": "inv_misc_fish_13",
+              "source": "client",
+              "verified": true
+            },
+            {
+              "name": "Stonescale Eel",
+              "type": "item",
+              "kind": "item",
+              "class": null,
+              "tree": null,
+              "icon": "inv_misc_fish_11",
+              "source": "client",
+              "verified": true
+            },
+            {
+              "name": "Devilsaur Leather",
+              "type": "item",
+              "kind": "item",
+              "class": null,
+              "tree": null,
+              "icon": "inv_misc_pelt_03",
+              "source": "client",
+              "verified": true
+            },
+            {
+              "name": "Huge Emerald",
+              "type": "item",
+              "kind": "item",
+              "class": null,
+              "tree": null,
+              "icon": "inv_misc_gem_emerald_01",
+              "source": "client",
+              "verified": true
+            }
+          ],
+          "tags": [
+            "items"
+          ]
+        }
+      ]
+    },
     {
       "date": "2026-12-11",
       "kind": "dev",
@@ -60,6 +1724,169 @@
           "tags": [
             "dungeons",
             "professions"
+          ]
+        },
+        {
+          "id": "2026-12-11-d002",
+          "scope": "general",
+          "category": "Dev Posts",
+          "class": null,
+          "spec": null,
+          "group": null,
+          "text": "WoW Forever Raid Items Update Incoming",
+          "notes": [
+            "As soon as players began finishing the encounters in the new raids, we started to see a great deal of feedback on the desirability and usefulness of the loot that was dropping. This caused us to work to see where we can make improvements to raid drops so that many of them could be a better fit for players who have done a significant amount of pre-raid gearing."
+          ],
+          "url": "https://us.forums.blizzard.com/en/wow/t/wow-forever-raid-items-update-incoming/2447823/1",
+          "author": "Kaivax",
+          "authorTitle": "Community Manager",
+          "postNumber": 1,
+          "subjects": [],
+          "tags": [
+            "dungeons",
+            "pvp"
+          ]
+        },
+        {
+          "id": "2026-12-11-d003",
+          "scope": "general",
+          "category": "Dev Posts",
+          "class": null,
+          "spec": null,
+          "group": null,
+          "text": "WoW Forever Class Tuning Incoming - December 15",
+          "notes": [
+            "With scheduled weekly maintenance next week, we’re looking improve the healing of three classes who have fallen behind in group content at max level.",
+            "Classes"
+          ],
+          "url": "https://us.forums.blizzard.com/en/wow/t/wow-forever-class-tuning-incoming-december-15/2447984/1",
+          "author": "Kaivax",
+          "authorTitle": "Community Manager",
+          "postNumber": 1,
+          "subjects": [
+            {
+              "name": "Holy Shock",
+              "type": "spell",
+              "kind": "talent",
+              "class": "paladin",
+              "tree": "holy",
+              "icon": "spell_holy_searinglight",
+              "source": "client",
+              "verified": true
+            },
+            {
+              "name": "Oath of Light",
+              "type": "spell",
+              "kind": "talent",
+              "class": "paladin",
+              "tree": "holy",
+              "icon": "spell_holy_greaterblessingoflight",
+              "source": "client",
+              "verified": true
+            },
+            {
+              "name": "Flash of Light",
+              "type": "spell",
+              "kind": "ability",
+              "class": "paladin",
+              "tree": "holy",
+              "icon": "spell_holy_flashheal",
+              "source": "client",
+              "verified": true
+            },
+            {
+              "name": "Infusion of Light",
+              "type": "spell",
+              "kind": "talent",
+              "class": "paladin",
+              "tree": "holy",
+              "icon": "ability_paladin_infusionoflight",
+              "source": "client",
+              "verified": true
+            },
+            {
+              "name": "Holy Light",
+              "type": "spell",
+              "kind": "ability",
+              "class": "paladin",
+              "tree": "holy",
+              "icon": "spell_holy_holybolt",
+              "source": "client",
+              "verified": true
+            },
+            {
+              "name": "Illumination",
+              "type": "spell",
+              "kind": "talent",
+              "class": "paladin",
+              "tree": "holy",
+              "icon": "spell_holy_greaterheal",
+              "source": "client",
+              "verified": true
+            }
+          ],
+          "tags": [
+            "class:paladin",
+            "class:priest",
+            "spec:paladin/holy",
+            "talent",
+            "other"
+          ]
+        },
+        {
+          "id": "2026-12-11-d004",
+          "scope": "general",
+          "category": "Dev Posts",
+          "class": null,
+          "spec": null,
+          "group": null,
+          "text": "Reply in “WoW Forever Class Tuning Incoming - December 15”",
+          "notes": [
+            "We’re working on shoring up Warrior performance, especially in PvP situations where several spells are underperforming. With scheduled weekly maintenance next week, we’ll make the following changes.",
+            "Classes"
+          ],
+          "url": "https://us.forums.blizzard.com/en/wow/t/wow-forever-class-tuning-incoming-december-15/2447984/2",
+          "author": "Kaivax",
+          "authorTitle": "Community Manager",
+          "postNumber": 2,
+          "subjects": [
+            {
+              "name": "Spearing Strike",
+              "type": "spell",
+              "kind": "talent",
+              "class": "warrior",
+              "tree": "arms",
+              "icon": "inv_spear_01",
+              "source": "client",
+              "verified": true
+            },
+            {
+              "name": "Mortal Strike",
+              "type": "spell",
+              "kind": "talent",
+              "class": "warrior",
+              "tree": "arms",
+              "icon": "ability_warrior_savageblow",
+              "source": "client",
+              "verified": true
+            },
+            {
+              "name": "Enrage",
+              "type": "spell",
+              "kind": "talent",
+              "class": "warrior",
+              "tree": "fury",
+              "icon": "spell_shadow_unholyfrenzy",
+              "source": "client",
+              "verified": true
+            }
+          ],
+          "tags": [
+            "class:warrior",
+            "spec:warrior/arms",
+            "spec:warrior/fury",
+            "talent",
+            "pvp"
           ]
         }
       ]
