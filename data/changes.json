@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-12T14:42:02Z",
+  "generatedAt": "2026-12-15T11:58:10Z",
   "source": {
     "title": "WoW: Forever Hotfixes",
     "url": "https://news.blizzard.com/en-us/article/24315281"
@@ -22,6 +22,247 @@
     }
   ],
   "days": [
+    {
+      "date": "2026-12-14",
+      "kind": "hotfix",
+      "title": null,
+      "sourceUrl": "https://news.blizzard.com/en-us/article/24315281",
+      "label": "December 14, 2026",
+      "changes": [
+        {
+          "id": "2026-12-14-001",
+          "scope": "class",
+          "category": "Classes",
+          "class": "mage",
+          "spec": null,
+          "group": null,
+          "text": "Winter's Chill's chance to apply with Frostbolt is based on the cast time of the Frostbolt spell compared to the maximum cast time of Frostbolt.",
+          "notes": [
+            "Developers’ notes: This means that a 1-second cast Frostbolt has a 40% chance to apply Winter's Chill if talented into Improved Frostbolt, and a 1.5-second cast Frostbolt has a 50% chance to apply Winter's Chill if not talented into Improved Frostbolt. This should cause the average time to 5 stacks of Winter's Chill to be the same as casting 5 maximum rank Frostbolts, regardless of which rank of Frostbolt is being cast."
+          ],
+          "subjects": [
+            {
+              "name": "Winter's Chill",
+              "type": "spell",
+              "kind": "talent",
+              "class": "mage",
+              "tree": "frost",
+              "icon": "spell_frost_chillingblast",
+              "source": "client",
+              "verified": true
+            },
+            {
+              "name": "Frostbolt",
+              "type": "spell",
+              "kind": "ability",
+              "class": "mage",
+              "tree": "frost",
+              "icon": "spell_frost_frostbolt02",
+              "source": "client",
+              "verified": true
+            },
+            {
+              "name": "Improved Frostbolt",
+              "type": "spell",
+              "kind": "talent",
+              "class": "mage",
+              "tree": "frost",
+              "icon": "spell_frost_frostbolt02",
+              "source": "client",
+              "verified": true
+            }
+          ],
+          "tags": [
+            "class:mage",
+            "spec:mage/frost",
+            "talent"
+          ]
+        },
+        {
+          "id": "2026-12-14-002",
+          "scope": "general",
+          "category": "Dungeons and Raids",
+          "class": null,
+          "spec": null,
+          "group": "The Barrow Deeps › Well of Sorrow",
+          "text": "Fixed an issue that prevented spells from being cast while both Power Overwhelming and Clearcasting are active.",
+          "notes": [],
+          "subjects": [
+            {
+              "name": "Power Overwhelming",
+              "type": "spell",
+              "kind": "spell",
+              "class": null,
+              "tree": null,
+              "icon": "inv_artifact_powerofthedarkside",
+              "source": "client"
+            },
+            {
+              "name": "Clearcasting",
+              "type": "spell",
+              "kind": "spell",
+              "class": null,
+              "tree": null,
+              "icon": "spell_shadow_manaburn",
+              "source": "client",
+              "verified": true
+            }
+          ],
+          "tags": [
+            "bugfix"
+          ]
+        },
+        {
+          "id": "2026-12-14-003",
+          "scope": "general",
+          "category": "Dungeons and Raids",
+          "class": null,
+          "spec": null,
+          "group": "Hyjal Summit",
+          "text": "Significantly reduced the melee power of the Underdusk Frenzies.",
+          "notes": [],
+          "subjects": [],
+          "tags": [
+            "other"
+          ]
+        },
+        {
+          "id": "2026-12-14-004",
+          "scope": "general",
+          "category": "Items",
+          "class": null,
+          "spec": null,
+          "group": null,
+          "text": "Most gear rewards from raid encounters in Barrow Deeps, Hyjal Summit, and Onyxia’s Lair have been modestly improved so that they are more worthy of players’ efforts.",
+          "notes": [
+            "Developers’ notes: We were very careful with these changes, as we’ve made a long-term commitment to minimizing the increase of player power in WoW: Forever. Our goal here is to honor that commitment while respecting the level of coordination and effort that goes into forming a raid group and taking on new raid encounters."
+          ],
+          "subjects": [],
+          "tags": [
+            "dungeons",
+            "items",
+            "pvp"
+          ]
+        },
+        {
+          "id": "2026-12-14-005",
+          "scope": "general",
+          "category": "NPCs",
+          "class": null,
+          "spec": null,
+          "group": null,
+          "text": "Argent Dawn Quartermaster Miranda Breechlock no longer prompts garbled dialog from Horde players requesting a replacement commission.",
+          "notes": [],
+          "subjects": [],
+          "tags": [
+            "other"
+          ]
+        },
+        {
+          "id": "2026-12-14-006",
+          "scope": "general",
+          "category": "NPCs",
+          "class": null,
+          "spec": null,
+          "group": null,
+          "text": "Mount Hyjal - Additional guards have been deployed to the flight point at the Summit of Eternity, to reduce brawling.",
+          "notes": [],
+          "subjects": [],
+          "tags": [
+            "other"
+          ]
+        },
+        {
+          "id": "2026-12-14-007",
+          "scope": "general",
+          "category": "Quests",
+          "class": null,
+          "spec": null,
+          "group": null,
+          "text": "Stormwind - Players interacting with Lady Katrana Prestor and Highlord Bolvar Fordragon on “The True Masters” will find that they’re available for a longer time while the quest \"The Great Masquerade\" is active.",
+          "notes": [],
+          "subjects": [],
+          "tags": [
+            "quests"
+          ]
+        },
+        {
+          "id": "2026-12-14-008",
+          "scope": "general",
+          "category": "Spells",
+          "class": null,
+          "spec": null,
+          "group": null,
+          "text": "Resolved an issue that allowed Power Overwhelming to be brought outside of raid instances.",
+          "notes": [],
+          "subjects": [
+            {
+              "name": "Power Overwhelming",
+              "type": "spell",
+              "kind": "spell",
+              "class": null,
+              "tree": null,
+              "icon": "inv_artifact_powerofthedarkside",
+              "source": "client"
+            }
+          ],
+          "tags": [
+            "bugfix",
+            "dungeons"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2026-12-14",
+      "kind": "dev",
+      "title": null,
+      "sourceUrl": null,
+      "label": "December 14, 2026",
+      "changes": [
+        {
+          "id": "2026-12-14-d001",
+          "scope": "general",
+          "category": "Dev Posts",
+          "class": null,
+          "spec": null,
+          "group": null,
+          "text": "Reply in “WoW Forever Raid Items Update Incoming”",
+          "notes": [
+            "This change is now live, and all raid drops that we intended to update have now been updated."
+          ],
+          "url": "https://us.forums.blizzard.com/en/wow/t/wow-forever-raid-items-update-incoming/2447823/389",
+          "author": "Kaivax",
+          "authorTitle": "Community Manager",
+          "postNumber": 389,
+          "subjects": [],
+          "tags": [
+            "dungeons"
+          ]
+        },
+        {
+          "id": "2026-12-14-d002",
+          "scope": "general",
+          "category": "Dev Posts",
+          "class": null,
+          "spec": null,
+          "group": null,
+          "text": "Reply in “Is PvP Gear going to be updated as well?”",
+          "notes": [
+            "Yes. We’ve been working on updates to PvP items. The summary of that work is:",
+            "Once we’re done with this set of updates (probably tomorrow), the changes will be confirmed in the next hotfixes update."
+          ],
+          "url": "https://us.forums.blizzard.com/en/wow/t/is-pvp-gear-going-to-be-updated-as-well/2450860/2",
+          "author": "Kaivax",
+          "authorTitle": "Community Manager",
+          "postNumber": 2,
+          "subjects": [],
+          "tags": [
+            "pvp"
+          ]
+        }
+      ]
+    },
     {
       "date": "2026-12-11",
       "kind": "hotfix",
@@ -2290,7 +2531,17 @@
           "group": "Barrow Deeps › Chillhowl",
           "text": "Fixed an issue that was causing Stalagmite Upheaval hitting a player twice from a single cast.",
           "notes": [],
-          "subjects": [],
+          "subjects": [
+            {
+              "name": "Stalagmite Upheaval",
+              "type": "spell",
+              "kind": "spell",
+              "class": null,
+              "tree": null,
+              "icon": "spell_frost_iceshard",
+              "source": "client"
+            }
+          ],
           "tags": [
             "bugfix"
           ]
@@ -2332,7 +2583,17 @@
           "group": "Barrow Deeps › Khalith the Dreadspinner",
           "text": "Ruinous Blight initial hit damage reduced by 10%. Damage over time remains unchanged.",
           "notes": [],
-          "subjects": [],
+          "subjects": [
+            {
+              "name": "Ruinous Blight",
+              "type": "spell",
+              "kind": "spell",
+              "class": null,
+              "tree": null,
+              "icon": "inv_ability_poison_orb",
+              "source": "client"
+            }
+          ],
           "tags": [
             "other"
           ]
@@ -2353,8 +2614,9 @@
               "kind": "spell",
               "class": null,
               "tree": null,
-              "icon": "spell_mage_focusingcrystal",
-              "source": "wowhead"
+              "icon": "inv_datacrystal07",
+              "source": "client",
+              "verified": false
             }
           ],
           "tags": [
@@ -2405,8 +2667,9 @@
               "kind": "spell",
               "class": null,
               "tree": null,
-              "icon": "trade_engineering",
-              "source": "wowhead"
+              "icon": "inv_elemental_primal_water",
+              "source": "client",
+              "verified": false
             }
           ],
           "tags": [
@@ -2436,7 +2699,17 @@
           "group": "Barrow Deeps › Well of Sorrow",
           "text": "Power Overwhelming damage reduced by 20% per stack.",
           "notes": [],
-          "subjects": [],
+          "subjects": [
+            {
+              "name": "Power Overwhelming",
+              "type": "spell",
+              "kind": "spell",
+              "class": null,
+              "tree": null,
+              "icon": "inv_artifact_powerofthedarkside",
+              "source": "client"
+            }
+          ],
           "tags": [
             "other"
           ]
@@ -2626,8 +2899,9 @@
               "kind": "spell",
               "class": null,
               "tree": null,
-              "icon": "creatureportrait_infernal_ball_02",
-              "source": "wowhead"
+              "icon": "spell_fire_felflamebolt",
+              "source": "client",
+              "verified": false
             }
           ],
           "tags": [
@@ -2651,7 +2925,8 @@
               "class": null,
               "tree": null,
               "icon": "inv_jewelcrafting_90_reagent_purple",
-              "source": "wowhead"
+              "source": "client",
+              "verified": true
             }
           ],
           "tags": [
@@ -2800,7 +3075,17 @@
           "group": "Hyjal Summit › Ancient of Decay",
           "text": "Mycosis damage reduced by 20%.",
           "notes": [],
-          "subjects": [],
+          "subjects": [
+            {
+              "name": "Mycosis",
+              "type": "spell",
+              "kind": "spell",
+              "class": null,
+              "tree": null,
+              "icon": "inv_mushroom_09",
+              "source": "client"
+            }
+          ],
           "tags": [
             "other"
           ]
@@ -2860,9 +3145,9 @@
               "kind": "spell",
               "class": null,
               "tree": null,
-              "icon": "spell_arcane_starfire",
+              "icon": "ability_druid_starfall",
               "source": "client",
-              "verified": true
+              "verified": false
             }
           ],
           "tags": [
@@ -5320,6 +5605,15 @@
               "icon": "ability_rogue_deadlybrew",
               "source": "client",
               "verified": true
+            },
+            {
+              "name": "Poisoned",
+              "type": "spell",
+              "kind": "spell",
+              "class": null,
+              "tree": null,
+              "icon": "ability_creature_poison_04",
+              "source": "client"
             }
           ],
           "tags": [

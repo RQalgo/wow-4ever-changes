@@ -31,8 +31,10 @@
   "additionally": null,
   "addressed": null,
   "addressing": null,
+  "adjusting": null,
   "adjustments": null,
   "adjustments to consumables": null,
+  "adusting": null,
   "advanced": null,
   "adventure": null,
   "adventure in wow": null,
@@ -185,6 +187,7 @@
     "class": null,
     "icon": "inv_misc_armorkit_04"
   },
+  "argent dawn quartermaster miranda breechlock": null,
   "armor kits": null,
   "arrangement: many": null,
   "arrows": {
@@ -637,6 +640,7 @@
     "class": null,
     "icon": "ability_ironmaidens_corruptedblood"
   },
+  "bolvar fordragon": null,
   "bonsu": null,
   "bonus to flash of light": null,
   "book bag": {
@@ -1217,6 +1221,7 @@
   "date": null,
   "dawn": null,
   "dawn and dusk": null,
+  "dawn quartermaster miranda breechlock": null,
   "dead legacy talent": null,
   "deadly poison": {
     "name": "Deadly Poison",
@@ -2346,6 +2351,7 @@
     "class": null,
     "icon": "spell_frost_frostbolt02"
   },
+  "frostbolts": null,
   "frostfire bolt": {
     "name": "Frostfire Bolt",
     "type": "spell",
@@ -2773,6 +2779,7 @@
   "high order skyborne": null,
   "high warlord": null,
   "high-definition druid": null,
+  "highlord bolvar fordragon": null,
   "hillsbrad foothills": null,
   "hit chance": null,
   "hive drone": null,
@@ -3029,6 +3036,13 @@
     "icon": "spell_fire_lavaspawn"
   },
   "improved fireball": null,
+  "improved frostbolt": {
+    "name": "Improved Frostbolt",
+    "type": "spell",
+    "kind": "talent",
+    "class": "mage",
+    "icon": "spell_frost_frostbolt02"
+  },
   "improved gamepad": null,
   "improved gamepad ui": null,
   "improved ghost wolf": {
@@ -3296,6 +3310,7 @@
   "ironforge": null,
   "ironic": null,
   "is": null,
+  "is pvp gear": null,
   "islands in world of warcraft": null,
   "isle of dread": null,
   "issue for oceanic players": null,
@@ -3362,6 +3377,7 @@
   },
   "just": null,
   "kalimdor": null,
+  "katrana prestor": null,
   "kerlonian evershade": null,
   "khalith the dreadspinner": null,
   "khonsu": null,
@@ -3392,6 +3408,7 @@
     "icon": "ability_gouge"
   },
   "lacerating strikes: this": null,
+  "lady katrana prestor": null,
   "lady sylvanas windrunner": null,
   "laid to rest": null,
   "lamb in stormwind": null,
@@ -3640,6 +3657,7 @@
     "class": null,
     "icon": "inv_misc_basket_04"
   },
+  "lvl": null,
   "lynessa duskblossom": null,
   "mac": null,
   "mace specialization": {
@@ -3915,6 +3933,7 @@
   },
   "minor wizard oils": null,
   "miran": null,
+  "miranda breechlock": null,
   "mishta": null,
   "miss": null,
   "missile barrage": {
@@ -4561,6 +4580,7 @@
     "icon": "inv_misc_herb_17"
   },
   "pvp episode": null,
+  "pvp gear": null,
   "pvp legacy": null,
   "pvp progression": null,
   "pvp progression in world of warcraft": null,
@@ -4574,6 +4594,7 @@
     "icon": "spell_fire_fireball02"
   },
   "pyroguard emberseer": null,
+  "quartermaster miranda breechlock": null,
   "quest dialogue": null,
   "quest rewards": null,
   "questing": null,
@@ -4717,6 +4738,7 @@
     "class": null,
     "icon": "inv_misc_bag_10_red"
   },
+  "redistributing": null,
   "redoubt": {
     "name": "Redoubt",
     "type": "spell",
@@ -6108,6 +6130,7 @@
   "under": null,
   "under baseline abilities": null,
   "undercity canal": null,
+  "underdusk frenzies": null,
   "undermine clam chowder": {
     "name": "Undermine Clam Chowder",
     "type": "item",
@@ -6470,6 +6493,7 @@
   "xp-to-gold": null,
   "yarrog baneshadow": null,
   "yashiro": null,
+  "yes": null,
   "yesterday": null,
   "you for testing the wow forever beta": null,
   "you'll": null,
