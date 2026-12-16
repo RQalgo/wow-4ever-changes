@@ -28,6 +28,7 @@
   "action sides: swaps": null,
   "actions taken against botting": null,
   "added: shank": null,
+  "additional raid adjustments": null,
   "additionally": null,
   "addressed": null,
   "addressing": null,
@@ -370,6 +371,7 @@
     "class": "paladin",
     "icon": "spell_frost_windwalkon"
   },
+  "benefit": null,
   "benefits": null,
   "berard's bookshelf": null,
   "berard's journal": {
@@ -382,6 +384,7 @@
     "type": "item",
     "icon": "inv_weapon_rifle_04"
   },
+  "beren's peril": null,
   "berserk": {
     "name": "Berserk",
     "type": "spell",
@@ -640,6 +643,7 @@
     "class": null,
     "icon": "ability_ironmaidens_corruptedblood"
   },
+  "bolt": null,
   "bolvar fordragon": null,
   "bonsu": null,
   "bonus to flash of light": null,
@@ -670,6 +674,7 @@
     "type": "spell",
     "icon": "inv_sword_32"
   },
+  "booty bay": null,
   "booty bay bruiser's buckshot": {
     "name": "Booty Bay Bruiser's Buckshot",
     "type": "item",
@@ -927,6 +932,13 @@
     "icon": "inv_stone_grindingstone_02"
   },
   "code of conduct": null,
+  "coiled gallows": {
+    "name": "Coiled Gallows",
+    "type": "spell",
+    "kind": "spell",
+    "class": null,
+    "icon": "inv_misc_web_01"
+  },
   "cold blood": {
     "name": "Cold Blood",
     "type": "spell",
@@ -1075,6 +1087,7 @@
   },
   "craftsman's writs": null,
   "crates and craftsman's writs": null,
+  "crawler's poison charge": null,
   "create": null,
   "creating": null,
   "creepers in wetlands": null,
@@ -1264,6 +1277,7 @@
   "deathless sorcerer's fireball": null,
   "deathless watcher's charge": null,
   "deathstalker erland": null,
+  "deathvenom crawler's poison charge": null,
   "debuff": {
     "name": "Debuff",
     "type": "spell",
@@ -1327,6 +1341,7 @@
     "icon": "ability_parry"
   },
   "deflection's parry": null,
+  "del'lynar": null,
   "delivery receipts": null,
   "demon armor": {
     "name": "Demon Armor",
@@ -2007,6 +2022,14 @@
     "icon": "spell_nature_farsight"
   },
   "fargodeep mine": null,
+  "fear": {
+    "name": "Fear",
+    "type": "spell",
+    "kind": "ability",
+    "class": "warlock",
+    "icon": "spell_shadow_possession"
+  },
+  "fear and stun": null,
   "fear ward": {
     "name": "Fear Ward",
     "type": "spell",
@@ -2129,6 +2152,13 @@
   },
   "fishing racks": null,
   "fist": null,
+  "flame nova": {
+    "name": "Flame Nova",
+    "type": "spell",
+    "kind": "spell",
+    "class": null,
+    "icon": "trade_engineering"
+  },
   "flame shock": {
     "name": "Flame Shock",
     "type": "spell",
@@ -2232,6 +2262,7 @@
     "icon": "spell_holy_removecurse"
   },
   "foreman thistlenettle": null,
+  "forever additional raid adjustments": null,
   "forever beta": null,
   "forever beta celebration": null,
   "forever character names": null,
@@ -2262,6 +2293,8 @@
   "formula: enchant boots": null,
   "forsaken": null,
   "forum right this way": null,
+  "found": null,
+  "fragmented soul": null,
   "frame manager": null,
   "frenzied black drake": null,
   "friday": null,
@@ -2685,6 +2718,13 @@
     "class": "shaman",
     "icon": "inv_spear_04"
   },
+  "healing wave": {
+    "name": "Healing Wave",
+    "type": "spell",
+    "kind": "ability",
+    "class": "shaman",
+    "icon": "spell_nature_magicimmunity"
+  },
   "health": {
     "name": "Health",
     "type": "spell",
@@ -2943,6 +2983,7 @@
     "type": "spell",
     "icon": "spell_holy_greaterheal"
   },
+  "illumination: percentage": null,
   "imbue iceknife": null,
   "immol'thar": null,
   "immune to disarm": null,
@@ -3328,10 +3369,12 @@
     "class": null,
     "icon": "inv_sword_43"
   },
+  "january": null,
   "jarien": null,
   "jarien and sothos": null,
   "jasperlode mine": null,
   "jay hartman": null,
+  "jereman": null,
   "jezap jinglesprocket": null,
   "jin'zil": null,
   "joardee": null,
@@ -3379,6 +3422,7 @@
   "kalimdor": null,
   "katrana prestor": null,
   "kerlonian evershade": null,
+  "khalith": null,
   "khalith the dreadspinner": null,
   "khonsu": null,
   "killing": null,
@@ -3616,12 +3660,21 @@
   "lord valthalak laid": null,
   "lord valthalak laid to rest": null,
   "lore-ing out": null,
+  "lost": null,
+  "lost and found": null,
   "lost knight": null,
   "lotheluum starbreeze": null,
   "lowered": null,
   "lt": null,
   "lt and rt": null,
   "lunaclaw": null,
+  "lunar bombardment": {
+    "name": "Lunar Bombardment",
+    "type": "spell",
+    "kind": "spell",
+    "class": null,
+    "icon": "ability_druid_starfall"
+  },
   "lunar cascade": {
     "name": "Lunar Cascade",
     "type": "spell",
@@ -3835,6 +3888,13 @@
   "masters": null,
   "mathias shaw": null,
   "matriarch's poison charge": null,
+  "matron's call": {
+    "name": "Matron's Call",
+    "type": "item",
+    "kind": "item",
+    "class": null,
+    "icon": "inv_mace_08"
+  },
   "maul": {
     "name": "Maul",
     "type": "spell",
@@ -4249,6 +4309,13 @@
   "owl nests": null,
   "own in wow": null,
   "pack: the": null,
+  "paralyzing venom": {
+    "name": "Paralyzing Venom",
+    "type": "spell",
+    "kind": "spell",
+    "class": null,
+    "icon": "inv_ability_poison_missile"
+  },
   "parry": {
     "name": "Parry",
     "type": "spell",
@@ -4487,6 +4554,7 @@
     "type": "spell",
     "icon": "spell_holy_powerwordshield"
   },
+  "power word: shield: this": null,
   "power: now": null,
   "power: redesigned": null,
   "precision": {
@@ -4567,6 +4635,13 @@
     "icon": "ability_ambush"
   },
   "pst": null,
+  "purification": {
+    "name": "Purification",
+    "type": "spell",
+    "kind": "talent",
+    "class": "shaman",
+    "icon": "spell_frost_wizardmark"
+  },
   "purifying power": {
     "name": "Purifying Power",
     "type": "spell",
@@ -4626,6 +4701,7 @@
   },
   "ragefire chasm": null,
   "raging blows": null,
+  "raid adjustments": null,
   "raid and party": null,
   "raid frame manager": null,
   "raid items update incoming": null,
@@ -4923,9 +4999,17 @@
   },
   "riverglades": null,
   "rix xizzix": null,
+  "rix xizzix in booty bay": null,
   "rmt": null,
   "rmt in the wow": null,
   "rock elemental": null,
+  "rock sentinel slicer": {
+    "name": "Rock Sentinel Slicer",
+    "type": "item",
+    "kind": "item",
+    "class": null,
+    "icon": "inv_axe_04"
+  },
   "rockbiter weapon": {
     "name": "Rockbiter Weapon",
     "type": "spell",
@@ -5250,6 +5334,7 @@
     "type": "spell",
     "icon": "inv_shield_06"
   },
+  "shield: this": null,
   "shielded": null,
   "shieldsworn": {
     "name": "Shieldsworn",
@@ -5465,6 +5550,13 @@
     "type": "spell",
     "icon": "spell_shadow_lifedrain02"
   },
+  "soul warding": {
+    "name": "Soul Warding",
+    "type": "spell",
+    "kind": "talent",
+    "class": "priest",
+    "icon": "spell_holy_pureofheart"
+  },
   "soulforge armor": null,
   "soulstone": {
     "name": "Soulstone",
@@ -5521,6 +5613,13 @@
   "spellbook": null,
   "spellbook and talents": null,
   "spellstones": null,
+  "spirit of eskhandar": {
+    "name": "Spirit of Eskhandar",
+    "type": "spell",
+    "kind": "spell",
+    "class": null,
+    "icon": "inv_misc_monsterclaw_04"
+  },
   "spirit of redemption": {
     "name": "Spirit of Redemption",
     "type": "spell",
@@ -5821,6 +5920,7 @@
   "target": null,
   "target action sides: swaps": null,
   "target modifier sides: swaps": null,
+  "tarnished undermine reals": null,
   "tarren mill": null,
   "tastyfish": null,
   "taurajo to thunder bluff": null,
@@ -5875,6 +5975,7 @@
     "icon": "achievement_guildperk_quick-and-dead"
   },
   "the ruins of lordaeron": null,
+  "the shaper's terrace": null,
   "the shrieklings of zephras": null,
   "the stormwind cathedral": null,
   "the world of warcraft": null,
@@ -5898,6 +5999,13 @@
     "type": "spell",
     "kind": "ability",
     "class": "druid",
+    "icon": "spell_nature_thorns"
+  },
+  "thorns aura": {
+    "name": "Thorns Aura",
+    "type": "spell",
+    "kind": "spell",
+    "class": null,
     "icon": "spell_nature_thorns"
   },
   "thousand cuts": {
@@ -6230,6 +6338,7 @@
   },
   "visual updates": null,
   "visually": null,
+  "vitrix in the shaper's terrace": null,
   "vitrix's poison shock": null,
   "voice channel transcription": null,
   "voice chat": null,
@@ -6395,6 +6504,7 @@
   },
   "wild growth: now": null,
   "wild king": null,
+  "wild spirits": null,
   "wild: the": null,
   "wildflowers": null,
   "wildhammer clan": null,
@@ -6467,6 +6577,7 @@
     "icon": "inv_fabric_wool_01"
   },
   "word pain": null,
+  "word: shield: this": null,
   "wording": null,
   "world buffs": null,
   "world of warcraft": null,
@@ -6488,6 +6599,7 @@
   "wrathvine": null,
   "xaryu": null,
   "xizzer fizzbolt": null,
+  "xizzix in booty bay": null,
   "xp adjustment": null,
   "xp to gold": null,
   "xp-to-gold": null,

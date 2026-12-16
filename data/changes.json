@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-15T11:58:10Z",
+  "generatedAt": "2026-12-16T05:54:49Z",
   "source": {
     "title": "WoW: Forever Hotfixes",
     "url": "https://news.blizzard.com/en-us/article/24315281"
@@ -22,6 +22,1309 @@
     }
   ],
   "days": [
+    {
+      "date": "2026-12-15",
+      "kind": "hotfix",
+      "title": null,
+      "sourceUrl": "https://news.blizzard.com/en-us/article/24315281",
+      "label": "December 15, 2026",
+      "changes": [
+        {
+          "id": "2026-12-15-001",
+          "scope": "class",
+          "category": "Classes",
+          "class": null,
+          "spec": null,
+          "group": null,
+          "text": "Developers’ notes: We previewed the following class changes on Friday, December 11, as an effort to improve the healing of three classes who have fallen behind in group content, as well as a pass on Warriors in PvP situations where several abilities were underperforming.",
+          "notes": [],
+          "subjects": [],
+          "tags": [
+            "class:warrior",
+            "pvp"
+          ]
+        },
+        {
+          "id": "2026-12-15-002",
+          "scope": "class",
+          "category": "Classes",
+          "class": "paladin",
+          "spec": null,
+          "group": null,
+          "text": "Holy Shock base healing before spell power increased by 100%.",
+          "notes": [],
+          "subjects": [
+            {
+              "name": "Holy Shock",
+              "type": "spell",
+              "kind": "talent",
+              "class": "paladin",
+              "tree": "holy",
+              "icon": "spell_holy_searinglight",
+              "source": "client",
+              "verified": true
+            }
+          ],
+          "tags": [
+            "class:paladin",
+            "spec:paladin/holy",
+            "talent"
+          ]
+        },
+        {
+          "id": "2026-12-15-003",
+          "scope": "class",
+          "category": "Classes",
+          "class": "paladin",
+          "spec": null,
+          "group": null,
+          "text": "Oath of Light bonus to Holy Shock increased by 74%.",
+          "notes": [
+            "Developers’ notes: This makes the bonus at max level 600 (was 345)."
+          ],
+          "subjects": [
+            {
+              "name": "Oath of Light",
+              "type": "spell",
+              "kind": "talent",
+              "class": "paladin",
+              "tree": "holy",
+              "icon": "spell_holy_greaterblessingoflight",
+              "source": "client",
+              "verified": true
+            },
+            {
+              "name": "Holy Shock",
+              "type": "spell",
+              "kind": "talent",
+              "class": "paladin",
+              "tree": "holy",
+              "icon": "spell_holy_searinglight",
+              "source": "client",
+              "verified": true
+            }
+          ],
+          "tags": [
+            "class:paladin",
+            "spec:paladin/holy",
+            "talent"
+          ]
+        },
+        {
+          "id": "2026-12-15-004",
+          "scope": "class",
+          "category": "Classes",
+          "class": "paladin",
+          "spec": null,
+          "group": null,
+          "text": "Bonus to Flash of Light increased by 100%.",
+          "notes": [
+            "Developers’ notes: This makes the bonus at max level 350 (was 175)."
+          ],
+          "subjects": [
+            {
+              "name": "Flash of Light",
+              "type": "spell",
+              "kind": "ability",
+              "class": "paladin",
+              "tree": "holy",
+              "icon": "spell_holy_flashheal",
+              "source": "client",
+              "verified": true
+            }
+          ],
+          "tags": [
+            "class:paladin"
+          ]
+        },
+        {
+          "id": "2026-12-15-005",
+          "scope": "class",
+          "category": "Classes",
+          "class": "paladin",
+          "spec": null,
+          "group": null,
+          "text": "Oath of Light no longer has a Mana cost.",
+          "notes": [],
+          "subjects": [
+            {
+              "name": "Oath of Light",
+              "type": "spell",
+              "kind": "talent",
+              "class": "paladin",
+              "tree": "holy",
+              "icon": "spell_holy_greaterblessingoflight",
+              "source": "client",
+              "verified": true
+            }
+          ],
+          "tags": [
+            "class:paladin",
+            "spec:paladin/holy",
+            "talent"
+          ]
+        },
+        {
+          "id": "2026-12-15-006",
+          "scope": "class",
+          "category": "Classes",
+          "class": "paladin",
+          "spec": null,
+          "group": null,
+          "text": "Infusion of Light no longer has charges and now decreases the cast time of Holy Light by 1 second for the full 15 seconds.",
+          "notes": [],
+          "subjects": [
+            {
+              "name": "Infusion of Light",
+              "type": "spell",
+              "kind": "talent",
+              "class": "paladin",
+              "tree": "holy",
+              "icon": "ability_paladin_infusionoflight",
+              "source": "client",
+              "verified": true
+            },
+            {
+              "name": "Holy Light",
+              "type": "spell",
+              "kind": "ability",
+              "class": "paladin",
+              "tree": "holy",
+              "icon": "spell_holy_holybolt",
+              "source": "client",
+              "verified": true
+            }
+          ],
+          "tags": [
+            "class:paladin",
+            "spec:paladin/holy",
+            "talent"
+          ]
+        },
+        {
+          "id": "2026-12-15-007",
+          "scope": "class",
+          "category": "Classes",
+          "class": "paladin",
+          "spec": null,
+          "group": null,
+          "text": "Illumination: Percentage of base mana cost refunded by this talent increased to 70% (was 50%).",
+          "notes": [],
+          "subjects": [],
+          "tags": [
+            "class:paladin",
+            "talent"
+          ]
+        },
+        {
+          "id": "2026-12-15-008",
+          "scope": "class",
+          "category": "Classes",
+          "class": "paladin",
+          "spec": null,
+          "group": null,
+          "text": "Light's Vigil (all ranks) mana cost reduced by 20%.",
+          "notes": [],
+          "subjects": [
+            {
+              "name": "Light's Vigil",
+              "type": "spell",
+              "kind": "talent",
+              "class": "paladin",
+              "tree": "holy",
+              "icon": "ability_paladin_judgementofthepure",
+              "source": "client",
+              "verified": true
+            }
+          ],
+          "tags": [
+            "class:paladin",
+            "spec:paladin/holy",
+            "talent"
+          ]
+        },
+        {
+          "id": "2026-12-15-009",
+          "scope": "class",
+          "category": "Classes",
+          "class": "priest",
+          "spec": null,
+          "group": null,
+          "text": "Soul Warding: The Mana discount to Power Word: Shield from this talent has been increased to 60% (was 15%).",
+          "notes": [],
+          "subjects": [
+            {
+              "name": "Soul Warding",
+              "type": "spell",
+              "kind": "talent",
+              "class": "priest",
+              "tree": "discipline",
+              "icon": "spell_holy_pureofheart",
+              "source": "client",
+              "verified": true
+            },
+            {
+              "name": "Power Word: Shield",
+              "type": "spell",
+              "kind": "ability",
+              "class": "priest",
+              "tree": "discipline",
+              "icon": "spell_holy_powerwordshield",
+              "source": "client",
+              "verified": true
+            }
+          ],
+          "tags": [
+            "class:priest",
+            "spec:priest/discipline",
+            "talent"
+          ]
+        },
+        {
+          "id": "2026-12-15-010",
+          "scope": "class",
+          "category": "Classes",
+          "class": "priest",
+          "spec": null,
+          "group": null,
+          "text": "Penance: Base points of healing from this spell have been increased by 100%.",
+          "notes": [],
+          "subjects": [
+            {
+              "name": "Penance",
+              "type": "spell",
+              "kind": "talent",
+              "class": "priest",
+              "tree": "discipline",
+              "icon": "spell_holy_penance",
+              "source": "client",
+              "verified": true
+            }
+          ],
+          "tags": [
+            "class:priest",
+            "spec:priest/discipline",
+            "talent"
+          ]
+        },
+        {
+          "id": "2026-12-15-011",
+          "scope": "class",
+          "category": "Classes",
+          "class": "priest",
+          "spec": null,
+          "group": null,
+          "text": "Power Infusion: This talent now also always applies its effect to the Priest as well as the Priest s target.",
+          "notes": [],
+          "subjects": [
+            {
+              "name": "Power Infusion",
+              "type": "spell",
+              "kind": "talent",
+              "class": "priest",
+              "tree": "discipline",
+              "icon": "spell_holy_powerinfusion",
+              "source": "client",
+              "verified": true
+            }
+          ],
+          "tags": [
+            "class:priest",
+            "spec:priest/discipline",
+            "talent"
+          ]
+        },
+        {
+          "id": "2026-12-15-012",
+          "scope": "class",
+          "category": "Classes",
+          "class": "priest",
+          "spec": null,
+          "group": null,
+          "text": "Power Word: Shield: This ability now benefits from Power Infusion.",
+          "notes": [],
+          "subjects": [
+            {
+              "name": "Power Infusion",
+              "type": "spell",
+              "kind": "talent",
+              "class": "priest",
+              "tree": "discipline",
+              "icon": "spell_holy_powerinfusion",
+              "source": "client",
+              "verified": true
+            }
+          ],
+          "tags": [
+            "class:priest",
+            "spec:priest/discipline",
+            "talent"
+          ]
+        },
+        {
+          "id": "2026-12-15-013",
+          "scope": "class",
+          "category": "Classes",
+          "class": "shaman",
+          "spec": null,
+          "group": null,
+          "text": "Riptide cooldown reduced to 8 seconds (was 12). Benefit from spell power increased to 20% per tick (was 10%).",
+          "notes": [],
+          "subjects": [
+            {
+              "name": "Riptide",
+              "type": "spell",
+              "kind": "talent",
+              "class": "shaman",
+              "tree": "restoration",
+              "icon": "spell_nature_riptide",
+              "source": "client",
+              "verified": true
+            }
+          ],
+          "tags": [
+            "class:shaman",
+            "spec:shaman/restoration",
+            "talent"
+          ]
+        },
+        {
+          "id": "2026-12-15-014",
+          "scope": "class",
+          "category": "Classes",
+          "class": "shaman",
+          "spec": null,
+          "group": null,
+          "text": "Riptide now has an initial tick on application.",
+          "notes": [],
+          "subjects": [
+            {
+              "name": "Riptide",
+              "type": "spell",
+              "kind": "talent",
+              "class": "shaman",
+              "tree": "restoration",
+              "icon": "spell_nature_riptide",
+              "source": "client",
+              "verified": true
+            }
+          ],
+          "tags": [
+            "class:shaman",
+            "spec:shaman/restoration",
+            "talent"
+          ]
+        },
+        {
+          "id": "2026-12-15-015",
+          "scope": "class",
+          "category": "Classes",
+          "class": "shaman",
+          "spec": null,
+          "group": null,
+          "text": "Riptide’s bonus to Chain Heal is increased to 50% (was 25%).",
+          "notes": [],
+          "subjects": [
+            {
+              "name": "Riptide",
+              "type": "spell",
+              "kind": "talent",
+              "class": "shaman",
+              "tree": "restoration",
+              "icon": "spell_nature_riptide",
+              "source": "client",
+              "verified": true
+            },
+            {
+              "name": "Chain Heal",
+              "type": "spell",
+              "kind": "ability",
+              "class": "shaman",
+              "tree": "restoration",
+              "icon": "spell_nature_healingwavegreater",
+              "source": "client",
+              "verified": true
+            }
+          ],
+          "tags": [
+            "class:shaman",
+            "spec:shaman/restoration",
+            "talent"
+          ]
+        },
+        {
+          "id": "2026-12-15-016",
+          "scope": "class",
+          "category": "Classes",
+          "class": "shaman",
+          "spec": null,
+          "group": null,
+          "text": "Purification now also reduces the cast time of Healing Wave and Chain Heal by 0.1/0.2/0.3/0.4/0.5 seconds.",
+          "notes": [],
+          "subjects": [
+            {
+              "name": "Purification",
+              "type": "spell",
+              "kind": "talent",
+              "class": "shaman",
+              "tree": "restoration",
+              "icon": "spell_frost_wizardmark",
+              "source": "client",
+              "verified": true
+            },
+            {
+              "name": "Healing Wave",
+              "type": "spell",
+              "kind": "ability",
+              "class": "shaman",
+              "tree": "restoration",
+              "icon": "spell_nature_magicimmunity",
+              "source": "client",
+              "verified": true
+            },
+            {
+              "name": "Chain Heal",
+              "type": "spell",
+              "kind": "ability",
+              "class": "shaman",
+              "tree": "restoration",
+              "icon": "spell_nature_healingwavegreater",
+              "source": "client",
+              "verified": true
+            }
+          ],
+          "tags": [
+            "class:shaman",
+            "spec:shaman/restoration",
+            "talent"
+          ]
+        },
+        {
+          "id": "2026-12-15-017",
+          "scope": "class",
+          "category": "Classes",
+          "class": "shaman",
+          "spec": null,
+          "group": null,
+          "text": "Tidal Focus now reduces the mana cost of healing spells by 2/4/6/8/10% (was 1/2/3/4/5%).",
+          "notes": [],
+          "subjects": [
+            {
+              "name": "Tidal Focus",
+              "type": "spell",
+              "kind": "talent",
+              "class": "shaman",
+              "tree": "restoration",
+              "icon": "spell_frost_manarecharge",
+              "source": "client",
+              "verified": true
+            }
+          ],
+          "tags": [
+            "class:shaman",
+            "spec:shaman/restoration",
+            "talent"
+          ]
+        },
+        {
+          "id": "2026-12-15-018",
+          "scope": "class",
+          "category": "Classes",
+          "class": "shaman",
+          "spec": null,
+          "group": null,
+          "text": "Mana Tide Totem (all ranks) now grants 25% increased Mana.",
+          "notes": [],
+          "subjects": [
+            {
+              "name": "Mana Tide Totem",
+              "type": "spell",
+              "kind": "talent",
+              "class": "shaman",
+              "tree": "restoration",
+              "icon": "spell_frost_summonwaterelemental",
+              "source": "client",
+              "verified": true
+            }
+          ],
+          "tags": [
+            "class:shaman",
+            "spec:shaman/restoration",
+            "talent"
+          ]
+        },
+        {
+          "id": "2026-12-15-019",
+          "scope": "class",
+          "category": "Classes",
+          "class": "warrior",
+          "spec": "arms",
+          "group": null,
+          "text": "Spearing Strike now generates 15 Rage (was a cost of 15 Rage).",
+          "notes": [],
+          "subjects": [
+            {
+              "name": "Spearing Strike",
+              "type": "spell",
+              "kind": "talent",
+              "class": "warrior",
+              "tree": "arms",
+              "icon": "inv_spear_01",
+              "source": "client",
+              "verified": true
+            }
+          ],
+          "tags": [
+            "class:warrior",
+            "spec:warrior/arms",
+            "talent"
+          ]
+        },
+        {
+          "id": "2026-12-15-020",
+          "scope": "class",
+          "category": "Classes",
+          "class": "warrior",
+          "spec": "arms",
+          "group": null,
+          "text": "Spearing Strike now has a 15 second cooldown (was 20 seconds).",
+          "notes": [],
+          "subjects": [
+            {
+              "name": "Spearing Strike",
+              "type": "spell",
+              "kind": "talent",
+              "class": "warrior",
+              "tree": "arms",
+              "icon": "inv_spear_01",
+              "source": "client",
+              "verified": true
+            }
+          ],
+          "tags": [
+            "class:warrior",
+            "spec:warrior/arms",
+            "talent"
+          ]
+        },
+        {
+          "id": "2026-12-15-021",
+          "scope": "class",
+          "category": "Classes",
+          "class": "warrior",
+          "spec": "arms",
+          "group": null,
+          "text": "Spearing Strike now also deals its increased damage against targets that have an active Physical damage Absorb (e.g. Ice Barrier, Mana Shield, Power Word: Shield, and Templar's Bulwark).",
+          "notes": [],
+          "subjects": [
+            {
+              "name": "Spearing Strike",
+              "type": "spell",
+              "kind": "talent",
+              "class": "warrior",
+              "tree": "arms",
+              "icon": "inv_spear_01",
+              "source": "client",
+              "verified": true
+            }
+          ],
+          "tags": [
+            "class:warrior",
+            "spec:warrior/arms",
+            "talent"
+          ]
+        },
+        {
+          "id": "2026-12-15-022",
+          "scope": "class",
+          "category": "Classes",
+          "class": "warrior",
+          "spec": "arms",
+          "group": null,
+          "text": "Mortal Strike now deals 150% Weapon damage (Was 100%).",
+          "notes": [],
+          "subjects": [
+            {
+              "name": "Mortal Strike",
+              "type": "spell",
+              "kind": "talent",
+              "class": "warrior",
+              "tree": "arms",
+              "icon": "ability_warrior_savageblow",
+              "source": "client",
+              "verified": true
+            }
+          ],
+          "tags": [
+            "class:warrior",
+            "spec:warrior/arms",
+            "talent"
+          ]
+        },
+        {
+          "id": "2026-12-15-023",
+          "scope": "class",
+          "category": "Classes",
+          "class": "warrior",
+          "spec": "fury",
+          "group": null,
+          "text": "Enrage now gives you a 30% chance to deal 2/4/6/8/10% increased Physical damage after being the victim of any damaging attack and a 100% chance to deal 5/10/15/20/25% increased Physical damage after being the victim of a Critical Strike. Lasts 12 seconds.",
+          "notes": [
+            "Developers’ notes: Enrage from being critically struck is only overwritten by the weaker Enrage if the remaining duration is less than 3 seconds. This is to prevent a situation where a Warrior gets a 25% increase and then immediately overwrites it with a 10% increase."
+          ],
+          "subjects": [
+            {
+              "name": "Enrage",
+              "type": "spell",
+              "kind": "talent",
+              "class": "warrior",
+              "tree": "fury",
+              "icon": "spell_shadow_unholyfrenzy",
+              "source": "client",
+              "verified": true
+            }
+          ],
+          "tags": [
+            "class:warrior",
+            "spec:warrior/fury",
+            "talent"
+          ]
+        },
+        {
+          "id": "2026-12-15-024",
+          "scope": "class",
+          "category": "Classes",
+          "class": "warrior",
+          "spec": "protection",
+          "group": null,
+          "text": "Iron Will changed to a 3-point talent granting 5/10/15% duration reduction to Fear and Stun effects (was a 5-point talent granting 3/6/9/12/15% duration reduction).",
+          "notes": [],
+          "subjects": [
+            {
+              "name": "Iron Will",
+              "type": "spell",
+              "kind": "talent",
+              "class": "warrior",
+              "tree": "protection",
+              "icon": "spell_magic_magearmor",
+              "source": "client",
+              "verified": true
+            },
+            {
+              "name": "Fear",
+              "type": "spell",
+              "kind": "ability",
+              "class": "warlock",
+              "tree": "affliction",
+              "icon": "spell_shadow_possession",
+              "source": "client",
+              "verified": true
+            }
+          ],
+          "tags": [
+            "class:warrior",
+            "class:warlock",
+            "spec:warrior/protection",
+            "talent"
+          ]
+        },
+        {
+          "id": "2026-12-15-025",
+          "scope": "general",
+          "category": "Dungeons and Raids",
+          "class": null,
+          "spec": null,
+          "group": "Shaper’s Terrace",
+          "text": "Snowtalon, Cinder, Bolt, and Vitrix in the Shaper's Terrace dungeon now drop Tarnished Undermine Reals when defeated.",
+          "notes": [],
+          "subjects": [],
+          "tags": [
+            "dungeons"
+          ]
+        },
+        {
+          "id": "2026-12-15-026",
+          "scope": "general",
+          "category": "Dungeons and Raids",
+          "class": null,
+          "spec": null,
+          "group": "The Barrow Deeps",
+          "text": "All non-encounter enemies’ health reduced by 15%.",
+          "notes": [],
+          "subjects": [],
+          "tags": [
+            "other"
+          ]
+        },
+        {
+          "id": "2026-12-15-027",
+          "scope": "general",
+          "category": "Dungeons and Raids",
+          "class": null,
+          "spec": null,
+          "group": "The Barrow Deeps",
+          "text": "Increased the minimum range of the Deathvenom Crawler's Poison Charge spell to 8 yards.",
+          "notes": [],
+          "subjects": [
+            {
+              "name": "Poison Charge",
+              "type": "spell",
+              "kind": "spell",
+              "class": null,
+              "tree": null,
+              "icon": "spell_nature_corrosivebreath",
+              "source": "client",
+              "verified": true
+            }
+          ],
+          "tags": [
+            "other"
+          ]
+        },
+        {
+          "id": "2026-12-15-028",
+          "scope": "general",
+          "category": "Dungeons and Raids",
+          "class": null,
+          "spec": null,
+          "group": "The Barrow Deeps › Chillhowl",
+          "text": "Stalagmite Upheaval’s single target damage reduced by 10%.",
+          "notes": [],
+          "subjects": [
+            {
+              "name": "Stalagmite Upheaval",
+              "type": "spell",
+              "kind": "spell",
+              "class": null,
+              "tree": null,
+              "icon": "spell_frost_iceshard",
+              "source": "client"
+            }
+          ],
+          "tags": [
+            "other"
+          ]
+        },
+        {
+          "id": "2026-12-15-029",
+          "scope": "general",
+          "category": "Dungeons and Raids",
+          "class": null,
+          "spec": null,
+          "group": "The Barrow Deeps › Chillhowl",
+          "text": "Stalagmite Upheaval’s AOE target damage reduced by 10%.",
+          "notes": [],
+          "subjects": [
+            {
+              "name": "Stalagmite Upheaval",
+              "type": "spell",
+              "kind": "spell",
+              "class": null,
+              "tree": null,
+              "icon": "spell_frost_iceshard",
+              "source": "client"
+            }
+          ],
+          "tags": [
+            "other"
+          ]
+        },
+        {
+          "id": "2026-12-15-030",
+          "scope": "general",
+          "category": "Dungeons and Raids",
+          "class": null,
+          "spec": null,
+          "group": "The Barrow Deeps › Khalith the Dreadspinner",
+          "text": "Ruinous Blight initial damage inflicted reduced by 10%.",
+          "notes": [],
+          "subjects": [
+            {
+              "name": "Ruinous Blight",
+              "type": "spell",
+              "kind": "spell",
+              "class": null,
+              "tree": null,
+              "icon": "inv_ability_poison_orb",
+              "source": "client"
+            }
+          ],
+          "tags": [
+            "other"
+          ]
+        },
+        {
+          "id": "2026-12-15-031",
+          "scope": "general",
+          "category": "Dungeons and Raids",
+          "class": null,
+          "spec": null,
+          "group": "The Barrow Deeps › Khalith the Dreadspinner",
+          "text": "Ruinous Blight periodic damage inflicted reduced by 15%.",
+          "notes": [],
+          "subjects": [
+            {
+              "name": "Ruinous Blight",
+              "type": "spell",
+              "kind": "spell",
+              "class": null,
+              "tree": null,
+              "icon": "inv_ability_poison_orb",
+              "source": "client"
+            }
+          ],
+          "tags": [
+            "other"
+          ]
+        },
+        {
+          "id": "2026-12-15-032",
+          "scope": "general",
+          "category": "Dungeons and Raids",
+          "class": null,
+          "spec": null,
+          "group": "The Barrow Deeps › Khalith the Dreadspinner",
+          "text": "Fixed an issue that caused Coiled Gallows to behave strangely if the player broke out of Paralyzing Venom and then quickly moved very far away from Khalith before Coiled Gallows was cast.",
+          "notes": [],
+          "subjects": [
+            {
+              "name": "Coiled Gallows",
+              "type": "spell",
+              "kind": "spell",
+              "class": null,
+              "tree": null,
+              "icon": "inv_misc_web_01",
+              "source": "client",
+              "verified": true
+            },
+            {
+              "name": "Paralyzing Venom",
+              "type": "spell",
+              "kind": "spell",
+              "class": null,
+              "tree": null,
+              "icon": "inv_ability_poison_missile",
+              "source": "client",
+              "verified": true
+            }
+          ],
+          "tags": [
+            "bugfix"
+          ]
+        },
+        {
+          "id": "2026-12-15-033",
+          "scope": "general",
+          "category": "Dungeons and Raids",
+          "class": null,
+          "spec": null,
+          "group": "The Barrow Deeps › Elder Tangleclaw",
+          "text": "Flame Nova damage reduced by 9%.",
+          "notes": [],
+          "subjects": [
+            {
+              "name": "Flame Nova",
+              "type": "spell",
+              "kind": "spell",
+              "class": null,
+              "tree": null,
+              "icon": "trade_engineering",
+              "source": "client",
+              "verified": true
+            }
+          ],
+          "tags": [
+            "other"
+          ]
+        },
+        {
+          "id": "2026-12-15-034",
+          "scope": "general",
+          "category": "Dungeons and Raids",
+          "class": null,
+          "spec": null,
+          "group": "The Barrow Deeps › Elder Tangleclaw",
+          "text": "Fixed an issue that could cause Elder Tangleclaw to unintentionally reset during the encounter.",
+          "notes": [],
+          "subjects": [],
+          "tags": [
+            "bugfix"
+          ]
+        },
+        {
+          "id": "2026-12-15-035",
+          "scope": "general",
+          "category": "Dungeons and Raids",
+          "class": null,
+          "spec": null,
+          "group": "The Barrow Deeps › Well of Sorrow",
+          "text": "Power Overwhelming periodic damage reduced by 10%.",
+          "notes": [],
+          "subjects": [
+            {
+              "name": "Power Overwhelming",
+              "type": "spell",
+              "kind": "spell",
+              "class": null,
+              "tree": null,
+              "icon": "inv_artifact_powerofthedarkside",
+              "source": "client"
+            }
+          ],
+          "tags": [
+            "other"
+          ]
+        },
+        {
+          "id": "2026-12-15-036",
+          "scope": "general",
+          "category": "Dungeons and Raids",
+          "class": null,
+          "spec": null,
+          "group": "The Barrow Deeps › Del’lynar Songwood",
+          "text": "Fixed an issue that would prevent Del'lynar from ending his encounter as intended.",
+          "notes": [],
+          "subjects": [],
+          "tags": [
+            "bugfix"
+          ]
+        },
+        {
+          "id": "2026-12-15-037",
+          "scope": "general",
+          "category": "Dungeons and Raids",
+          "class": null,
+          "spec": null,
+          "group": "Hyjal Summit",
+          "text": "All non-encounter enemies health reduced by 15%.",
+          "notes": [],
+          "subjects": [],
+          "tags": [
+            "other"
+          ]
+        },
+        {
+          "id": "2026-12-15-038",
+          "scope": "general",
+          "category": "Dungeons and Raids",
+          "class": null,
+          "spec": null,
+          "group": "Hyjal Summit",
+          "text": "Fixed an issue that would sometimes cause Jereman to despawn after an end wing boss is defeated.",
+          "notes": [],
+          "subjects": [],
+          "tags": [
+            "bugfix"
+          ]
+        },
+        {
+          "id": "2026-12-15-039",
+          "scope": "general",
+          "category": "Dungeons and Raids",
+          "class": null,
+          "spec": null,
+          "group": "Hyjal Summit › Bandalar",
+          "text": "Thorns Aura damage reduced by 15%.",
+          "notes": [],
+          "subjects": [
+            {
+              "name": "Thorns Aura",
+              "type": "spell",
+              "kind": "spell",
+              "class": null,
+              "tree": null,
+              "icon": "spell_nature_thorns",
+              "source": "client",
+              "verified": true
+            }
+          ],
+          "tags": [
+            "other"
+          ]
+        },
+        {
+          "id": "2026-12-15-040",
+          "scope": "general",
+          "category": "Dungeons and Raids",
+          "class": null,
+          "spec": null,
+          "group": "Hyjal Summit › Kathris the Haunted",
+          "text": "Fragmented Soul health reduced by 20%.",
+          "notes": [],
+          "subjects": [],
+          "tags": [
+            "other"
+          ]
+        },
+        {
+          "id": "2026-12-15-041",
+          "scope": "general",
+          "category": "Dungeons and Raids",
+          "class": null,
+          "spec": null,
+          "group": "Hyjal Summit › Ancient of Decay",
+          "text": "Mycosis periodic damage reduced by 33%.",
+          "notes": [],
+          "subjects": [
+            {
+              "name": "Mycosis",
+              "type": "spell",
+              "kind": "spell",
+              "class": null,
+              "tree": null,
+              "icon": "inv_mushroom_09",
+              "source": "client"
+            }
+          ],
+          "tags": [
+            "other"
+          ]
+        },
+        {
+          "id": "2026-12-15-042",
+          "scope": "general",
+          "category": "Dungeons and Raids",
+          "class": null,
+          "spec": null,
+          "group": "Hyjal Summit › Gharalis",
+          "text": "Boiling Scream periodic damage reduced by 20%.",
+          "notes": [],
+          "subjects": [
+            {
+              "name": "Boiling Scream",
+              "type": "spell",
+              "kind": "spell",
+              "class": null,
+              "tree": null,
+              "icon": "ability_ironmaidens_corruptedblood",
+              "source": "client",
+              "verified": true
+            }
+          ],
+          "tags": [
+            "other"
+          ]
+        },
+        {
+          "id": "2026-12-15-043",
+          "scope": "general",
+          "category": "Dungeons and Raids",
+          "class": null,
+          "spec": null,
+          "group": "Hyjal Summit › Anara Chillwind",
+          "text": "Lunar Mark now affects 4 targets (was 5).",
+          "notes": [],
+          "subjects": [
+            {
+              "name": "Lunar Mark",
+              "type": "spell",
+              "kind": "spell",
+              "class": null,
+              "tree": null,
+              "icon": "spell_nature_moonglow",
+              "source": "client",
+              "verified": true
+            }
+          ],
+          "tags": [
+            "other"
+          ]
+        },
+        {
+          "id": "2026-12-15-044",
+          "scope": "general",
+          "category": "Dungeons and Raids",
+          "class": null,
+          "spec": null,
+          "group": "Hyjal Summit › Anara Chillwind",
+          "text": "Lunar Mark damage reduced by 10%.",
+          "notes": [],
+          "subjects": [
+            {
+              "name": "Lunar Mark",
+              "type": "spell",
+              "kind": "spell",
+              "class": null,
+              "tree": null,
+              "icon": "spell_nature_moonglow",
+              "source": "client",
+              "verified": true
+            }
+          ],
+          "tags": [
+            "other"
+          ]
+        },
+        {
+          "id": "2026-12-15-045",
+          "scope": "general",
+          "category": "Dungeons and Raids",
+          "class": null,
+          "spec": null,
+          "group": "Hyjal Summit › Anara Chillwind",
+          "text": "Lunar Bombardment damage reduced by 15%.",
+          "notes": [],
+          "subjects": [
+            {
+              "name": "Lunar Bombardment",
+              "type": "spell",
+              "kind": "spell",
+              "class": null,
+              "tree": null,
+              "icon": "ability_druid_starfall",
+              "source": "client",
+              "verified": true
+            }
+          ],
+          "tags": [
+            "other"
+          ]
+        },
+        {
+          "id": "2026-12-15-046",
+          "scope": "general",
+          "category": "Dungeons and Raids",
+          "class": null,
+          "spec": null,
+          "group": "Hyjal Summit › The Wild King",
+          "text": "Wild Spirits health reduced by 25%.",
+          "notes": [],
+          "subjects": [],
+          "tags": [
+            "other"
+          ]
+        },
+        {
+          "id": "2026-12-15-047",
+          "scope": "general",
+          "category": "Dungeons and Raids",
+          "class": null,
+          "spec": null,
+          "group": "Hyjal Summit › The Wild King",
+          "text": "Dreamfall periodic damage reduced by 15%.",
+          "notes": [],
+          "subjects": [
+            {
+              "name": "Dreamfall",
+              "type": "spell",
+              "kind": "spell",
+              "class": null,
+              "tree": null,
+              "icon": "spell_druid_sunfall",
+              "source": "client",
+              "verified": true
+            }
+          ],
+          "tags": [
+            "other"
+          ]
+        },
+        {
+          "id": "2026-12-15-048",
+          "scope": "general",
+          "category": "Enemies",
+          "class": null,
+          "spec": null,
+          "group": null,
+          "text": "Silverpine Forest - Enemies in Beren's Peril now respawn more slowly.",
+          "notes": [],
+          "subjects": [],
+          "tags": [
+            "other"
+          ]
+        },
+        {
+          "id": "2026-12-15-049",
+          "scope": "general",
+          "category": "Items",
+          "class": null,
+          "spec": null,
+          "group": null,
+          "text": "Fixed a bug that prevented Rock Sentinel Slicer, Matron's Call, and Spirit of Eskhandar's 4-piece bonuses from activating.",
+          "notes": [],
+          "subjects": [
+            {
+              "name": "Rock Sentinel Slicer",
+              "type": "item",
+              "kind": "item",
+              "class": null,
+              "tree": null,
+              "icon": "inv_axe_04",
+              "source": "wowhead"
+            },
+            {
+              "name": "Matron's Call",
+              "type": "item",
+              "kind": "item",
+              "class": null,
+              "tree": null,
+              "icon": "inv_mace_08",
+              "source": "wowhead"
+            },
+            {
+              "name": "Spirit of Eskhandar",
+              "type": "spell",
+              "kind": "spell",
+              "class": null,
+              "tree": null,
+              "icon": "inv_misc_monsterclaw_04",
+              "source": "client",
+              "verified": true
+            }
+          ],
+          "tags": [
+            "bugfix",
+            "items"
+          ]
+        },
+        {
+          "id": "2026-12-15-050",
+          "scope": "general",
+          "category": "Quests",
+          "class": null,
+          "spec": null,
+          "group": null,
+          "text": "The Hyjal Summit raid quest \"The Wild King Must Die\" now has a quest reward for completion. Players who already completed this quest may speak with the Lost and Found vendor Rix Xizzix in Booty Bay to collect the reward.",
+          "notes": [],
+          "subjects": [],
+          "tags": [
+            "dungeons",
+            "quests"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2026-12-15",
+      "kind": "dev",
+      "title": null,
+      "sourceUrl": null,
+      "label": "December 15, 2026",
+      "changes": [
+        {
+          "id": "2026-12-15-d001",
+          "scope": "general",
+          "category": "Dev Posts",
+          "class": null,
+          "spec": null,
+          "group": null,
+          "text": "WoW: Forever Additional Raid Adjustments - December 16",
+          "notes": [
+            "Greetings,",
+            "As many players have correctly pointed out, Hyjal Summit and Barrow Deeps have been quite challenging and prohibitively expensive when it comes to consumable usage to progress. We agree, and to put it simply, the launch difficulty of the raids missed the mark in terms of our philosophy around the level of challenge and approachability intended for WoW: Forever."
+          ],
+          "url": "https://us.forums.blizzard.com/en/wow/t/wow-forever-additional-raid-adjustments-december-16/2452302/1",
+          "author": "Kaivax",
+          "authorTitle": "Community Manager",
+          "postNumber": 1,
+          "subjects": [],
+          "tags": [
+            "dungeons",
+            "media"
+          ]
+        }
+      ]
+    },
     {
       "date": "2026-12-14",
       "kind": "hotfix",
