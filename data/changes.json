@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T05:54:49Z",
+  "generatedAt": "2026-12-17T05:42:24Z",
   "source": {
     "title": "WoW: Forever Hotfixes",
     "url": "https://news.blizzard.com/en-us/article/24315281"
@@ -22,6 +22,3938 @@
     }
   ],
   "days": [
+    {
+      "date": "2026-12-16",
+      "kind": "hotfix",
+      "title": null,
+      "sourceUrl": "https://news.blizzard.com/en-us/article/24315281",
+      "label": "December 16, 2026",
+      "changes": [
+        {
+          "id": "2026-12-16-001",
+          "scope": "class",
+          "category": "Classes",
+          "class": "warrior",
+          "spec": null,
+          "group": null,
+          "text": "Fixed an issue with the Fury Warrior Enrage talent not granting the correct damage increase from the Warrior being hit with a critical strike.",
+          "notes": [],
+          "subjects": [],
+          "tags": [
+            "class:warrior",
+            "talent",
+            "bugfix"
+          ]
+        },
+        {
+          "id": "2026-12-16-002",
+          "scope": "general",
+          "category": "Dungeons and Raids",
+          "class": null,
+          "spec": null,
+          "group": "The Barrow Deeps",
+          "text": "All non-encounter enemies’ health reduced by 15% and melee damage reduced by 10%.",
+          "notes": [],
+          "subjects": [],
+          "tags": [
+            "other"
+          ]
+        },
+        {
+          "id": "2026-12-16-003",
+          "scope": "general",
+          "category": "Dungeons and Raids",
+          "class": null,
+          "spec": null,
+          "group": "The Barrow Deeps",
+          "text": "Crystal Revenants are now immune to crowd control.",
+          "notes": [],
+          "subjects": [],
+          "tags": [
+            "other"
+          ]
+        },
+        {
+          "id": "2026-12-16-004",
+          "scope": "general",
+          "category": "Dungeons and Raids",
+          "class": null,
+          "spec": null,
+          "group": "The Barrow Deeps",
+          "text": "Crystal Revenants’ spell impacts should now be scaled much smaller.",
+          "notes": [],
+          "subjects": [],
+          "tags": [
+            "other"
+          ]
+        },
+        {
+          "id": "2026-12-16-005",
+          "scope": "general",
+          "category": "Dungeons and Raids",
+          "class": null,
+          "spec": null,
+          "group": "The Barrow Deeps",
+          "text": "Blackmaw Totemics’ Fire Nova damage reduced by 45%.",
+          "notes": [],
+          "subjects": [
+            {
+              "name": "Fire Nova",
+              "type": "spell",
+              "kind": "ability",
+              "class": "shaman",
+              "tree": null,
+              "icon": "spell_fire_sealoffire",
+              "source": "client",
+              "verified": true
+            }
+          ],
+          "tags": [
+            "class:shaman",
+            "other"
+          ]
+        },
+        {
+          "id": "2026-12-16-006",
+          "scope": "general",
+          "category": "Dungeons and Raids",
+          "class": null,
+          "spec": null,
+          "group": "The Barrow Deeps",
+          "text": "Legashi Satyrs now deal less damage while subjugated.",
+          "notes": [],
+          "subjects": [],
+          "tags": [
+            "other"
+          ]
+        },
+        {
+          "id": "2026-12-16-007",
+          "scope": "general",
+          "category": "Dungeons and Raids",
+          "class": null,
+          "spec": null,
+          "group": "The Barrow Deeps",
+          "text": "Hungering Felhounds are no longer able to be Subjugated or Feared.",
+          "notes": [],
+          "subjects": [
+            {
+              "name": "Subjugated",
+              "type": "spell",
+              "kind": "spell",
+              "class": null,
+              "tree": null,
+              "icon": "spell_shadow_enslavedemon",
+              "source": "client",
+              "verified": true
+            }
+          ],
+          "tags": [
+            "other"
+          ]
+        },
+        {
+          "id": "2026-12-16-008",
+          "scope": "general",
+          "category": "Dungeons and Raids",
+          "class": null,
+          "spec": null,
+          "group": "The Barrow Deeps › Chillhowl",
+          "text": "Health reduced by 14%.",
+          "notes": [],
+          "subjects": [],
+          "tags": [
+            "other"
+          ]
+        },
+        {
+          "id": "2026-12-16-009",
+          "scope": "general",
+          "category": "Dungeons and Raids",
+          "class": null,
+          "spec": null,
+          "group": "The Barrow Deeps › Chillhowl",
+          "text": "Melee damage reduced by 10%.",
+          "notes": [],
+          "subjects": [],
+          "tags": [
+            "other"
+          ]
+        },
+        {
+          "id": "2026-12-16-010",
+          "scope": "general",
+          "category": "Dungeons and Raids",
+          "class": null,
+          "spec": null,
+          "group": "The Barrow Deeps › Chillhowl",
+          "text": "Stalagmite Upheaval’s single target damage reduced by 10%.",
+          "notes": [],
+          "subjects": [
+            {
+              "name": "Stalagmite Upheaval",
+              "type": "spell",
+              "kind": "spell",
+              "class": null,
+              "tree": null,
+              "icon": "spell_frost_iceshard",
+              "source": "client"
+            }
+          ],
+          "tags": [
+            "other"
+          ]
+        },
+        {
+          "id": "2026-12-16-011",
+          "scope": "general",
+          "category": "Dungeons and Raids",
+          "class": null,
+          "spec": null,
+          "group": "The Barrow Deeps › Chillhowl",
+          "text": "Stalagmite Upheaval’s area target damage reduced by 10%.",
+          "notes": [],
+          "subjects": [
+            {
+              "name": "Stalagmite Upheaval",
+              "type": "spell",
+              "kind": "spell",
+              "class": null,
+              "tree": null,
+              "icon": "spell_frost_iceshard",
+              "source": "client"
+            }
+          ],
+          "tags": [
+            "other"
+          ]
+        },
+        {
+          "id": "2026-12-16-012",
+          "scope": "general",
+          "category": "Dungeons and Raids",
+          "class": null,
+          "spec": null,
+          "group": "The Barrow Deeps › Chillhowl",
+          "text": "Blizzard’s damage reduced by 20%.",
+          "notes": [],
+          "subjects": [
+            {
+              "name": "Blizzard",
+              "type": "spell",
+              "kind": "ability",
+              "class": "mage",
+              "tree": "frost",
+              "icon": "spell_frost_icestorm",
+              "source": "client",
+              "verified": true
+            }
+          ],
+          "tags": [
+            "class:mage",
+            "other"
+          ]
+        },
+        {
+          "id": "2026-12-16-013",
+          "scope": "general",
+          "category": "Dungeons and Raids",
+          "class": null,
+          "spec": null,
+          "group": "The Barrow Deeps › Khalith",
+          "text": "Health of Khalith the Dreadspinner reduced by 10%.",
+          "notes": [],
+          "subjects": [],
+          "tags": [
+            "other"
+          ]
+        },
+        {
+          "id": "2026-12-16-014",
+          "scope": "general",
+          "category": "Dungeons and Raids",
+          "class": null,
+          "spec": null,
+          "group": "The Barrow Deeps › Khalith",
+          "text": "Movement speed of Khalith the Dreadspinner reduced.",
+          "notes": [],
+          "subjects": [],
+          "tags": [
+            "other"
+          ]
+        },
+        {
+          "id": "2026-12-16-015",
+          "scope": "general",
+          "category": "Dungeons and Raids",
+          "class": null,
+          "spec": null,
+          "group": "The Barrow Deeps › Khalith",
+          "text": "Health of Broodweaver Arrax reduced by 10%.",
+          "notes": [],
+          "subjects": [],
+          "tags": [
+            "other"
+          ]
+        },
+        {
+          "id": "2026-12-16-016",
+          "scope": "general",
+          "category": "Dungeons and Raids",
+          "class": null,
+          "spec": null,
+          "group": "The Barrow Deeps › Khalith",
+          "text": "Ruinous Blight initial damage reduced by 15%.",
+          "notes": [],
+          "subjects": [
+            {
+              "name": "Ruinous Blight",
+              "type": "spell",
+              "kind": "spell",
+              "class": null,
+              "tree": null,
+              "icon": "inv_ability_poison_orb",
+              "source": "client"
+            }
+          ],
+          "tags": [
+            "other"
+          ]
+        },
+        {
+          "id": "2026-12-16-017",
+          "scope": "general",
+          "category": "Dungeons and Raids",
+          "class": null,
+          "spec": null,
+          "group": "The Barrow Deeps › Khalith",
+          "text": "Melee damage of Broodweaver Arrax reduced by 30%.",
+          "notes": [],
+          "subjects": [],
+          "tags": [
+            "other"
+          ]
+        },
+        {
+          "id": "2026-12-16-018",
+          "scope": "general",
+          "category": "Dungeons and Raids",
+          "class": null,
+          "spec": null,
+          "group": "The Barrow Deeps › Khalith",
+          "text": "Periodic damage of Ruinous Blight reduced by 25%.",
+          "notes": [],
+          "subjects": [
+            {
+              "name": "Ruinous Blight",
+              "type": "spell",
+              "kind": "spell",
+              "class": null,
+              "tree": null,
+              "icon": "inv_ability_poison_orb",
+              "source": "client"
+            }
+          ],
+          "tags": [
+            "other"
+          ]
+        },
+        {
+          "id": "2026-12-16-019",
+          "scope": "general",
+          "category": "Dungeons and Raids",
+          "class": null,
+          "spec": null,
+          "group": "The Barrow Deeps › Khalith",
+          "text": "Dreadful Pierce damage reduced by 30%.",
+          "notes": [],
+          "subjects": [
+            {
+              "name": "Dreadful Pierce",
+              "type": "spell",
+              "kind": "spell",
+              "class": null,
+              "tree": null,
+              "icon": "inv_minespider2_blood",
+              "source": "client",
+              "verified": true
+            }
+          ],
+          "tags": [
+            "other"
+          ]
+        },
+        {
+          "id": "2026-12-16-020",
+          "scope": "general",
+          "category": "Dungeons and Raids",
+          "class": null,
+          "spec": null,
+          "group": "The Barrow Deeps › Amethrax",
+          "text": "Redued the health of Amethrax by 20%.",
+          "notes": [],
+          "subjects": [],
+          "tags": [
+            "other"
+          ]
+        },
+        {
+          "id": "2026-12-16-021",
+          "scope": "general",
+          "category": "Dungeons and Raids",
+          "class": null,
+          "spec": null,
+          "group": "The Barrow Deeps › Amethrax",
+          "text": "Reduced Amethrax's melee damage by 20%.",
+          "notes": [],
+          "subjects": [],
+          "tags": [
+            "other"
+          ]
+        },
+        {
+          "id": "2026-12-16-022",
+          "scope": "general",
+          "category": "Dungeons and Raids",
+          "class": null,
+          "spec": null,
+          "group": "The Barrow Deeps › Amethrax",
+          "text": "Jagged Wounds duration lasts 15 seconds (was 20).",
+          "notes": [],
+          "subjects": [
+            {
+              "name": "Jagged Wounds",
+              "type": "spell",
+              "kind": "spell",
+              "class": null,
+              "tree": null,
+              "icon": "inv_weapon_hand_08",
+              "source": "client",
+              "verified": true
+            }
+          ],
+          "tags": [
+            "other"
+          ]
+        },
+        {
+          "id": "2026-12-16-023",
+          "scope": "general",
+          "category": "Dungeons and Raids",
+          "class": null,
+          "spec": null,
+          "group": "The Barrow Deeps › Amethrax",
+          "text": "Unstable Amethyst Periodic Damage reduced by 25%.",
+          "notes": [],
+          "subjects": [],
+          "tags": [
+            "other"
+          ]
+        },
+        {
+          "id": "2026-12-16-024",
+          "scope": "general",
+          "category": "Dungeons and Raids",
+          "class": null,
+          "spec": null,
+          "group": "The Barrow Deeps › Amethrax",
+          "text": "Crystal Breaker damage reduced by 20%.",
+          "notes": [],
+          "subjects": [
+            {
+              "name": "Crystal Breaker",
+              "type": "spell",
+              "kind": "spell",
+              "class": null,
+              "tree": null,
+              "icon": "inv_weapon_hand_08",
+              "source": "client",
+              "verified": true
+            }
+          ],
+          "tags": [
+            "other"
+          ]
+        },
+        {
+          "id": "2026-12-16-025",
+          "scope": "general",
+          "category": "Dungeons and Raids",
+          "class": null,
+          "spec": null,
+          "group": "The Barrow Deeps › Amethrax",
+          "text": "Geode Pulse damage reduced by 25%.",
+          "notes": [],
+          "subjects": [
+            {
+              "name": "Geode Pulse",
+              "type": "spell",
+              "kind": "spell",
+              "class": null,
+              "tree": null,
+              "icon": "inv_datacrystal07",
+              "source": "client",
+              "verified": false
+            }
+          ],
+          "tags": [
+            "other"
+          ]
+        },
+        {
+          "id": "2026-12-16-026",
+          "scope": "general",
+          "category": "Dungeons and Raids",
+          "class": null,
+          "spec": null,
+          "group": "The Barrow Deeps › Elder Tangleclaw",
+          "text": "Reduced the health of the totems by 20%.",
+          "notes": [],
+          "subjects": [],
+          "tags": [
+            "other"
+          ]
+        },
+        {
+          "id": "2026-12-16-027",
+          "scope": "general",
+          "category": "Dungeons and Raids",
+          "class": null,
+          "spec": null,
+          "group": "The Barrow Deeps › Elder Tangleclaw",
+          "text": "Reduced the health of Crushing Waters by 20%.",
+          "notes": [],
+          "subjects": [
+            {
+              "name": "Crushing Waters",
+              "type": "spell",
+              "kind": "spell",
+              "class": null,
+              "tree": null,
+              "icon": "inv_elemental_primal_water",
+              "source": "client",
+              "verified": false
+            }
+          ],
+          "tags": [
+            "other"
+          ]
+        },
+        {
+          "id": "2026-12-16-028",
+          "scope": "general",
+          "category": "Dungeons and Raids",
+          "class": null,
+          "spec": null,
+          "group": "The Barrow Deeps › Elder Tangleclaw",
+          "text": "Reduced Elder Tangleclaw’s health by 10%.",
+          "notes": [],
+          "subjects": [],
+          "tags": [
+            "other"
+          ]
+        },
+        {
+          "id": "2026-12-16-029",
+          "scope": "general",
+          "category": "Dungeons and Raids",
+          "class": null,
+          "spec": null,
+          "group": "The Barrow Deeps › Elder Tangleclaw",
+          "text": "Reduced Elder Tangleclaw’s melee damage by 20%.",
+          "notes": [],
+          "subjects": [],
+          "tags": [
+            "other"
+          ]
+        },
+        {
+          "id": "2026-12-16-030",
+          "scope": "general",
+          "category": "Dungeons and Raids",
+          "class": null,
+          "spec": null,
+          "group": "The Barrow Deeps › Elder Tangleclaw",
+          "text": "Reduced the damage of Chain Lightning by 20%.",
+          "notes": [],
+          "subjects": [
+            {
+              "name": "Chain Lightning",
+              "type": "spell",
+              "kind": "ability",
+              "class": "shaman",
+              "tree": null,
+              "icon": "spell_nature_chainlightning",
+              "source": "client",
+              "verified": true
+            }
+          ],
+          "tags": [
+            "class:shaman",
+            "other"
+          ]
+        },
+        {
+          "id": "2026-12-16-031",
+          "scope": "general",
+          "category": "Dungeons and Raids",
+          "class": null,
+          "spec": null,
+          "group": "The Barrow Deeps › Elder Tangleclaw",
+          "text": "Reduced the damage of Crushing Waters by 25%.",
+          "notes": [],
+          "subjects": [
+            {
+              "name": "Crushing Waters",
+              "type": "spell",
+              "kind": "spell",
+              "class": null,
+              "tree": null,
+              "icon": "inv_elemental_primal_water",
+              "source": "client",
+              "verified": false
+            }
+          ],
+          "tags": [
+            "other"
+          ]
+        },
+        {
+          "id": "2026-12-16-032",
+          "scope": "general",
+          "category": "Dungeons and Raids",
+          "class": null,
+          "spec": null,
+          "group": "The Barrow Deeps › Elder Tangleclaw",
+          "text": "Reduced the Raging Rumblers’ melee damage by 20%.",
+          "notes": [],
+          "subjects": [],
+          "tags": [
+            "other"
+          ]
+        },
+        {
+          "id": "2026-12-16-033",
+          "scope": "general",
+          "category": "Dungeons and Raids",
+          "class": null,
+          "spec": null,
+          "group": "The Barrow Deeps › Well of Sorrow",
+          "text": "Increased the Well of Sorrow enrage timer by 60 seconds.",
+          "notes": [],
+          "subjects": [],
+          "tags": [
+            "other"
+          ]
+        },
+        {
+          "id": "2026-12-16-034",
+          "scope": "general",
+          "category": "Dungeons and Raids",
+          "class": null,
+          "spec": null,
+          "group": "The Barrow Deeps › Well of Sorrow",
+          "text": "Reduced the health of Corrupted Tears by 10%.",
+          "notes": [],
+          "subjects": [
+            {
+              "name": "Corrupted Tears",
+              "type": "spell",
+              "kind": "spell",
+              "class": null,
+              "tree": null,
+              "icon": "ability_creature_poison_06",
+              "source": "client",
+              "verified": true
+            }
+          ],
+          "tags": [
+            "other"
+          ]
+        },
+        {
+          "id": "2026-12-16-035",
+          "scope": "general",
+          "category": "Dungeons and Raids",
+          "class": null,
+          "spec": null,
+          "group": "The Barrow Deeps › Well of Sorrow",
+          "text": "Reduced the damage inflicted by Merciless Flood by 25%.",
+          "notes": [],
+          "subjects": [
+            {
+              "name": "Merciless Flood",
+              "type": "spell",
+              "kind": "spell",
+              "class": null,
+              "tree": null,
+              "icon": "shaman_pvp_ripplingwaters",
+              "source": "client",
+              "verified": true
+            }
+          ],
+          "tags": [
+            "other"
+          ]
+        },
+        {
+          "id": "2026-12-16-036",
+          "scope": "general",
+          "category": "Dungeons and Raids",
+          "class": null,
+          "spec": null,
+          "group": "The Barrow Deeps › Well of Sorrow",
+          "text": "Reduced the damage inflicted by Power Overwhelming by 25%.",
+          "notes": [],
+          "subjects": [
+            {
+              "name": "Power Overwhelming",
+              "type": "spell",
+              "kind": "spell",
+              "class": null,
+              "tree": null,
+              "icon": "inv_artifact_powerofthedarkside",
+              "source": "client"
+            }
+          ],
+          "tags": [
+            "other"
+          ]
+        },
+        {
+          "id": "2026-12-16-037",
+          "scope": "general",
+          "category": "Dungeons and Raids",
+          "class": null,
+          "spec": null,
+          "group": "The Barrow Deeps › Ravus and Darlissa",
+          "text": "Reduced the health of both Ravus and Darlissa by 40%.",
+          "notes": [],
+          "subjects": [],
+          "tags": [
+            "other"
+          ]
+        },
+        {
+          "id": "2026-12-16-038",
+          "scope": "general",
+          "category": "Dungeons and Raids",
+          "class": null,
+          "spec": null,
+          "group": "The Barrow Deeps › Ravus and Darlissa",
+          "text": "Reduced the melee damage of both Ravus and Darlissa by 40%.",
+          "notes": [],
+          "subjects": [],
+          "tags": [
+            "other"
+          ]
+        },
+        {
+          "id": "2026-12-16-039",
+          "scope": "general",
+          "category": "Dungeons and Raids",
+          "class": null,
+          "spec": null,
+          "group": "The Barrow Deeps › Ravus and Darlissa",
+          "text": "Reduced the damage of Ravish by 35%.",
+          "notes": [],
+          "subjects": [
+            {
+              "name": "Ravish",
+              "type": "spell",
+              "kind": "spell",
+              "class": null,
+              "tree": null,
+              "icon": "inv_misc_crop_01",
+              "source": "client",
+              "verified": true
+            }
+          ],
+          "tags": [
+            "other"
+          ]
+        },
+        {
+          "id": "2026-12-16-040",
+          "scope": "general",
+          "category": "Dungeons and Raids",
+          "class": null,
+          "spec": null,
+          "group": "The Barrow Deeps › Ravus and Darlissa",
+          "text": "Reduced the damage of Passion Nova by 20%.",
+          "notes": [],
+          "subjects": [
+            {
+              "name": "Passion Nova",
+              "type": "spell",
+              "kind": "spell",
+              "class": null,
+              "tree": null,
+              "icon": "inv_misc_greateressence",
+              "source": "client",
+              "verified": true
+            }
+          ],
+          "tags": [
+            "other"
+          ]
+        },
+        {
+          "id": "2026-12-16-041",
+          "scope": "general",
+          "category": "Dungeons and Raids",
+          "class": null,
+          "spec": null,
+          "group": "The Barrow Deeps › Ravus and Darlissa",
+          "text": "Reduced the damage of Out With a Bang by 30%.",
+          "notes": [],
+          "subjects": [],
+          "tags": [
+            "other"
+          ]
+        },
+        {
+          "id": "2026-12-16-042",
+          "scope": "general",
+          "category": "Dungeons and Raids",
+          "class": null,
+          "spec": null,
+          "group": "The Barrow Deeps › Ravus and Darlissa",
+          "text": "Reduced the health buff of charmed players by 25%.",
+          "notes": [],
+          "subjects": [],
+          "tags": [
+            "other"
+          ]
+        },
+        {
+          "id": "2026-12-16-043",
+          "scope": "general",
+          "category": "Dungeons and Raids",
+          "class": null,
+          "spec": null,
+          "group": "The Barrow Deeps › Del'lynar Songwood",
+          "text": "Reduced the damage of Ruinic Tempest by 33%.",
+          "notes": [],
+          "subjects": [],
+          "tags": [
+            "other"
+          ]
+        },
+        {
+          "id": "2026-12-16-044",
+          "scope": "general",
+          "category": "Dungeons and Raids",
+          "class": null,
+          "spec": null,
+          "group": "The Barrow Deeps › Del'lynar Songwood",
+          "text": "Runic Tempest now waits an additional 1.5 seconds before it beings to pulse damage.",
+          "notes": [],
+          "subjects": [
+            {
+              "name": "Runic Tempest",
+              "type": "spell",
+              "kind": "spell",
+              "class": null,
+              "tree": null,
+              "icon": "spell_mage_nethertempest",
+              "source": "client",
+              "verified": true
+            }
+          ],
+          "tags": [
+            "other"
+          ]
+        },
+        {
+          "id": "2026-12-16-045",
+          "scope": "general",
+          "category": "Dungeons and Raids",
+          "class": null,
+          "spec": null,
+          "group": "The Barrow Deeps › Del'lynar Songwood",
+          "text": "Reduced the impact damage of Arcane Orb by 33%.",
+          "notes": [],
+          "subjects": [
+            {
+              "name": "Arcane Orb",
+              "type": "spell",
+              "kind": "spell",
+              "class": null,
+              "tree": null,
+              "icon": "spell_mage_arcaneorb",
+              "source": "client",
+              "verified": true
+            }
+          ],
+          "tags": [
+            "other"
+          ]
+        },
+        {
+          "id": "2026-12-16-046",
+          "scope": "general",
+          "category": "Dungeons and Raids",
+          "class": null,
+          "spec": null,
+          "group": "The Barrow Deeps › Del'lynar Songwood",
+          "text": "Increased the amount of time before Del’lynar begins his Inexorable Advance after choosing a wall to teleport to.",
+          "notes": [],
+          "subjects": [
+            {
+              "name": "Inexorable Advance",
+              "type": "spell",
+              "kind": "spell",
+              "class": null,
+              "tree": null,
+              "icon": "trade_engineering",
+              "source": "client",
+              "verified": false
+            }
+          ],
+          "tags": [
+            "other"
+          ]
+        },
+        {
+          "id": "2026-12-16-047",
+          "scope": "general",
+          "category": "Dungeons and Raids",
+          "class": null,
+          "spec": null,
+          "group": "The Barrow Deeps › Del'lynar Songwood",
+          "text": "Reduced the health of Del’lynar Songwood by 20%.",
+          "notes": [],
+          "subjects": [],
+          "tags": [
+            "other"
+          ]
+        },
+        {
+          "id": "2026-12-16-048",
+          "scope": "general",
+          "category": "Dungeons and Raids",
+          "class": null,
+          "spec": null,
+          "group": "The Barrow Deeps › Del'lynar Songwood",
+          "text": "Reduced Del’lynar’s melee mod by 20%.",
+          "notes": [],
+          "subjects": [],
+          "tags": [
+            "other"
+          ]
+        },
+        {
+          "id": "2026-12-16-049",
+          "scope": "general",
+          "category": "Dungeons and Raids",
+          "class": null,
+          "spec": null,
+          "group": "The Barrow Deeps › Sonya Darkhallow",
+          "text": "Sonya Darkhallow health reduced by 20%.",
+          "notes": [],
+          "subjects": [],
+          "tags": [
+            "other"
+          ]
+        },
+        {
+          "id": "2026-12-16-050",
+          "scope": "general",
+          "category": "Dungeons and Raids",
+          "class": null,
+          "spec": null,
+          "group": "The Barrow Deeps › Sonya Darkhallow",
+          "text": "Sonya Darkhallow melee damage reduced by 15%.",
+          "notes": [],
+          "subjects": [],
+          "tags": [
+            "other"
+          ]
+        },
+        {
+          "id": "2026-12-16-051",
+          "scope": "general",
+          "category": "Dungeons and Raids",
+          "class": null,
+          "spec": null,
+          "group": "The Barrow Deeps › Sonya Darkhallow",
+          "text": "Avatar of Vengeance health reduced by 20%.",
+          "notes": [],
+          "subjects": [
+            {
+              "name": "Avatar of Vengeance",
+              "type": "spell",
+              "kind": "spell",
+              "class": null,
+              "tree": null,
+              "icon": "inv_pet_wardenowl",
+              "source": "client",
+              "verified": false
+            }
+          ],
+          "tags": [
+            "other"
+          ]
+        },
+        {
+          "id": "2026-12-16-052",
+          "scope": "general",
+          "category": "Dungeons and Raids",
+          "class": null,
+          "spec": null,
+          "group": "The Barrow Deeps › Sonya Darkhallow",
+          "text": "Avatar of Vengeance melee damage reduced by 25%.",
+          "notes": [],
+          "subjects": [
+            {
+              "name": "Avatar of Vengeance",
+              "type": "spell",
+              "kind": "spell",
+              "class": null,
+              "tree": null,
+              "icon": "inv_pet_wardenowl",
+              "source": "client",
+              "verified": false
+            }
+          ],
+          "tags": [
+            "other"
+          ]
+        },
+        {
+          "id": "2026-12-16-053",
+          "scope": "general",
+          "category": "Dungeons and Raids",
+          "class": null,
+          "spec": null,
+          "group": "The Barrow Deeps › Sonya Darkhallow",
+          "text": "Fan of Knives recast time increased by 5 seconds.",
+          "notes": [],
+          "subjects": [
+            {
+              "name": "Fan of Knives",
+              "type": "spell",
+              "kind": "spell",
+              "class": null,
+              "tree": null,
+              "icon": "ability_rogue_fanofknives",
+              "source": "client",
+              "verified": true
+            }
+          ],
+          "tags": [
+            "other"
+          ]
+        },
+        {
+          "id": "2026-12-16-054",
+          "scope": "general",
+          "category": "Dungeons and Raids",
+          "class": null,
+          "spec": null,
+          "group": "The Barrow Deeps › Sonya Darkhallow",
+          "text": "Fan of Knives initial damage reduced by 20%.",
+          "notes": [],
+          "subjects": [
+            {
+              "name": "Fan of Knives",
+              "type": "spell",
+              "kind": "spell",
+              "class": null,
+              "tree": null,
+              "icon": "ability_rogue_fanofknives",
+              "source": "client",
+              "verified": true
+            }
+          ],
+          "tags": [
+            "other"
+          ]
+        },
+        {
+          "id": "2026-12-16-055",
+          "scope": "general",
+          "category": "Dungeons and Raids",
+          "class": null,
+          "spec": null,
+          "group": "The Barrow Deeps › Sonya Darkhallow",
+          "text": "Fan of Knives periodic damage reduced by 25%.",
+          "notes": [],
+          "subjects": [
+            {
+              "name": "Fan of Knives",
+              "type": "spell",
+              "kind": "spell",
+              "class": null,
+              "tree": null,
+              "icon": "ability_rogue_fanofknives",
+              "source": "client",
+              "verified": true
+            }
+          ],
+          "tags": [
+            "other"
+          ]
+        },
+        {
+          "id": "2026-12-16-056",
+          "scope": "general",
+          "category": "Dungeons and Raids",
+          "class": null,
+          "spec": null,
+          "group": "The Barrow Deeps › Sonya Darkhallow",
+          "text": "Fan of Knives radius reduced.",
+          "notes": [],
+          "subjects": [
+            {
+              "name": "Fan of Knives",
+              "type": "spell",
+              "kind": "spell",
+              "class": null,
+              "tree": null,
+              "icon": "ability_rogue_fanofknives",
+              "source": "client",
+              "verified": true
+            }
+          ],
+          "tags": [
+            "other"
+          ]
+        },
+        {
+          "id": "2026-12-16-057",
+          "scope": "general",
+          "category": "Dungeons and Raids",
+          "class": null,
+          "spec": null,
+          "group": "The Barrow Deeps › Sonya Darkhallow",
+          "text": "Deepening Shadows damage reduced by 50%.",
+          "notes": [],
+          "subjects": [
+            {
+              "name": "Deepening Shadows",
+              "type": "spell",
+              "kind": "spell",
+              "class": null,
+              "tree": null,
+              "icon": "spell_shadow_auraofdarkness",
+              "source": "client",
+              "verified": true
+            }
+          ],
+          "tags": [
+            "other"
+          ]
+        },
+        {
+          "id": "2026-12-16-058",
+          "scope": "general",
+          "category": "Dungeons and Raids",
+          "class": null,
+          "spec": null,
+          "group": "Hyjal Summit",
+          "text": "All non-encounter enemies’ health reduced by 15% and melee damage reduced by 10%.",
+          "notes": [],
+          "subjects": [],
+          "tags": [
+            "other"
+          ]
+        },
+        {
+          "id": "2026-12-16-059",
+          "scope": "general",
+          "category": "Dungeons and Raids",
+          "class": null,
+          "spec": null,
+          "group": "Hyjal Summit › Bandalar",
+          "text": "Reduced the melee damage of Bandalar of 30%.",
+          "notes": [],
+          "subjects": [],
+          "tags": [
+            "other"
+          ]
+        },
+        {
+          "id": "2026-12-16-060",
+          "scope": "general",
+          "category": "Dungeons and Raids",
+          "class": null,
+          "spec": null,
+          "group": "Hyjal Summit › Bandalar",
+          "text": "Reduced the damage of Bandalar’s Thorns Aura by 40%.",
+          "notes": [],
+          "subjects": [
+            {
+              "name": "Thorns Aura",
+              "type": "spell",
+              "kind": "spell",
+              "class": null,
+              "tree": null,
+              "icon": "spell_nature_thorns",
+              "source": "client",
+              "verified": true
+            }
+          ],
+          "tags": [
+            "other"
+          ]
+        },
+        {
+          "id": "2026-12-16-061",
+          "scope": "general",
+          "category": "Dungeons and Raids",
+          "class": null,
+          "spec": null,
+          "group": "Hyjal Summit › Bandalar",
+          "text": "Reduced the damage of Heaven’s Wrath by 25%.",
+          "notes": [],
+          "subjects": [
+            {
+              "name": "Heaven's Wrath",
+              "type": "spell",
+              "kind": "spell",
+              "class": null,
+              "tree": null,
+              "icon": "ability_vehicle_electrocharge",
+              "source": "client",
+              "verified": true
+            }
+          ],
+          "tags": [
+            "other"
+          ]
+        },
+        {
+          "id": "2026-12-16-062",
+          "scope": "general",
+          "category": "Dungeons and Raids",
+          "class": null,
+          "spec": null,
+          "group": "Hyjal Summit › Bandalar",
+          "text": "Reduced the damage of Wild Slash by 25%.",
+          "notes": [],
+          "subjects": [
+            {
+              "name": "Wild Slash",
+              "type": "spell",
+              "kind": "spell",
+              "class": null,
+              "tree": null,
+              "icon": "inv_sword_1h_nature_d_01",
+              "source": "client",
+              "verified": true
+            }
+          ],
+          "tags": [
+            "other"
+          ]
+        },
+        {
+          "id": "2026-12-16-063",
+          "scope": "general",
+          "category": "Dungeons and Raids",
+          "class": null,
+          "spec": null,
+          "group": "Hyjal Summit › Bandalar",
+          "text": "Reduced the melee damage of the summoned Treants by 20%.",
+          "notes": [],
+          "subjects": [],
+          "tags": [
+            "other"
+          ]
+        },
+        {
+          "id": "2026-12-16-064",
+          "scope": "general",
+          "category": "Dungeons and Raids",
+          "class": null,
+          "spec": null,
+          "group": "Hyjal Summit › Time-Lost Battalion",
+          "text": "Vaelorian Health reduced by 40%.",
+          "notes": [],
+          "subjects": [],
+          "tags": [
+            "other"
+          ]
+        },
+        {
+          "id": "2026-12-16-065",
+          "scope": "general",
+          "category": "Dungeons and Raids",
+          "class": null,
+          "spec": null,
+          "group": "Hyjal Summit › Time-Lost Battalion",
+          "text": "Vaelorian Melee damage reduced by 20%.",
+          "notes": [],
+          "subjects": [],
+          "tags": [
+            "other"
+          ]
+        },
+        {
+          "id": "2026-12-16-066",
+          "scope": "general",
+          "category": "Dungeons and Raids",
+          "class": null,
+          "spec": null,
+          "group": "Hyjal Summit › Time-Lost Battalion",
+          "text": "Basaltus Health reduced by 40%.",
+          "notes": [],
+          "subjects": [],
+          "tags": [
+            "other"
+          ]
+        },
+        {
+          "id": "2026-12-16-067",
+          "scope": "general",
+          "category": "Dungeons and Raids",
+          "class": null,
+          "spec": null,
+          "group": "Hyjal Summit › Time-Lost Battalion",
+          "text": "Basaltus Melee damage reduced by 20%.",
+          "notes": [],
+          "subjects": [],
+          "tags": [
+            "other"
+          ]
+        },
+        {
+          "id": "2026-12-16-068",
+          "scope": "general",
+          "category": "Dungeons and Raids",
+          "class": null,
+          "spec": null,
+          "group": "Hyjal Summit › Time-Lost Battalion",
+          "text": "Astraea Health reduced by 40%.",
+          "notes": [],
+          "subjects": [],
+          "tags": [
+            "other"
+          ]
+        },
+        {
+          "id": "2026-12-16-069",
+          "scope": "general",
+          "category": "Dungeons and Raids",
+          "class": null,
+          "spec": null,
+          "group": "Hyjal Summit › Time-Lost Battalion",
+          "text": "Astraea Melee damage reduced by 20%.",
+          "notes": [],
+          "subjects": [],
+          "tags": [
+            "other"
+          ]
+        },
+        {
+          "id": "2026-12-16-070",
+          "scope": "general",
+          "category": "Dungeons and Raids",
+          "class": null,
+          "spec": null,
+          "group": "Hyjal Summit › Time-Lost Battalion",
+          "text": "Prismatic Aegis Absorb reduced by 40%.",
+          "notes": [],
+          "subjects": [],
+          "tags": [
+            "other"
+          ]
+        },
+        {
+          "id": "2026-12-16-071",
+          "scope": "general",
+          "category": "Dungeons and Raids",
+          "class": null,
+          "spec": null,
+          "group": "Hyjal Summit › Time-Lost Battalion",
+          "text": "Chaotic Attack damage reduced by 25%.",
+          "notes": [],
+          "subjects": [
+            {
+              "name": "Chaotic Attack",
+              "type": "spell",
+              "kind": "spell",
+              "class": null,
+              "tree": null,
+              "icon": "spell_fire_felflamebolt",
+              "source": "client",
+              "verified": false
+            }
+          ],
+          "tags": [
+            "other"
+          ]
+        },
+        {
+          "id": "2026-12-16-072",
+          "scope": "general",
+          "category": "Dungeons and Raids",
+          "class": null,
+          "spec": null,
+          "group": "Hyjal Summit › Time-Lost Battalion",
+          "text": "Chaotic Attack Splash damage radius reduced by 20%.",
+          "notes": [],
+          "subjects": [],
+          "tags": [
+            "other"
+          ]
+        },
+        {
+          "id": "2026-12-16-073",
+          "scope": "general",
+          "category": "Dungeons and Raids",
+          "class": null,
+          "spec": null,
+          "group": "Hyjal Summit › Time-Lost Battalion",
+          "text": "Fel Kindling Targets reduced to 5 (was 6).",
+          "notes": [],
+          "subjects": [],
+          "tags": [
+            "other"
+          ]
+        },
+        {
+          "id": "2026-12-16-074",
+          "scope": "general",
+          "category": "Dungeons and Raids",
+          "class": null,
+          "spec": null,
+          "group": "Hyjal Summit › Time-Lost Battalion",
+          "text": "Prismatic Aegis damage reduced by 15%.",
+          "notes": [],
+          "subjects": [
+            {
+              "name": "Prismatic Aegis",
+              "type": "spell",
+              "kind": "spell",
+              "class": null,
+              "tree": null,
+              "icon": "spell_arcane_arcaneresilience",
+              "source": "client",
+              "verified": true
+            }
+          ],
+          "tags": [
+            "other"
+          ]
+        },
+        {
+          "id": "2026-12-16-075",
+          "scope": "general",
+          "category": "Dungeons and Raids",
+          "class": null,
+          "spec": null,
+          "group": "Hyjal Summit › Time-Lost Battalion",
+          "text": "Phasic Rend damage reduced by 25%.",
+          "notes": [],
+          "subjects": [
+            {
+              "name": "Phasic Rend",
+              "type": "spell",
+              "kind": "spell",
+              "class": null,
+              "tree": null,
+              "icon": "inv_jewelcrafting_90_reagent_purple",
+              "source": "client",
+              "verified": true
+            }
+          ],
+          "tags": [
+            "other"
+          ]
+        },
+        {
+          "id": "2026-12-16-076",
+          "scope": "general",
+          "category": "Dungeons and Raids",
+          "class": null,
+          "spec": null,
+          "group": "Hyjal Summit › Time-Lost Battalion",
+          "text": "Boulder Toss damage reduced by 60%.",
+          "notes": [],
+          "subjects": [
+            {
+              "name": "Boulder Toss",
+              "type": "spell",
+              "kind": "spell",
+              "class": null,
+              "tree": null,
+              "icon": "inv_stone_14",
+              "source": "client",
+              "verified": true
+            }
+          ],
+          "tags": [
+            "other"
+          ]
+        },
+        {
+          "id": "2026-12-16-077",
+          "scope": "general",
+          "category": "Dungeons and Raids",
+          "class": null,
+          "spec": null,
+          "group": "Hyjal Summit › Time-Lost Battalion",
+          "text": "Druid of the Claw melee damage reduced by 50%.",
+          "notes": [],
+          "subjects": [],
+          "tags": [
+            "other"
+          ]
+        },
+        {
+          "id": "2026-12-16-078",
+          "scope": "general",
+          "category": "Dungeons and Raids",
+          "class": null,
+          "spec": null,
+          "group": "Hyjal Summit › Time-Lost Battalion",
+          "text": "Druid of the Claw health reduced by 20%.",
+          "notes": [],
+          "subjects": [],
+          "tags": [
+            "other"
+          ]
+        },
+        {
+          "id": "2026-12-16-079",
+          "scope": "general",
+          "category": "Dungeons and Raids",
+          "class": null,
+          "spec": null,
+          "group": "Hyjal Summit › Old Gloomlurker",
+          "text": "Reduced the melee damage of Old Gloomurker by 30%.",
+          "notes": [],
+          "subjects": [],
+          "tags": [
+            "other"
+          ]
+        },
+        {
+          "id": "2026-12-16-080",
+          "scope": "general",
+          "category": "Dungeons and Raids",
+          "class": null,
+          "spec": null,
+          "group": "Hyjal Summit › Old Gloomlurker",
+          "text": "Reduced the damage of Gruesome Wail by 25%.",
+          "notes": [],
+          "subjects": [
+            {
+              "name": "Gruesome Wail",
+              "type": "spell",
+              "kind": "spell",
+              "class": null,
+              "tree": null,
+              "icon": "spell_shadow_deathscream",
+              "source": "client",
+              "verified": true
+            }
+          ],
+          "tags": [
+            "other"
+          ]
+        },
+        {
+          "id": "2026-12-16-081",
+          "scope": "general",
+          "category": "Dungeons and Raids",
+          "class": null,
+          "spec": null,
+          "group": "Hyjal Summit › Old Gloomlurker",
+          "text": "Reduced the damage of Mournful Blow by 40%.",
+          "notes": [],
+          "subjects": [
+            {
+              "name": "Mournful Blow",
+              "type": "spell",
+              "kind": "spell",
+              "class": null,
+              "tree": null,
+              "icon": "ability_kick",
+              "source": "client",
+              "verified": true
+            }
+          ],
+          "tags": [
+            "other"
+          ]
+        },
+        {
+          "id": "2026-12-16-082",
+          "scope": "general",
+          "category": "Dungeons and Raids",
+          "class": null,
+          "spec": null,
+          "group": "Hyjal Summit › Old Gloomlurker",
+          "text": "Reduced the health of Mist-Forgotten Horrors by 30%.",
+          "notes": [],
+          "subjects": [],
+          "tags": [
+            "other"
+          ]
+        },
+        {
+          "id": "2026-12-16-083",
+          "scope": "general",
+          "category": "Dungeons and Raids",
+          "class": null,
+          "spec": null,
+          "group": "Hyjal Summit › Old Gloomlurker",
+          "text": "Increased the periodic of Writhing Agony to 3 seconds (was 2).",
+          "notes": [],
+          "subjects": [
+            {
+              "name": "Writhing Agony",
+              "type": "spell",
+              "kind": "spell",
+              "class": null,
+              "tree": null,
+              "icon": "spell_warlock_soulburn",
+              "source": "client",
+              "verified": true
+            }
+          ],
+          "tags": [
+            "other"
+          ]
+        },
+        {
+          "id": "2026-12-16-084",
+          "scope": "general",
+          "category": "Dungeons and Raids",
+          "class": null,
+          "spec": null,
+          "group": "Hyjal Summit › Kathris",
+          "text": "Health reduced by 20%.",
+          "notes": [],
+          "subjects": [],
+          "tags": [
+            "other"
+          ]
+        },
+        {
+          "id": "2026-12-16-085",
+          "scope": "general",
+          "category": "Dungeons and Raids",
+          "class": null,
+          "spec": null,
+          "group": "Hyjal Summit › Kathris",
+          "text": "Haunt recast time increased by 15 seconds.",
+          "notes": [],
+          "subjects": [
+            {
+              "name": "Haunt",
+              "type": "spell",
+              "kind": "spell",
+              "class": null,
+              "tree": null,
+              "icon": "ability_warlock_haunt",
+              "source": "client",
+              "verified": true
+            }
+          ],
+          "tags": [
+            "other"
+          ]
+        },
+        {
+          "id": "2026-12-16-086",
+          "scope": "general",
+          "category": "Dungeons and Raids",
+          "class": null,
+          "spec": null,
+          "group": "Hyjal Summit › Kathris",
+          "text": "Tortured Mind damage reduced by 30%.",
+          "notes": [],
+          "subjects": [
+            {
+              "name": "Tortured Mind",
+              "type": "spell",
+              "kind": "spell",
+              "class": null,
+              "tree": null,
+              "icon": "spell_shadow_possession",
+              "source": "client",
+              "verified": true
+            }
+          ],
+          "tags": [
+            "other"
+          ]
+        },
+        {
+          "id": "2026-12-16-087",
+          "scope": "general",
+          "category": "Dungeons and Raids",
+          "class": null,
+          "spec": null,
+          "group": "Hyjal Summit › Kathris",
+          "text": "Tortured Mind now hits 5 targets (was 7).",
+          "notes": [],
+          "subjects": [
+            {
+              "name": "Tortured Mind",
+              "type": "spell",
+              "kind": "spell",
+              "class": null,
+              "tree": null,
+              "icon": "spell_shadow_possession",
+              "source": "client",
+              "verified": true
+            }
+          ],
+          "tags": [
+            "other"
+          ]
+        },
+        {
+          "id": "2026-12-16-088",
+          "scope": "general",
+          "category": "Dungeons and Raids",
+          "class": null,
+          "spec": null,
+          "group": "Hyjal Summit › Kathris",
+          "text": "Shriek recast time increased by 5 seconds.",
+          "notes": [],
+          "subjects": [
+            {
+              "name": "Shriek",
+              "type": "spell",
+              "kind": "spell",
+              "class": null,
+              "tree": null,
+              "icon": "spell_shadow_deathsembrace",
+              "source": "client",
+              "verified": true
+            }
+          ],
+          "tags": [
+            "other"
+          ]
+        },
+        {
+          "id": "2026-12-16-089",
+          "scope": "general",
+          "category": "Dungeons and Raids",
+          "class": null,
+          "spec": null,
+          "group": "Hyjal Summit › Kathris",
+          "text": "Shrouding Bolt recast time increased by 5 seconds.",
+          "notes": [],
+          "subjects": [
+            {
+              "name": "Shrouding Bolt",
+              "type": "spell",
+              "kind": "spell",
+              "class": null,
+              "tree": null,
+              "icon": "spell_shadow_shadowbolt",
+              "source": "client",
+              "verified": true
+            }
+          ],
+          "tags": [
+            "other"
+          ]
+        },
+        {
+          "id": "2026-12-16-090",
+          "scope": "general",
+          "category": "Dungeons and Raids",
+          "class": null,
+          "spec": null,
+          "group": "Hyjal Summit › Kathris",
+          "text": "Shrouding Bolt now lasts 15 seconds (was 25).",
+          "notes": [],
+          "subjects": [
+            {
+              "name": "Shrouding Bolt",
+              "type": "spell",
+              "kind": "spell",
+              "class": null,
+              "tree": null,
+              "icon": "spell_shadow_shadowbolt",
+              "source": "client",
+              "verified": true
+            }
+          ],
+          "tags": [
+            "other"
+          ]
+        },
+        {
+          "id": "2026-12-16-091",
+          "scope": "general",
+          "category": "Dungeons and Raids",
+          "class": null,
+          "spec": null,
+          "group": "Hyjal Summit › Kathris",
+          "text": "Fragmented Soul health reduced by 80%.",
+          "notes": [],
+          "subjects": [],
+          "tags": [
+            "other"
+          ]
+        },
+        {
+          "id": "2026-12-16-092",
+          "scope": "general",
+          "category": "Dungeons and Raids",
+          "class": null,
+          "spec": null,
+          "group": "Hyjal Summit › Elder Minderel",
+          "text": "Encounter creatures will now teleport to the player when they get stuck.",
+          "notes": [],
+          "subjects": [],
+          "tags": [
+            "other"
+          ]
+        },
+        {
+          "id": "2026-12-16-093",
+          "scope": "general",
+          "category": "Dungeons and Raids",
+          "class": null,
+          "spec": null,
+          "group": "Hyjal Summit › Elder Minderel",
+          "text": "Ala’ro’s health reduced by 20%.",
+          "notes": [],
+          "subjects": [],
+          "tags": [
+            "other"
+          ]
+        },
+        {
+          "id": "2026-12-16-094",
+          "scope": "general",
+          "category": "Dungeons and Raids",
+          "class": null,
+          "spec": null,
+          "group": "Hyjal Summit › Elder Minderel",
+          "text": "Elder Minderel’s health reduced by 20%.",
+          "notes": [],
+          "subjects": [],
+          "tags": [
+            "other"
+          ]
+        },
+        {
+          "id": "2026-12-16-095",
+          "scope": "general",
+          "category": "Dungeons and Raids",
+          "class": null,
+          "spec": null,
+          "group": "Hyjal Summit › Elder Minderel",
+          "text": "Elder Minderel’s melee damage reduced by 12%.",
+          "notes": [],
+          "subjects": [],
+          "tags": [
+            "other"
+          ]
+        },
+        {
+          "id": "2026-12-16-096",
+          "scope": "general",
+          "category": "Dungeons and Raids",
+          "class": null,
+          "spec": null,
+          "group": "Hyjal Summit › Elder Minderel",
+          "text": "Prismatic Afflictions recast time increased by 15 seconds.",
+          "notes": [],
+          "subjects": [],
+          "tags": [
+            "other"
+          ]
+        },
+        {
+          "id": "2026-12-16-097",
+          "scope": "general",
+          "category": "Dungeons and Raids",
+          "class": null,
+          "spec": null,
+          "group": "Hyjal Summit › Elder Minderel",
+          "text": "Moonfire’s periodic damage reduced by 35%.",
+          "notes": [],
+          "subjects": [
+            {
+              "name": "Moonfire",
+              "type": "spell",
+              "kind": "ability",
+              "class": "druid",
+              "tree": "balance",
+              "icon": "spell_nature_starfall",
+              "source": "client",
+              "verified": true
+            }
+          ],
+          "tags": [
+            "class:druid",
+            "other"
+          ]
+        },
+        {
+          "id": "2026-12-16-098",
+          "scope": "general",
+          "category": "Dungeons and Raids",
+          "class": null,
+          "spec": null,
+          "group": "Hyjal Summit › Elder Minderel",
+          "text": "Moonfire’s initial damage reduced by 20%.",
+          "notes": [],
+          "subjects": [
+            {
+              "name": "Moonfire",
+              "type": "spell",
+              "kind": "ability",
+              "class": "druid",
+              "tree": "balance",
+              "icon": "spell_nature_starfall",
+              "source": "client",
+              "verified": true
+            }
+          ],
+          "tags": [
+            "class:druid",
+            "other"
+          ]
+        },
+        {
+          "id": "2026-12-16-099",
+          "scope": "general",
+          "category": "Dungeons and Raids",
+          "class": null,
+          "spec": null,
+          "group": "Hyjal Summit › Elder Minderel",
+          "text": "Enfeeble’s damage reduced by 35%.",
+          "notes": [],
+          "subjects": [
+            {
+              "name": "Enfeeble",
+              "type": "spell",
+              "kind": "spell",
+              "class": null,
+              "tree": null,
+              "icon": "spell_shadow_curseofmannoroth",
+              "source": "client",
+              "verified": false
+            }
+          ],
+          "tags": [
+            "other"
+          ]
+        },
+        {
+          "id": "2026-12-16-100",
+          "scope": "general",
+          "category": "Dungeons and Raids",
+          "class": null,
+          "spec": null,
+          "group": "Hyjal Summit › Elder Minderel",
+          "text": "Wither now affects 4 targets (was 5).",
+          "notes": [],
+          "subjects": [
+            {
+              "name": "Wither",
+              "type": "spell",
+              "kind": "spell",
+              "class": null,
+              "tree": null,
+              "icon": "spell_nature_nullifydisease",
+              "source": "client",
+              "verified": false
+            }
+          ],
+          "tags": [
+            "other"
+          ]
+        },
+        {
+          "id": "2026-12-16-101",
+          "scope": "general",
+          "category": "Dungeons and Raids",
+          "class": null,
+          "spec": null,
+          "group": "Hyjal Summit › Elder Minderel",
+          "text": "Bloom now affects 4 targets (was 5).",
+          "notes": [],
+          "subjects": [
+            {
+              "name": "Bloom",
+              "type": "spell",
+              "kind": "talent",
+              "class": "druid",
+              "tree": "restoration",
+              "icon": "inv_misc_herb_felblossom",
+              "source": "client",
+              "verified": true
+            }
+          ],
+          "tags": [
+            "class:druid",
+            "spec:druid/restoration",
+            "talent",
+            "other"
+          ]
+        },
+        {
+          "id": "2026-12-16-102",
+          "scope": "general",
+          "category": "Dungeons and Raids",
+          "class": null,
+          "spec": null,
+          "group": "Hyjal Summit › Elder Minderel",
+          "text": "Cyclones recast time increased by 20 seconds.",
+          "notes": [],
+          "subjects": [],
+          "tags": [
+            "other"
+          ]
+        },
+        {
+          "id": "2026-12-16-103",
+          "scope": "general",
+          "category": "Dungeons and Raids",
+          "class": null,
+          "spec": null,
+          "group": "Hyjal Summit › Elder Minderel",
+          "text": "Huntress Glaives damage reduced per jump, and now jumps to 2 targets (was 4).",
+          "notes": [],
+          "subjects": [],
+          "tags": [
+            "other"
+          ]
+        },
+        {
+          "id": "2026-12-16-104",
+          "scope": "general",
+          "category": "Dungeons and Raids",
+          "class": null,
+          "spec": null,
+          "group": "Hyjal Summit › Elder Minderel",
+          "text": "Huntress Sylandris and Aelandra melee damage and health reduced by 20%.",
+          "notes": [],
+          "subjects": [],
+          "tags": [
+            "other"
+          ]
+        },
+        {
+          "id": "2026-12-16-105",
+          "scope": "general",
+          "category": "Dungeons and Raids",
+          "class": null,
+          "spec": null,
+          "group": "Hyjal Summit › Elder Minderel",
+          "text": "Lucent Beam periodic damage reduced by 40%.",
+          "notes": [],
+          "subjects": [
+            {
+              "name": "Lucent Beam",
+              "type": "spell",
+              "kind": "spell",
+              "class": null,
+              "tree": null,
+              "icon": "ability_druid_cresentburn",
+              "source": "client",
+              "verified": true
+            }
+          ],
+          "tags": [
+            "other"
+          ]
+        },
+        {
+          "id": "2026-12-16-106",
+          "scope": "general",
+          "category": "Dungeons and Raids",
+          "class": null,
+          "spec": null,
+          "group": "Hyjal Summit › Elder Minderel",
+          "text": "Lucent Beam initial damage increased by 15%.",
+          "notes": [],
+          "subjects": [
+            {
+              "name": "Lucent Beam",
+              "type": "spell",
+              "kind": "spell",
+              "class": null,
+              "tree": null,
+              "icon": "ability_druid_cresentburn",
+              "source": "client",
+              "verified": true
+            }
+          ],
+          "tags": [
+            "other"
+          ]
+        },
+        {
+          "id": "2026-12-16-107",
+          "scope": "general",
+          "category": "Dungeons and Raids",
+          "class": null,
+          "spec": null,
+          "group": "Hyjal Summit › Elder Minderel",
+          "text": "Lucent Beam recast time increased by 15 seconds.",
+          "notes": [],
+          "subjects": [
+            {
+              "name": "Lucent Beam",
+              "type": "spell",
+              "kind": "spell",
+              "class": null,
+              "tree": null,
+              "icon": "ability_druid_cresentburn",
+              "source": "client",
+              "verified": true
+            }
+          ],
+          "tags": [
+            "other"
+          ]
+        },
+        {
+          "id": "2026-12-16-108",
+          "scope": "general",
+          "category": "Dungeons and Raids",
+          "class": null,
+          "spec": null,
+          "group": "Hyjal Summit › Elder Minderel",
+          "text": "Blackthorne Sentinel damage reduced by 40%.",
+          "notes": [],
+          "subjects": [],
+          "tags": [
+            "other"
+          ]
+        },
+        {
+          "id": "2026-12-16-109",
+          "scope": "general",
+          "category": "Dungeons and Raids",
+          "class": null,
+          "spec": null,
+          "group": "Hyjal Summit › Elder Minderel",
+          "text": "Druid of the Claw health reduced by 40%.",
+          "notes": [],
+          "subjects": [],
+          "tags": [
+            "other"
+          ]
+        },
+        {
+          "id": "2026-12-16-110",
+          "scope": "general",
+          "category": "Dungeons and Raids",
+          "class": null,
+          "spec": null,
+          "group": "Hyjal Summit › Council of Thorns",
+          "text": "Boss health reduced by 15%.",
+          "notes": [],
+          "subjects": [],
+          "tags": [
+            "other"
+          ]
+        },
+        {
+          "id": "2026-12-16-111",
+          "scope": "general",
+          "category": "Dungeons and Raids",
+          "class": null,
+          "spec": null,
+          "group": "Hyjal Summit › Council of Thorns",
+          "text": "Treant health reduced by 50%.",
+          "notes": [],
+          "subjects": [],
+          "tags": [
+            "other"
+          ]
+        },
+        {
+          "id": "2026-12-16-112",
+          "scope": "general",
+          "category": "Dungeons and Raids",
+          "class": null,
+          "spec": null,
+          "group": "Hyjal Summit › Council of Thorns",
+          "text": "Force of Nature recast time increased by 10 seconds.",
+          "notes": [],
+          "subjects": [
+            {
+              "name": "Force of Nature",
+              "type": "spell",
+              "kind": "spell",
+              "class": null,
+              "tree": null,
+              "icon": "spell_nature_forceofnature",
+              "source": "client",
+              "verified": false
+            }
+          ],
+          "tags": [
+            "other"
+          ]
+        },
+        {
+          "id": "2026-12-16-113",
+          "scope": "general",
+          "category": "Dungeons and Raids",
+          "class": null,
+          "spec": null,
+          "group": "Hyjal Summit › Council of Thorns",
+          "text": "Hurricane recast time increased by 15 seconds.",
+          "notes": [],
+          "subjects": [
+            {
+              "name": "Hurricane",
+              "type": "spell",
+              "kind": "ability",
+              "class": "druid",
+              "tree": "balance",
+              "icon": "spell_nature_cyclone",
+              "source": "client",
+              "verified": true
+            }
+          ],
+          "tags": [
+            "class:druid",
+            "other"
+          ]
+        },
+        {
+          "id": "2026-12-16-114",
+          "scope": "general",
+          "category": "Dungeons and Raids",
+          "class": null,
+          "spec": null,
+          "group": "Hyjal Summit › Council of Thorns",
+          "text": "Hurricane periodic damage reduced by 40%.",
+          "notes": [],
+          "subjects": [
+            {
+              "name": "Hurricane",
+              "type": "spell",
+              "kind": "ability",
+              "class": "druid",
+              "tree": "balance",
+              "icon": "spell_nature_cyclone",
+              "source": "client",
+              "verified": true
+            }
+          ],
+          "tags": [
+            "class:druid",
+            "other"
+          ]
+        },
+        {
+          "id": "2026-12-16-115",
+          "scope": "general",
+          "category": "Dungeons and Raids",
+          "class": null,
+          "spec": null,
+          "group": "Hyjal Summit › Council of Thorns",
+          "text": "Hurricane now ticks every 3 seconds.",
+          "notes": [],
+          "subjects": [
+            {
+              "name": "Hurricane",
+              "type": "spell",
+              "kind": "ability",
+              "class": "druid",
+              "tree": "balance",
+              "icon": "spell_nature_cyclone",
+              "source": "client",
+              "verified": true
+            }
+          ],
+          "tags": [
+            "class:druid",
+            "other"
+          ]
+        },
+        {
+          "id": "2026-12-16-116",
+          "scope": "general",
+          "category": "Dungeons and Raids",
+          "class": null,
+          "spec": null,
+          "group": "Hyjal Summit › Council of Thorns",
+          "text": "Hurricane's slowing effect has been reduced by 50%.",
+          "notes": [],
+          "subjects": [
+            {
+              "name": "Hurricane",
+              "type": "spell",
+              "kind": "ability",
+              "class": "druid",
+              "tree": "balance",
+              "icon": "spell_nature_cyclone",
+              "source": "client",
+              "verified": true
+            }
+          ],
+          "tags": [
+            "class:druid",
+            "other"
+          ]
+        },
+        {
+          "id": "2026-12-16-117",
+          "scope": "general",
+          "category": "Dungeons and Raids",
+          "class": null,
+          "spec": null,
+          "group": "Hyjal Summit › Council of Thorns",
+          "text": "Dire Cat Form now reduces damage done by 50%.",
+          "notes": [],
+          "subjects": [
+            {
+              "name": "Dire Cat Form",
+              "type": "spell",
+              "kind": "spell",
+              "class": null,
+              "tree": null,
+              "icon": "ability_druid_catform",
+              "source": "client",
+              "verified": true
+            }
+          ],
+          "tags": [
+            "other"
+          ]
+        },
+        {
+          "id": "2026-12-16-118",
+          "scope": "general",
+          "category": "Dungeons and Raids",
+          "class": null,
+          "spec": null,
+          "group": "Hyjal Summit › Council of Thorns",
+          "text": "Rake now ticks every 3 seconds.",
+          "notes": [],
+          "subjects": [
+            {
+              "name": "Rake",
+              "type": "spell",
+              "kind": "ability",
+              "class": "druid",
+              "tree": "feral",
+              "icon": "ability_druid_disembowel",
+              "source": "client",
+              "verified": true
+            }
+          ],
+          "tags": [
+            "class:druid",
+            "other"
+          ]
+        },
+        {
+          "id": "2026-12-16-119",
+          "scope": "general",
+          "category": "Dungeons and Raids",
+          "class": null,
+          "spec": null,
+          "group": "Hyjal Summit › Council of Thorns",
+          "text": "Maul damage reduced by 25%.",
+          "notes": [],
+          "subjects": [
+            {
+              "name": "Maul",
+              "type": "spell",
+              "kind": "ability",
+              "class": "druid",
+              "tree": "feral",
+              "icon": "ability_druid_maul",
+              "source": "client",
+              "verified": true
+            }
+          ],
+          "tags": [
+            "class:druid",
+            "other"
+          ]
+        },
+        {
+          "id": "2026-12-16-120",
+          "scope": "general",
+          "category": "Dungeons and Raids",
+          "class": null,
+          "spec": null,
+          "group": "Hyjal Summit › Council of Thorns",
+          "text": "Starsurge damage reduced by 25%.",
+          "notes": [],
+          "subjects": [
+            {
+              "name": "Starsurge",
+              "type": "spell",
+              "kind": "ability",
+              "class": "druid",
+              "tree": "balance",
+              "icon": "spell_arcane_arcane03",
+              "source": "client",
+              "verified": true
+            }
+          ],
+          "tags": [
+            "class:druid",
+            "other"
+          ]
+        },
+        {
+          "id": "2026-12-16-121",
+          "scope": "general",
+          "category": "Dungeons and Raids",
+          "class": null,
+          "spec": null,
+          "group": "Hyjal Summit › Council of Thorns",
+          "text": "Lady Starsong’s Astral Influence, Starsurge, and Arcane Wrath are no longer able to be avoided by breaking line of sight.",
+          "notes": [],
+          "subjects": [
+            {
+              "name": "Astral Influence",
+              "type": "spell",
+              "kind": "spell",
+              "class": null,
+              "tree": null,
+              "icon": "spell_nature_moonglow",
+              "source": "client",
+              "verified": true
+            },
+            {
+              "name": "Starsurge",
+              "type": "spell",
+              "kind": "ability",
+              "class": "druid",
+              "tree": "balance",
+              "icon": "spell_arcane_arcane03",
+              "source": "client",
+              "verified": true
+            },
+            {
+              "name": "Arcane Wrath",
+              "type": "spell",
+              "kind": "talent",
+              "class": "mage",
+              "tree": "arcane",
+              "icon": "ability_mage_netherwindpresence",
+              "source": "client",
+              "verified": true
+            }
+          ],
+          "tags": [
+            "class:druid",
+            "class:mage",
+            "spec:mage/arcane",
+            "other"
+          ]
+        },
+        {
+          "id": "2026-12-16-122",
+          "scope": "general",
+          "category": "Dungeons and Raids",
+          "class": null,
+          "spec": null,
+          "group": "Hyjal Summit › Council of Thorns",
+          "text": "Damage of Mass Insect Swarm reduced by 20%.",
+          "notes": [],
+          "subjects": [
+            {
+              "name": "Mass Insect Swarm",
+              "type": "spell",
+              "kind": "spell",
+              "class": null,
+              "tree": null,
+              "icon": "spell_nature_insectswarm",
+              "source": "client",
+              "verified": true
+            }
+          ],
+          "tags": [
+            "other"
+          ]
+        },
+        {
+          "id": "2026-12-16-123",
+          "scope": "general",
+          "category": "Dungeons and Raids",
+          "class": null,
+          "spec": null,
+          "group": "Hyjal Summit › Council of Thorns",
+          "text": "Number of targets for Mass Insect Swarm reduced to 5 (was 10).",
+          "notes": [],
+          "subjects": [
+            {
+              "name": "Mass Insect Swarm",
+              "type": "spell",
+              "kind": "spell",
+              "class": null,
+              "tree": null,
+              "icon": "spell_nature_insectswarm",
+              "source": "client",
+              "verified": true
+            }
+          ],
+          "tags": [
+            "other"
+          ]
+        },
+        {
+          "id": "2026-12-16-124",
+          "scope": "general",
+          "category": "Dungeons and Raids",
+          "class": null,
+          "spec": null,
+          "group": "Hyjal Summit › Council of Thorns",
+          "text": "Reduced the magnitude of Empowering Roar by 50%. It now increases damage done by 5% (from 10%).",
+          "notes": [],
+          "subjects": [
+            {
+              "name": "Empowering Roar",
+              "type": "spell",
+              "kind": "spell",
+              "class": null,
+              "tree": null,
+              "icon": "spell_druid_stamedingroar",
+              "source": "client",
+              "verified": true
+            }
+          ],
+          "tags": [
+            "other"
+          ]
+        },
+        {
+          "id": "2026-12-16-125",
+          "scope": "general",
+          "category": "Dungeons and Raids",
+          "class": null,
+          "spec": null,
+          "group": "Hyjal Summit › Ancient of Decay",
+          "text": "Reduced the health of the Ancient of Decay by 35%.",
+          "notes": [],
+          "subjects": [],
+          "tags": [
+            "other"
+          ]
+        },
+        {
+          "id": "2026-12-16-126",
+          "scope": "general",
+          "category": "Dungeons and Raids",
+          "class": null,
+          "spec": null,
+          "group": "Hyjal Summit › Ancient of Decay",
+          "text": "Reduced the melee damage of Ancient of Decay by 30%.",
+          "notes": [],
+          "subjects": [],
+          "tags": [
+            "other"
+          ]
+        },
+        {
+          "id": "2026-12-16-127",
+          "scope": "general",
+          "category": "Dungeons and Raids",
+          "class": null,
+          "spec": null,
+          "group": "Hyjal Summit › Ancient of Decay",
+          "text": "Reduced the damage of Mycosis by 40%.",
+          "notes": [],
+          "subjects": [
+            {
+              "name": "Mycosis",
+              "type": "spell",
+              "kind": "spell",
+              "class": null,
+              "tree": null,
+              "icon": "inv_mushroom_09",
+              "source": "client"
+            }
+          ],
+          "tags": [
+            "other"
+          ]
+        },
+        {
+          "id": "2026-12-16-128",
+          "scope": "general",
+          "category": "Dungeons and Raids",
+          "class": null,
+          "spec": null,
+          "group": "Hyjal Summit › Ancient of Decay",
+          "text": "Halved the rate at which Ancient of Decay summons exploding mushrooms.",
+          "notes": [],
+          "subjects": [],
+          "tags": [
+            "other"
+          ]
+        },
+        {
+          "id": "2026-12-16-129",
+          "scope": "general",
+          "category": "Dungeons and Raids",
+          "class": null,
+          "spec": null,
+          "group": "Hyjal Summit › Ancient of Decay",
+          "text": "Reduced the damage of Spore Explosion by 60%.",
+          "notes": [],
+          "subjects": [
+            {
+              "name": "Spore Explosion",
+              "type": "spell",
+              "kind": "spell",
+              "class": null,
+              "tree": null,
+              "icon": "inv_helm_armor_fungarian_d_01_red",
+              "source": "client",
+              "verified": true
+            }
+          ],
+          "tags": [
+            "other"
+          ]
+        },
+        {
+          "id": "2026-12-16-130",
+          "scope": "general",
+          "category": "Dungeons and Raids",
+          "class": null,
+          "spec": null,
+          "group": "Hyjal Summit › Ancient of Decay",
+          "text": "Spore Explosion now has a 3 second cooldown on dealing damage, so that damage from multiple mushrooms can’t overlap.",
+          "notes": [],
+          "subjects": [
+            {
+              "name": "Spore Explosion",
+              "type": "spell",
+              "kind": "spell",
+              "class": null,
+              "tree": null,
+              "icon": "inv_helm_armor_fungarian_d_01_red",
+              "source": "client",
+              "verified": true
+            }
+          ],
+          "tags": [
+            "other"
+          ]
+        },
+        {
+          "id": "2026-12-16-131",
+          "scope": "general",
+          "category": "Dungeons and Raids",
+          "class": null,
+          "spec": null,
+          "group": "Hyjal Summit › Sylvestris Dusksong",
+          "text": "Reduced the health of Sylvestris Dusksong and Stormwraith by 30% each.",
+          "notes": [],
+          "subjects": [],
+          "tags": [
+            "other"
+          ]
+        },
+        {
+          "id": "2026-12-16-132",
+          "scope": "general",
+          "category": "Dungeons and Raids",
+          "class": null,
+          "spec": null,
+          "group": "Hyjal Summit › Sylvestris Dusksong",
+          "text": "Reduced the damage of Ricochet by 40%.",
+          "notes": [],
+          "subjects": [
+            {
+              "name": "Ricochet",
+              "type": "spell",
+              "kind": "spell",
+              "class": null,
+              "tree": null,
+              "icon": "inv_ability_darkrangerhunter_blackarrow",
+              "source": "client",
+              "verified": true
+            }
+          ],
+          "tags": [
+            "other"
+          ]
+        },
+        {
+          "id": "2026-12-16-133",
+          "scope": "general",
+          "category": "Dungeons and Raids",
+          "class": null,
+          "spec": null,
+          "group": "Hyjal Summit › Sylvestris Dusksong",
+          "text": "Reduced the damage of Shoot by 40%.",
+          "notes": [],
+          "subjects": [
+            {
+              "name": "Shoot",
+              "type": "spell",
+              "kind": "spell",
+              "class": null,
+              "tree": null,
+              "icon": "ability_shootwand",
+              "source": "client",
+              "verified": true
+            }
+          ],
+          "tags": [
+            "other"
+          ]
+        },
+        {
+          "id": "2026-12-16-134",
+          "scope": "general",
+          "category": "Dungeons and Raids",
+          "class": null,
+          "spec": null,
+          "group": "Hyjal Summit › Sylvestris Dusksong",
+          "text": "Reduced the damage by Storm Leap by 30%.",
+          "notes": [],
+          "subjects": [
+            {
+              "name": "Storm Leap",
+              "type": "spell",
+              "kind": "spell",
+              "class": null,
+              "tree": null,
+              "icon": "ability_thunderking_thunderstruck",
+              "source": "client",
+              "verified": true
+            }
+          ],
+          "tags": [
+            "other"
+          ]
+        },
+        {
+          "id": "2026-12-16-135",
+          "scope": "general",
+          "category": "Dungeons and Raids",
+          "class": null,
+          "spec": null,
+          "group": "Hyjal Summit › Sylvestris Dusksong",
+          "text": "Increased the duration of Ruination to 15 seconds (was 10).",
+          "notes": [],
+          "subjects": [
+            {
+              "name": "Ruination",
+              "type": "spell",
+              "kind": "spell",
+              "class": null,
+              "tree": null,
+              "icon": "ability_creature_cursed_03",
+              "source": "client",
+              "verified": true
+            }
+          ],
+          "tags": [
+            "other"
+          ]
+        },
+        {
+          "id": "2026-12-16-136",
+          "scope": "general",
+          "category": "Dungeons and Raids",
+          "class": null,
+          "spec": null,
+          "group": "Hyjal Summit › Sylvestris Dusksong",
+          "text": "Reduced the number of targets for Ruination to 5 (was 8).",
+          "notes": [],
+          "subjects": [
+            {
+              "name": "Ruination",
+              "type": "spell",
+              "kind": "spell",
+              "class": null,
+              "tree": null,
+              "icon": "ability_creature_cursed_03",
+              "source": "client",
+              "verified": true
+            }
+          ],
+          "tags": [
+            "other"
+          ]
+        },
+        {
+          "id": "2026-12-16-137",
+          "scope": "general",
+          "category": "Dungeons and Raids",
+          "class": null,
+          "spec": null,
+          "group": "Hyjal Summit › Sylvestris Dusksong",
+          "text": "Ruination is now recast every 30-35 seconds.",
+          "notes": [],
+          "subjects": [
+            {
+              "name": "Ruination",
+              "type": "spell",
+              "kind": "spell",
+              "class": null,
+              "tree": null,
+              "icon": "ability_creature_cursed_03",
+              "source": "client",
+              "verified": true
+            }
+          ],
+          "tags": [
+            "other"
+          ]
+        },
+        {
+          "id": "2026-12-16-138",
+          "scope": "general",
+          "category": "Dungeons and Raids",
+          "class": null,
+          "spec": null,
+          "group": "Hyjal Summit › Gharalis",
+          "text": "Reduced the melee damage of Gharalis by 30%.",
+          "notes": [],
+          "subjects": [],
+          "tags": [
+            "other"
+          ]
+        },
+        {
+          "id": "2026-12-16-139",
+          "scope": "general",
+          "category": "Dungeons and Raids",
+          "class": null,
+          "spec": null,
+          "group": "Hyjal Summit › Gharalis",
+          "text": "Reduced the periodic damage of Boiling Scream by 30%.",
+          "notes": [],
+          "subjects": [
+            {
+              "name": "Boiling Scream",
+              "type": "spell",
+              "kind": "spell",
+              "class": null,
+              "tree": null,
+              "icon": "ability_ironmaidens_corruptedblood",
+              "source": "client",
+              "verified": true
+            }
+          ],
+          "tags": [
+            "other"
+          ]
+        },
+        {
+          "id": "2026-12-16-140",
+          "scope": "general",
+          "category": "Dungeons and Raids",
+          "class": null,
+          "spec": null,
+          "group": "Hyjal Summit › Gharalis",
+          "text": "Reduced the initial damage of Boiling Scream by 30%.",
+          "notes": [],
+          "subjects": [
+            {
+              "name": "Boiling Scream",
+              "type": "spell",
+              "kind": "spell",
+              "class": null,
+              "tree": null,
+              "icon": "ability_ironmaidens_corruptedblood",
+              "source": "client",
+              "verified": true
+            }
+          ],
+          "tags": [
+            "other"
+          ]
+        },
+        {
+          "id": "2026-12-16-141",
+          "scope": "general",
+          "category": "Dungeons and Raids",
+          "class": null,
+          "spec": null,
+          "group": "Hyjal Summit › Gharalis",
+          "text": "Reeking Miasma now deals damage every 2 seconds (was every 1.5 seconds).",
+          "notes": [],
+          "subjects": [
+            {
+              "name": "Reeking Miasma",
+              "type": "spell",
+              "kind": "spell",
+              "class": null,
+              "tree": null,
+              "icon": "ability_creature_poison_01",
+              "source": "client",
+              "verified": true
+            }
+          ],
+          "tags": [
+            "other"
+          ]
+        },
+        {
+          "id": "2026-12-16-142",
+          "scope": "general",
+          "category": "Dungeons and Raids",
+          "class": null,
+          "spec": null,
+          "group": "Hyjal Summit › Gharalis",
+          "text": "Reduced the initial damage of Vicious Bite by 40%.",
+          "notes": [],
+          "subjects": [
+            {
+              "name": "Vicious Bite",
+              "type": "spell",
+              "kind": "spell",
+              "class": null,
+              "tree": null,
+              "icon": "ability_racial_cannibalize",
+              "source": "client",
+              "verified": true
+            }
+          ],
+          "tags": [
+            "other"
+          ]
+        },
+        {
+          "id": "2026-12-16-143",
+          "scope": "general",
+          "category": "Dungeons and Raids",
+          "class": null,
+          "spec": null,
+          "group": "Hyjal Summit › Gharalis",
+          "text": "Reduced the periodic damage of Vicious Bite by 50%.",
+          "notes": [],
+          "subjects": [
+            {
+              "name": "Vicious Bite",
+              "type": "spell",
+              "kind": "spell",
+              "class": null,
+              "tree": null,
+              "icon": "ability_racial_cannibalize",
+              "source": "client",
+              "verified": true
+            }
+          ],
+          "tags": [
+            "other"
+          ]
+        },
+        {
+          "id": "2026-12-16-144",
+          "scope": "general",
+          "category": "Dungeons and Raids",
+          "class": null,
+          "spec": null,
+          "group": "Hyjal Summit › Gharalis",
+          "text": "Reduced the damage of Kathris in this encounter by 25%.",
+          "notes": [],
+          "subjects": [],
+          "tags": [
+            "other"
+          ]
+        },
+        {
+          "id": "2026-12-16-145",
+          "scope": "general",
+          "category": "Dungeons and Raids",
+          "class": null,
+          "spec": null,
+          "group": "Hyjal Summit › Anara Chillwind",
+          "text": "Anara Chillwind melee damage reduced by 15%.",
+          "notes": [],
+          "subjects": [],
+          "tags": [
+            "other"
+          ]
+        },
+        {
+          "id": "2026-12-16-146",
+          "scope": "general",
+          "category": "Dungeons and Raids",
+          "class": null,
+          "spec": null,
+          "group": "Hyjal Summit › Anara Chillwind",
+          "text": "Anara Chillwind health reduced by 10%.",
+          "notes": [],
+          "subjects": [],
+          "tags": [
+            "other"
+          ]
+        },
+        {
+          "id": "2026-12-16-147",
+          "scope": "general",
+          "category": "Dungeons and Raids",
+          "class": null,
+          "spec": null,
+          "group": "Hyjal Summit › Anara Chillwind",
+          "text": "Lunar Mark now hits 3 targets (was 6).",
+          "notes": [],
+          "subjects": [
+            {
+              "name": "Lunar Mark",
+              "type": "spell",
+              "kind": "spell",
+              "class": null,
+              "tree": null,
+              "icon": "spell_nature_moonglow",
+              "source": "client",
+              "verified": true
+            }
+          ],
+          "tags": [
+            "other"
+          ]
+        },
+        {
+          "id": "2026-12-16-148",
+          "scope": "general",
+          "category": "Dungeons and Raids",
+          "class": null,
+          "spec": null,
+          "group": "Hyjal Summit › Anara Chillwind",
+          "text": "Lunar Fire damage reduced by 13%.",
+          "notes": [],
+          "subjects": [
+            {
+              "name": "Lunar Fire",
+              "type": "spell",
+              "kind": "spell",
+              "class": null,
+              "tree": null,
+              "icon": "spell_nature_starfall",
+              "source": "client",
+              "verified": true
+            }
+          ],
+          "tags": [
+            "other"
+          ]
+        },
+        {
+          "id": "2026-12-16-149",
+          "scope": "general",
+          "category": "Dungeons and Raids",
+          "class": null,
+          "spec": null,
+          "group": "Hyjal Summit › Anara Chillwind",
+          "text": "Lunar Venting damage reduced by 25%.",
+          "notes": [],
+          "subjects": [
+            {
+              "name": "Lunar Venting",
+              "type": "spell",
+              "kind": "spell",
+              "class": null,
+              "tree": null,
+              "icon": "spell_nature_wispsplode",
+              "source": "client",
+              "verified": true
+            }
+          ],
+          "tags": [
+            "other"
+          ]
+        },
+        {
+          "id": "2026-12-16-150",
+          "scope": "general",
+          "category": "Dungeons and Raids",
+          "class": null,
+          "spec": null,
+          "group": "Hyjal Summit › Anara Chillwind",
+          "text": "Lunar Expulsion damage reduced by 20%.",
+          "notes": [],
+          "subjects": [
+            {
+              "name": "Lunar Expulsion",
+              "type": "spell",
+              "kind": "spell",
+              "class": null,
+              "tree": null,
+              "icon": "spell_mage_arcaneorb_nightborne",
+              "source": "client",
+              "verified": true
+            }
+          ],
+          "tags": [
+            "other"
+          ]
+        },
+        {
+          "id": "2026-12-16-151",
+          "scope": "general",
+          "category": "Dungeons and Raids",
+          "class": null,
+          "spec": null,
+          "group": "Hyjal Summit › Anara Chillwind",
+          "text": "Lunar Expulsion radius reduced by 10 yards (was 20 yards).",
+          "notes": [],
+          "subjects": [
+            {
+              "name": "Lunar Expulsion",
+              "type": "spell",
+              "kind": "spell",
+              "class": null,
+              "tree": null,
+              "icon": "spell_mage_arcaneorb_nightborne",
+              "source": "client",
+              "verified": true
+            }
+          ],
+          "tags": [
+            "other"
+          ]
+        },
+        {
+          "id": "2026-12-16-152",
+          "scope": "general",
+          "category": "Dungeons and Raids",
+          "class": null,
+          "spec": null,
+          "group": "Hyjal Summit › Anara Chillwind",
+          "text": "Starfall damage reduced by 30%.",
+          "notes": [],
+          "subjects": [
+            {
+              "name": "Starfall",
+              "type": "spell",
+              "kind": "ability",
+              "class": "druid",
+              "tree": "balance",
+              "icon": "ability_druid_starfall",
+              "source": "client",
+              "verified": true
+            }
+          ],
+          "tags": [
+            "class:druid",
+            "other"
+          ]
+        },
+        {
+          "id": "2026-12-16-153",
+          "scope": "general",
+          "category": "Dungeons and Raids",
+          "class": null,
+          "spec": null,
+          "group": "Hyjal Summit › Anara Chillwind",
+          "text": "Lunar Bombardment damage reduced by 25%.",
+          "notes": [],
+          "subjects": [
+            {
+              "name": "Lunar Bombardment",
+              "type": "spell",
+              "kind": "spell",
+              "class": null,
+              "tree": null,
+              "icon": "ability_druid_starfall",
+              "source": "client",
+              "verified": true
+            }
+          ],
+          "tags": [
+            "other"
+          ]
+        },
+        {
+          "id": "2026-12-16-154",
+          "scope": "general",
+          "category": "Dungeons and Raids",
+          "class": null,
+          "spec": null,
+          "group": "Hyjal Summit › Anara Chillwind",
+          "text": "Umbral Expulsion damage reduced by 20%.",
+          "notes": [],
+          "subjects": [
+            {
+              "name": "Umbral Expulsion",
+              "type": "spell",
+              "kind": "spell",
+              "class": null,
+              "tree": null,
+              "icon": "spell_shadow_seedofdestruction",
+              "source": "client",
+              "verified": true
+            }
+          ],
+          "tags": [
+            "other"
+          ]
+        },
+        {
+          "id": "2026-12-16-155",
+          "scope": "general",
+          "category": "Dungeons and Raids",
+          "class": null,
+          "spec": null,
+          "group": "Hyjal Summit › Anara Chillwind",
+          "text": "Umbral Expulsion radius reduced by 10 yards (was 20 yards).",
+          "notes": [],
+          "subjects": [
+            {
+              "name": "Umbral Expulsion",
+              "type": "spell",
+              "kind": "spell",
+              "class": null,
+              "tree": null,
+              "icon": "spell_shadow_seedofdestruction",
+              "source": "client",
+              "verified": true
+            }
+          ],
+          "tags": [
+            "other"
+          ]
+        },
+        {
+          "id": "2026-12-16-156",
+          "scope": "general",
+          "category": "Dungeons and Raids",
+          "class": null,
+          "spec": null,
+          "group": "Hyjal Summit › Anara Chillwind",
+          "text": "Umbral Mark damage reduced by 30%.",
+          "notes": [],
+          "subjects": [
+            {
+              "name": "Umbral Mark",
+              "type": "spell",
+              "kind": "spell",
+              "class": null,
+              "tree": null,
+              "icon": "artifactability_balancedruid_newmoon",
+              "source": "client",
+              "verified": false
+            }
+          ],
+          "tags": [
+            "other"
+          ]
+        },
+        {
+          "id": "2026-12-16-157",
+          "scope": "general",
+          "category": "Dungeons and Raids",
+          "class": null,
+          "spec": null,
+          "group": "Hyjal Summit › Anara Chillwind",
+          "text": "Singularity now ticks every second (was every 0.5 seconds).",
+          "notes": [],
+          "subjects": [
+            {
+              "name": "Singularity",
+              "type": "spell",
+              "kind": "spell",
+              "class": null,
+              "tree": null,
+              "icon": "ability_priest_cascade_shadow",
+              "source": "client",
+              "verified": true
+            }
+          ],
+          "tags": [
+            "other"
+          ]
+        },
+        {
+          "id": "2026-12-16-158",
+          "scope": "general",
+          "category": "Dungeons and Raids",
+          "class": null,
+          "spec": null,
+          "group": "Hyjal Summit › Tracker Stillwind",
+          "text": "Tracker Stillwind melee damage reduced by 15%.",
+          "notes": [],
+          "subjects": [],
+          "tags": [
+            "other"
+          ]
+        },
+        {
+          "id": "2026-12-16-159",
+          "scope": "general",
+          "category": "Dungeons and Raids",
+          "class": null,
+          "spec": null,
+          "group": "Hyjal Summit › Tracker Stillwind",
+          "text": "Tracker Stillwind's health reduced by 30%.",
+          "notes": [],
+          "subjects": [],
+          "tags": [
+            "other"
+          ]
+        },
+        {
+          "id": "2026-12-16-160",
+          "scope": "general",
+          "category": "Dungeons and Raids",
+          "class": null,
+          "spec": null,
+          "group": "Hyjal Summit › Tracker Stillwind",
+          "text": "Tracker Stillwind can no longer Thrash.",
+          "notes": [],
+          "subjects": [
+            {
+              "name": "Thrash",
+              "type": "spell",
+              "kind": "spell",
+              "class": null,
+              "tree": null,
+              "icon": "ability_ghoulfrenzy",
+              "source": "client",
+              "verified": true
+            }
+          ],
+          "tags": [
+            "other"
+          ]
+        },
+        {
+          "id": "2026-12-16-161",
+          "scope": "general",
+          "category": "Dungeons and Raids",
+          "class": null,
+          "spec": null,
+          "group": "Hyjal Summit › Tracker Stillwind",
+          "text": "Tracker Stillwind no longer casts Biting Chill.",
+          "notes": [],
+          "subjects": [
+            {
+              "name": "Biting Chill",
+              "type": "spell",
+              "kind": "spell",
+              "class": null,
+              "tree": null,
+              "icon": "spell_frost_arcticwinds",
+              "source": "client",
+              "verified": true
+            }
+          ],
+          "tags": [
+            "other"
+          ]
+        },
+        {
+          "id": "2026-12-16-162",
+          "scope": "general",
+          "category": "Dungeons and Raids",
+          "class": null,
+          "spec": null,
+          "group": "Hyjal Summit › Tracker Stillwind",
+          "text": "Serrated Barb recast time increased by 15 seconds.",
+          "notes": [],
+          "subjects": [
+            {
+              "name": "Serrated Barb",
+              "type": "spell",
+              "kind": "spell",
+              "class": null,
+              "tree": null,
+              "icon": "ability_hunter_barbedshot",
+              "source": "client",
+              "verified": true
+            }
+          ],
+          "tags": [
+            "other"
+          ]
+        },
+        {
+          "id": "2026-12-16-163",
+          "scope": "general",
+          "category": "Dungeons and Raids",
+          "class": null,
+          "spec": null,
+          "group": "Hyjal Summit › Tracker Stillwind",
+          "text": "Serrated Barb initial cast increased by 5 seconds.",
+          "notes": [],
+          "subjects": [
+            {
+              "name": "Serrated Barb",
+              "type": "spell",
+              "kind": "spell",
+              "class": null,
+              "tree": null,
+              "icon": "ability_hunter_barbedshot",
+              "source": "client",
+              "verified": true
+            }
+          ],
+          "tags": [
+            "other"
+          ]
+        },
+        {
+          "id": "2026-12-16-164",
+          "scope": "general",
+          "category": "Dungeons and Raids",
+          "class": null,
+          "spec": null,
+          "group": "Hyjal Summit › Tracker Stillwind",
+          "text": "Serrated Barb initial damage reduced by 25%.",
+          "notes": [],
+          "subjects": [
+            {
+              "name": "Serrated Barb",
+              "type": "spell",
+              "kind": "spell",
+              "class": null,
+              "tree": null,
+              "icon": "ability_hunter_barbedshot",
+              "source": "client",
+              "verified": true
+            }
+          ],
+          "tags": [
+            "other"
+          ]
+        },
+        {
+          "id": "2026-12-16-165",
+          "scope": "general",
+          "category": "Dungeons and Raids",
+          "class": null,
+          "spec": null,
+          "group": "Hyjal Summit › Tracker Stillwind",
+          "text": "Serrated Barb periodic damage reduced by 30%.",
+          "notes": [],
+          "subjects": [
+            {
+              "name": "Serrated Barb",
+              "type": "spell",
+              "kind": "spell",
+              "class": null,
+              "tree": null,
+              "icon": "ability_hunter_barbedshot",
+              "source": "client",
+              "verified": true
+            }
+          ],
+          "tags": [
+            "other"
+          ]
+        },
+        {
+          "id": "2026-12-16-166",
+          "scope": "general",
+          "category": "Dungeons and Raids",
+          "class": null,
+          "spec": null,
+          "group": "Hyjal Summit › Tracker Stillwind",
+          "text": "Serrated Barb now hits 5 targets (was 6).",
+          "notes": [],
+          "subjects": [
+            {
+              "name": "Serrated Barb",
+              "type": "spell",
+              "kind": "spell",
+              "class": null,
+              "tree": null,
+              "icon": "ability_hunter_barbedshot",
+              "source": "client",
+              "verified": true
+            }
+          ],
+          "tags": [
+            "other"
+          ]
+        },
+        {
+          "id": "2026-12-16-167",
+          "scope": "general",
+          "category": "Dungeons and Raids",
+          "class": null,
+          "spec": null,
+          "group": "Hyjal Summit › Tracker Stillwind",
+          "text": "Multi-Shot damage reduced by 30%.",
+          "notes": [],
+          "subjects": [
+            {
+              "name": "Multi-Shot",
+              "type": "spell",
+              "kind": "ability",
+              "class": "hunter",
+              "tree": "marksmanship",
+              "icon": "ability_upgrademoonglaive",
+              "source": "client",
+              "verified": true
+            }
+          ],
+          "tags": [
+            "class:hunter",
+            "other"
+          ]
+        },
+        {
+          "id": "2026-12-16-168",
+          "scope": "general",
+          "category": "Dungeons and Raids",
+          "class": null,
+          "spec": null,
+          "group": "Hyjal Summit › Nythus",
+          "text": "Reduced Nythus’ health by 20%.",
+          "notes": [],
+          "subjects": [],
+          "tags": [
+            "other"
+          ]
+        },
+        {
+          "id": "2026-12-16-169",
+          "scope": "general",
+          "category": "Dungeons and Raids",
+          "class": null,
+          "spec": null,
+          "group": "Hyjal Summit › Nythus",
+          "text": "Reduced Nythus’ melee damage by 25%.",
+          "notes": [],
+          "subjects": [],
+          "tags": [
+            "other"
+          ]
+        },
+        {
+          "id": "2026-12-16-170",
+          "scope": "general",
+          "category": "Dungeons and Raids",
+          "class": null,
+          "spec": null,
+          "group": "Hyjal Summit › Nythus",
+          "text": "Reduced the damage of Rootbound Agony by 40%.",
+          "notes": [],
+          "subjects": [
+            {
+              "name": "Rootbound Agony",
+              "type": "spell",
+              "kind": "spell",
+              "class": null,
+              "tree": null,
+              "icon": "inv_misc_root_02",
+              "source": "client",
+              "verified": true
+            }
+          ],
+          "tags": [
+            "other"
+          ]
+        },
+        {
+          "id": "2026-12-16-171",
+          "scope": "general",
+          "category": "Dungeons and Raids",
+          "class": null,
+          "spec": null,
+          "group": "Hyjal Summit › Nythus",
+          "text": "Reduced the damage of Emerald Lightning by 40%.",
+          "notes": [],
+          "subjects": [
+            {
+              "name": "Emerald Lightning",
+              "type": "spell",
+              "kind": "spell",
+              "class": null,
+              "tree": null,
+              "icon": "ability_deathwing_grasping_tendrilsgreen",
+              "source": "client",
+              "verified": true
+            }
+          ],
+          "tags": [
+            "other"
+          ]
+        },
+        {
+          "id": "2026-12-16-172",
+          "scope": "general",
+          "category": "Dungeons and Raids",
+          "class": null,
+          "spec": null,
+          "group": "Hyjal Summit › Nythus",
+          "text": "Reduced the health of Crushing Brambles by 30%.",
+          "notes": [],
+          "subjects": [
+            {
+              "name": "Crushing Brambles",
+              "type": "spell",
+              "kind": "spell",
+              "class": null,
+              "tree": null,
+              "icon": "spell_nature_stranglevines",
+              "source": "client",
+              "verified": true
+            }
+          ],
+          "tags": [
+            "other"
+          ]
+        },
+        {
+          "id": "2026-12-16-173",
+          "scope": "general",
+          "category": "Dungeons and Raids",
+          "class": null,
+          "spec": null,
+          "group": "Hyjal Summit › Nythus",
+          "text": "Reduced the damage of Crushing Brambles by 10%.",
+          "notes": [],
+          "subjects": [
+            {
+              "name": "Crushing Brambles",
+              "type": "spell",
+              "kind": "spell",
+              "class": null,
+              "tree": null,
+              "icon": "spell_nature_stranglevines",
+              "source": "client",
+              "verified": true
+            }
+          ],
+          "tags": [
+            "other"
+          ]
+        },
+        {
+          "id": "2026-12-16-174",
+          "scope": "general",
+          "category": "Dungeons and Raids",
+          "class": null,
+          "spec": null,
+          "group": "Hyjal Summit › Nythus",
+          "text": "Reduced the cast time of Crushing Embrace to 25 seconds (was 20 seconds).",
+          "notes": [],
+          "subjects": [
+            {
+              "name": "Crushing Embrace",
+              "type": "spell",
+              "kind": "spell",
+              "class": null,
+              "tree": null,
+              "icon": "spell_nature_stranglevines",
+              "source": "client",
+              "verified": true
+            }
+          ],
+          "tags": [
+            "other"
+          ]
+        },
+        {
+          "id": "2026-12-16-175",
+          "scope": "general",
+          "category": "Dungeons and Raids",
+          "class": null,
+          "spec": null,
+          "group": "Hyjal Summit › Nythus",
+          "text": "Nythus the Dreambound’s Crushing Brambles can no longer be stunned.",
+          "notes": [],
+          "subjects": [
+            {
+              "name": "Crushing Brambles",
+              "type": "spell",
+              "kind": "spell",
+              "class": null,
+              "tree": null,
+              "icon": "spell_nature_stranglevines",
+              "source": "client",
+              "verified": true
+            }
+          ],
+          "tags": [
+            "other"
+          ]
+        },
+        {
+          "id": "2026-12-16-176",
+          "scope": "general",
+          "category": "Dungeons and Raids",
+          "class": null,
+          "spec": null,
+          "group": "Hyjal Summit › The Wild King",
+          "text": "Reduced the health of the Wild King by 60%.",
+          "notes": [],
+          "subjects": [],
+          "tags": [
+            "other"
+          ]
+        },
+        {
+          "id": "2026-12-16-177",
+          "scope": "general",
+          "category": "Dungeons and Raids",
+          "class": null,
+          "spec": null,
+          "group": "Hyjal Summit › The Wild King",
+          "text": "Reduced the melee damage of the Wild King by 30%.",
+          "notes": [],
+          "subjects": [],
+          "tags": [
+            "other"
+          ]
+        },
+        {
+          "id": "2026-12-16-178",
+          "scope": "general",
+          "category": "Dungeons and Raids",
+          "class": null,
+          "spec": null,
+          "group": "Hyjal Summit › The Wild King",
+          "text": "Reduced the damage of Dreamfall by 60%.",
+          "notes": [],
+          "subjects": [
+            {
+              "name": "Dreamfall",
+              "type": "spell",
+              "kind": "spell",
+              "class": null,
+              "tree": null,
+              "icon": "spell_druid_sunfall",
+              "source": "client",
+              "verified": true
+            }
+          ],
+          "tags": [
+            "other"
+          ]
+        },
+        {
+          "id": "2026-12-16-179",
+          "scope": "general",
+          "category": "Dungeons and Raids",
+          "class": null,
+          "spec": null,
+          "group": "Hyjal Summit › The Wild King",
+          "text": "Reduced the initial damage of Dire Laceration by 35%.",
+          "notes": [],
+          "subjects": [
+            {
+              "name": "Dire Laceration",
+              "type": "spell",
+              "kind": "spell",
+              "class": null,
+              "tree": null,
+              "icon": "ability_ironmaidens_corruptedblood",
+              "source": "client",
+              "verified": true
+            }
+          ],
+          "tags": [
+            "other"
+          ]
+        },
+        {
+          "id": "2026-12-16-180",
+          "scope": "general",
+          "category": "Dungeons and Raids",
+          "class": null,
+          "spec": null,
+          "group": "Hyjal Summit › The Wild King",
+          "text": "Reduced the periodic damage of Dire Laceration by 40%.",
+          "notes": [],
+          "subjects": [
+            {
+              "name": "Dire Laceration",
+              "type": "spell",
+              "kind": "spell",
+              "class": null,
+              "tree": null,
+              "icon": "ability_ironmaidens_corruptedblood",
+              "source": "client",
+              "verified": true
+            }
+          ],
+          "tags": [
+            "other"
+          ]
+        },
+        {
+          "id": "2026-12-16-181",
+          "scope": "general",
+          "category": "Dungeons and Raids",
+          "class": null,
+          "spec": null,
+          "group": "Hyjal Summit › The Wild King",
+          "text": "Reduced the health of Silken Tombs by 30%.",
+          "notes": [],
+          "subjects": [],
+          "tags": [
+            "other"
+          ]
+        },
+        {
+          "id": "2026-12-16-182",
+          "scope": "general",
+          "category": "Dungeons and Raids",
+          "class": null,
+          "spec": null,
+          "group": "Hyjal Summit › The Wild King",
+          "text": "Reduced the damage of Malignancy by 20%.",
+          "notes": [],
+          "subjects": [
+            {
+              "name": "Malignancy",
+              "type": "spell",
+              "kind": "spell",
+              "class": null,
+              "tree": null,
+              "icon": "ability_creature_poison_06",
+              "source": "client",
+              "verified": true
+            }
+          ],
+          "tags": [
+            "other"
+          ]
+        },
+        {
+          "id": "2026-12-16-183",
+          "scope": "general",
+          "category": "Dungeons and Raids",
+          "class": null,
+          "spec": null,
+          "group": "Hyjal Summit › The Wild King",
+          "text": "Reduced the health of Wild Spirits by 25%.",
+          "notes": [],
+          "subjects": [],
+          "tags": [
+            "other"
+          ]
+        },
+        {
+          "id": "2026-12-16-184",
+          "scope": "general",
+          "category": "Dungeons and Raids",
+          "class": null,
+          "spec": null,
+          "group": "Hyjal Summit › The Wild King",
+          "text": "Reduced the damage of the Wild Spirit’s “Detonate” by 50%.",
+          "notes": [],
+          "subjects": [],
+          "tags": [
+            "other"
+          ]
+        },
+        {
+          "id": "2026-12-16-185",
+          "scope": "general",
+          "category": "Dungeons and Raids",
+          "class": null,
+          "spec": null,
+          "group": "Hyjal Summit › Onyxia",
+          "text": "Reduced Onyxia's health by 33%.",
+          "notes": [],
+          "subjects": [
+            {
+              "name": "Onyxia",
+              "type": "spell",
+              "kind": "spell",
+              "class": null,
+              "tree": null,
+              "icon": "temp",
+              "source": "wowhead"
+            }
+          ],
+          "tags": [
+            "dungeons"
+          ]
+        },
+        {
+          "id": "2026-12-16-186",
+          "scope": "general",
+          "category": "Dungeons and Raids",
+          "class": null,
+          "spec": null,
+          "group": "Hyjal Summit › Onyxia",
+          "text": "Reduced the health of Onyxian Lair Guards by 30%.",
+          "notes": [],
+          "subjects": [],
+          "tags": [
+            "dungeons"
+          ]
+        },
+        {
+          "id": "2026-12-16-187",
+          "scope": "general",
+          "category": "Dungeons and Raids",
+          "class": null,
+          "spec": null,
+          "group": "Hyjal Summit › Onyxia",
+          "text": "Reduced the health of Onyxian Whelps by 30%.",
+          "notes": [],
+          "subjects": [],
+          "tags": [
+            "dungeons"
+          ]
+        },
+        {
+          "id": "2026-12-16-188",
+          "scope": "general",
+          "category": "Items",
+          "class": null,
+          "spec": null,
+          "group": null,
+          "text": "Snowballs no longer trigger other effects, except holiday cheer.",
+          "notes": [],
+          "subjects": [],
+          "tags": [
+            "items"
+          ]
+        },
+        {
+          "id": "2026-12-16-189",
+          "scope": "general",
+          "category": "Items",
+          "class": null,
+          "spec": null,
+          "group": null,
+          "text": "Hyjal Berries can now drop from Hyjal Bears and local Deadwood Furbolgs.",
+          "notes": [],
+          "subjects": [
+            {
+              "name": "Hyjal Berries",
+              "type": "item",
+              "kind": "item",
+              "class": null,
+              "tree": null,
+              "icon": "inv_misc_food_40",
+              "source": "client",
+              "verified": true
+            }
+          ],
+          "tags": [
+            "items"
+          ]
+        },
+        {
+          "id": "2026-12-16-190",
+          "scope": "general",
+          "category": "Quests",
+          "class": null,
+          "spec": null,
+          "group": null,
+          "text": "Western Plaguelands - Fixed a variety of issues with the quest \"In Dreams\".",
+          "notes": [
+            "Taelan should despawn immediately upon completion, making him available to others sooner.",
+            "Tirion should despawn approximately 1 minute after completion, alleviating the most common disruption of this sequence.",
+            "The quest can now also be turned into Tirion in Eastern Plaguelands, should he be unavailable in Western Plaguelands.",
+            "Tirion’s map-marker now reliably appears where he ends the event.",
+            "Developers’ notes: This is an iconic questline that has historically had issues. We have not changed the event, its story, or its difficulty. Rather, these updates are to ensure it works consistently."
+          ],
+          "subjects": [],
+          "tags": [
+            "bugfix",
+            "quests"
+          ]
+        }
+      ]
+    },
     {
       "date": "2026-12-15",
       "kind": "hotfix",

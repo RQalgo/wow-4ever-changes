@@ -39,6 +39,8 @@
   "advanced": null,
   "adventure": null,
   "adventure in wow": null,
+  "aegis absorb": null,
+  "aelandra": null,
   "afterward": null,
   "against botting": null,
   "aggression": {
@@ -99,6 +101,8 @@
     "icon": "ability_rogue_ambush"
   },
   "american pvp": null,
+  "amethrax": null,
+  "amethyst periodic": null,
   "amplify curse": {
     "name": "Amplify Curse",
     "type": "spell",
@@ -114,6 +118,7 @@
     "icon": "spell_holy_flashheal"
   },
   "analog targeting": null,
+  "anara chillwind": null,
   "ancient of decay": null,
   "ancient of decay in hyjal summit": null,
   "ankh of life": {
@@ -158,6 +163,13 @@
     "icon": "spell_nature_starfall"
   },
   "arcane missles": null,
+  "arcane orb": {
+    "name": "Arcane Orb",
+    "type": "spell",
+    "kind": "spell",
+    "class": null,
+    "icon": "spell_mage_arcaneorb"
+  },
   "arcane resilience": {
     "name": "Arcane Resilience",
     "type": "spell",
@@ -224,9 +236,19 @@
   },
   "aspect of the hawk: ranged attack power": null,
   "astor hadren": null,
+  "astraea": null,
+  "astraea melee": null,
+  "astral influence": {
+    "name": "Astral Influence",
+    "type": "spell",
+    "kind": "spell",
+    "class": null,
+    "icon": "spell_nature_moonglow"
+  },
   "atal'alarion": null,
   "attack power": null,
   "attack speed": null,
+  "attack splash": null,
   "attention oceanic": null,
   "attuned": {
     "name": "Attuned",
@@ -256,6 +278,13 @@
     "class": null,
     "icon": "trade_engineering"
   },
+  "avatar of vengeance": {
+    "name": "Avatar of Vengeance",
+    "type": "spell",
+    "kind": "spell",
+    "class": null,
+    "icon": "spell_shadow_unholyfrenzy"
+  },
   "azeroth": null,
   "azeroth in world of warcraft": null,
   "back": null,
@@ -273,6 +302,7 @@
   "bags": null,
   "balnazzar": null,
   "bandalar": null,
+  "bandalar's thorns aura": null,
   "bandarion keep": null,
   "bane of agony": {
     "name": "Bane of Agony",
@@ -294,6 +324,7 @@
     "icon": "spell_shadow_curseofsargeras"
   },
   "banes and curses": null,
+  "bang": null,
   "barbers": null,
   "barbershop": null,
   "barman shanker": {
@@ -323,6 +354,8 @@
     "class": null,
     "icon": "inv_misc_coin_06"
   },
+  "basaltus": null,
+  "basaltus melee": null,
   "base": null,
   "base mana": null,
   "baseline abilities": null,
@@ -418,6 +451,13 @@
   },
   "bite: base": null,
   "bite: replaces berserk": null,
+  "biting chill": {
+    "name": "Biting Chill",
+    "type": "spell",
+    "kind": "spell",
+    "class": null,
+    "icon": "spell_frost_arcticwinds"
+  },
   "black dragonflight molt": {
     "name": "Black Dragonflight Molt",
     "type": "item",
@@ -453,6 +493,7 @@
   "blackmaw and legashi": null,
   "blackmaw hold": null,
   "blackmaw hold and the drowned city": null,
+  "blackmaw totemics' fire nova": null,
   "blackrock depths": null,
   "blackrock spire": null,
   "blackrock supplies": {
@@ -477,6 +518,7 @@
     "class": null,
     "icon": "inv_scroll_03"
   },
+  "blackthorne sentinel": null,
   "blackthorne's ward": {
     "name": "Blackthorne's Ward",
     "type": "spell",
@@ -682,6 +724,14 @@
     "class": null,
     "icon": "inv_weapon_rifle_02"
   },
+  "boss": null,
+  "boulder toss": {
+    "name": "Boulder Toss",
+    "type": "spell",
+    "kind": "spell",
+    "class": null,
+    "icon": "inv_stone_14"
+  },
   "boundless light": {
     "name": "Boundless Light",
     "type": "spell",
@@ -850,6 +900,7 @@
     "class": null,
     "icon": "creatureportrait_infernal_ball_02"
   },
+  "chaotic attack splash": null,
   "character creation": null,
   "character names": null,
   "character select": null,
@@ -1107,12 +1158,33 @@
   "crow effigy": null,
   "crowd control": null,
   "crusader dathrohan": null,
+  "crushing brambles": {
+    "name": "Crushing Brambles",
+    "type": "spell",
+    "kind": "spell",
+    "class": null,
+    "icon": "spell_nature_stranglevines"
+  },
+  "crushing embrace": {
+    "name": "Crushing Embrace",
+    "type": "spell",
+    "kind": "spell",
+    "class": null,
+    "icon": "spell_nature_stranglevines"
+  },
   "crushing waters": {
     "name": "Crushing Waters",
     "type": "spell",
     "kind": "spell",
     "class": null,
     "icon": "trade_engineering"
+  },
+  "crystal breaker": {
+    "name": "Crystal Breaker",
+    "type": "spell",
+    "kind": "spell",
+    "class": null,
+    "icon": "inv_weapon_hand_08"
   },
   "crystal lake": null,
   "crystal restore": {
@@ -1122,6 +1194,7 @@
     "class": null,
     "icon": "inv_misc_gem_diamond_02"
   },
+  "crystal revenants": null,
   "crystal vial": {
     "name": "Crystal Vial",
     "type": "item",
@@ -1164,6 +1237,7 @@
     "icon": "spell_shadow_curseofmannoroth"
   },
   "cutthroat": null,
+  "cyclones": null,
   "dalaran": null,
   "dalaran sewer key": {
     "name": "Dalaran Sewer Key",
@@ -1174,6 +1248,7 @@
   },
   "dalaran summoners": null,
   "damage": null,
+  "damage of mass insect swarm": null,
   "damaging spell": null,
   "damp note": {
     "name": "Damp Note",
@@ -1224,6 +1299,7 @@
   "darkspear islands": null,
   "darkspear islands in world of warcraft": null,
   "darkspear raiders": null,
+  "darlissa": null,
   "darnassus": null,
   "dash": {
     "name": "Dash",
@@ -1245,6 +1321,7 @@
   },
   "deadly poison attack power": null,
   "deadmines": null,
+  "deadwood furbolgs": null,
   "deadwood key": {
     "name": "Deadwood Key",
     "type": "item",
@@ -1296,6 +1373,13 @@
     "class": "warrior",
     "icon": "ability_backstab"
   },
+  "deepening shadows": {
+    "name": "Deepening Shadows",
+    "type": "spell",
+    "kind": "spell",
+    "class": null,
+    "icon": "spell_shadow_auraofdarkness"
+  },
   "deepfrost matriarch's poison charge": null,
   "deepfrost webspinner's poison spray": null,
   "deepscar brute's war stomp": null,
@@ -1342,6 +1426,7 @@
   },
   "deflection's parry": null,
   "del'lynar": null,
+  "del'lynar songwood": null,
   "delivery receipts": null,
   "demon armor": {
     "name": "Demon Armor",
@@ -1453,6 +1538,20 @@
     "kind": "ability",
     "class": "druid",
     "icon": "ability_racial_bearform"
+  },
+  "dire cat form": {
+    "name": "Dire Cat Form",
+    "type": "spell",
+    "kind": "spell",
+    "class": null,
+    "icon": "ability_druid_catform"
+  },
+  "dire laceration": {
+    "name": "Dire Laceration",
+    "type": "spell",
+    "kind": "spell",
+    "class": null,
+    "icon": "ability_ironmaidens_corruptedblood"
   },
   "dire maul": null,
   "dire maul tribute": null,
@@ -1616,11 +1715,19 @@
     "class": null,
     "icon": "inv_weapon_shortblade_79"
   },
+  "dreadful pierce": {
+    "name": "Dreadful Pierce",
+    "type": "spell",
+    "kind": "spell",
+    "class": null,
+    "icon": "inv_minespider2_blood"
+  },
   "dream eater": {
     "name": "Dream Eater",
     "type": "spell",
     "icon": "inv_weapon_shortblade_92"
   },
+  "dreambound's crushing brambles": null,
   "dreamfall": {
     "name": "Dreamfall",
     "type": "spell",
@@ -1662,6 +1769,7 @@
     "class": null,
     "icon": "ability_racial_bearform"
   },
+  "druid of the claw": null,
   "dual wield specialization": {
     "name": "Dual Wield Specialization",
     "type": "spell",
@@ -1863,11 +1971,26 @@
   },
   "elwynn forest": null,
   "embrace healing": null,
+  "emerald lightning": {
+    "name": "Emerald Lightning",
+    "type": "spell",
+    "kind": "spell",
+    "class": null,
+    "icon": "ability_deathwing_grasping_tendrilsgreen"
+  },
   "emperor thaurissan": null,
+  "empowering roar": {
+    "name": "Empowering Roar",
+    "type": "spell",
+    "kind": "spell",
+    "class": null,
+    "icon": "spell_druid_stamedingroar"
+  },
   "enchant boots": null,
   "enchant bracer": null,
   "enchant necklace": null,
   "enchant weapon": null,
+  "encounter": null,
   "encrypted twilight texts": null,
   "end of beta special": null,
   "endurance": {
@@ -1880,6 +2003,13 @@
   "enemies and npcs": null,
   "enemy": null,
   "energy": null,
+  "enfeeble": {
+    "name": "Enfeeble",
+    "type": "spell",
+    "kind": "spell",
+    "class": null,
+    "icon": "spell_shadow_felmending"
+  },
   "enforcer's garb": null,
   "enrage": {
     "name": "Enrage",
@@ -2012,6 +2142,13 @@
     "class": null,
     "icon": "inv_staff_08"
   },
+  "fan of knives": {
+    "name": "Fan of Knives",
+    "type": "spell",
+    "kind": "spell",
+    "class": null,
+    "icon": "ability_rogue_fanofknives"
+  },
   "fang and nightbane tainted ones": null,
   "far seer": null,
   "far sight": {
@@ -2035,6 +2172,7 @@
     "type": "spell",
     "icon": "spell_holy_excorcism"
   },
+  "feared": null,
   "feels familiar": null,
   "feign death": {
     "name": "Feign Death",
@@ -2043,6 +2181,7 @@
     "class": "hunter",
     "icon": "ability_rogue_feigndeath"
   },
+  "fel kindling targets": null,
   "felguard sentinel": null,
   "felsteed": null,
   "fen creepers": null,
@@ -2261,6 +2400,13 @@
     "class": "paladin",
     "icon": "spell_holy_removecurse"
   },
+  "force of nature": {
+    "name": "Force of Nature",
+    "type": "spell",
+    "kind": "spell",
+    "class": null,
+    "icon": "ability_druid_forceofnature"
+  },
   "foreman thistlenettle": null,
   "forever additional raid adjustments": null,
   "forever beta": null,
@@ -2415,6 +2561,7 @@
     "icon": "spell_holy_blessingofstamina"
   },
   "furor: this": null,
+  "fury warrior enrage": null,
   "furze": null,
   "future of skyborne visual updates": null,
   "game design": null,
@@ -2470,6 +2617,7 @@
   "get ready": null,
   "get ready for raiding": null,
   "get to know the world of warcraft": null,
+  "gharalis": null,
   "ghost mushroom": {
     "name": "Ghost Mushroom",
     "type": "item",
@@ -2691,6 +2839,7 @@
     "icon": "ability_eyeoftheowl"
   },
   "hall of thanes": null,
+  "halved": null,
   "hammer of wrath": {
     "name": "Hammer of Wrath",
     "type": "spell",
@@ -2700,6 +2849,13 @@
   "hammerdancegaming": null,
   "hand weapon": null,
   "happy": null,
+  "haunt": {
+    "name": "Haunt",
+    "type": "spell",
+    "kind": "spell",
+    "class": "warlock",
+    "icon": "ability_warlock_haunt"
+  },
   "hawk": null,
   "hawk mana": null,
   "hawk: ranged attack power": null,
@@ -2737,6 +2893,8 @@
     "class": "warlock",
     "icon": "spell_shadow_lifedrain"
   },
+  "health of broodweaver arrax": null,
+  "health of khalith the dreadspinner": null,
   "health regeneration": {
     "name": "Health Regeneration",
     "type": "spell",
@@ -2766,6 +2924,13 @@
     "kind": "talent",
     "class": "mage",
     "icon": "spell_fire_firebolt"
+  },
+  "heaven's wrath": {
+    "name": "Heaven's Wrath",
+    "type": "spell",
+    "kind": "spell",
+    "class": null,
+    "icon": "ability_vehicle_electrocharge"
   },
   "heightened senses": {
     "name": "Heightened Senses",
@@ -2909,18 +3074,29 @@
   "human spirit": null,
   "human warriors": null,
   "humans": null,
+  "hungering felhounds": null,
   "hunter's mark": {
     "name": "Hunter's Mark",
     "type": "spell",
     "icon": "ability_hunter_snipershot"
   },
   "hunter's rend flesh": null,
+  "huntress glaives": null,
+  "huntress sylandris": null,
   "hurricane": {
     "name": "Hurricane",
     "type": "spell",
     "kind": "ability",
     "class": "druid",
     "icon": "spell_nature_cyclone"
+  },
+  "hyjal bears": null,
+  "hyjal berries": {
+    "name": "Hyjal Berries",
+    "type": "item",
+    "kind": "item",
+    "class": null,
+    "icon": "inv_misc_food_40"
   },
   "hyjal owl nests": null,
   "hyjal summit": null,
@@ -3270,6 +3446,13 @@
   "increases the energy": null,
   "increasing": null,
   "incubus": null,
+  "inexorable advance": {
+    "name": "Inexorable Advance",
+    "type": "spell",
+    "kind": "spell",
+    "class": null,
+    "icon": "ability_mage_massinvisibility"
+  },
   "infusion of light": {
     "name": "Infusion of Light",
     "type": "spell",
@@ -3361,6 +3544,13 @@
   "item restoration": null,
   "items update incoming": null,
   "ivar the foul": null,
+  "jagged wounds": {
+    "name": "Jagged Wounds",
+    "type": "spell",
+    "kind": "spell",
+    "class": null,
+    "icon": "inv_weapon_hand_08"
+  },
   "jaina": null,
   "jang'thraze the protector": {
     "name": "Jang'thraze the Protector",
@@ -3420,12 +3610,14 @@
   },
   "just": null,
   "kalimdor": null,
+  "kathris": null,
   "katrana prestor": null,
   "kerlonian evershade": null,
   "khalith": null,
   "khalith the dreadspinner": null,
   "khonsu": null,
   "killing": null,
+  "kindling targets": null,
   "king of the jungle": {
     "name": "King of the Jungle",
     "type": "spell",
@@ -3453,8 +3645,10 @@
   },
   "lacerating strikes: this": null,
   "lady katrana prestor": null,
+  "lady starsong's astral influence": null,
   "lady sylvanas windrunner": null,
   "laid to rest": null,
+  "lair guards": null,
   "lamb in stormwind": null,
   "landing": null,
   "lasher sproutlings": null,
@@ -3510,6 +3704,7 @@
   "legacy system in world of warcraft": null,
   "legacy talent": null,
   "legashi": null,
+  "legashi satyrs": null,
   "leonard porter": null,
   "leopard prowler": null,
   "lesser arcanum of constitution": {
@@ -3667,6 +3862,13 @@
   "lowered": null,
   "lt": null,
   "lt and rt": null,
+  "lucent beam": {
+    "name": "Lucent Beam",
+    "type": "spell",
+    "kind": "spell",
+    "class": null,
+    "icon": "ability_druid_cresentburn"
+  },
   "lunaclaw": null,
   "lunar bombardment": {
     "name": "Lunar Bombardment",
@@ -3681,6 +3883,13 @@
     "kind": "spell",
     "class": null,
     "icon": "spell_arcane_starfire"
+  },
+  "lunar expulsion": {
+    "name": "Lunar Expulsion",
+    "type": "spell",
+    "kind": "spell",
+    "class": null,
+    "icon": "spell_mage_arcaneorb_nightborne"
   },
   "lunar fire": {
     "name": "Lunar Fire",
@@ -3798,6 +4007,13 @@
     "class": "warlock",
     "icon": "spell_shadow_curseofachimonde"
   },
+  "malignancy": {
+    "name": "Malignancy",
+    "type": "spell",
+    "kind": "spell",
+    "class": null,
+    "icon": "ability_creature_poison_06"
+  },
   "malleable essence of nature": {
     "name": "Malleable Essence of Nature",
     "type": "item",
@@ -3854,6 +4070,13 @@
   "marks of honor": null,
   "marshals": null,
   "mason connery": null,
+  "mass insect swarm": {
+    "name": "Mass Insect Swarm",
+    "type": "spell",
+    "kind": "spell",
+    "class": null,
+    "icon": "spell_nature_insectswarm"
+  },
   "mass salvation": null,
   "mass: this": null,
   "master axesmith": {
@@ -3935,6 +4158,13 @@
     "icon": "spell_nature_enchantarmor"
   },
   "merchant's favor": null,
+  "merciless flood": {
+    "name": "Merciless Flood",
+    "type": "spell",
+    "kind": "spell",
+    "class": null,
+    "icon": "shaman_pvp_ripplingwaters"
+  },
   "might of stormwind": {
     "name": "Might of Stormwind",
     "type": "spell",
@@ -4080,6 +4310,14 @@
     "icon": "inv_misc_herb_mountainsilversage"
   },
   "mounted players": null,
+  "mournful blow": {
+    "name": "Mournful Blow",
+    "type": "spell",
+    "kind": "spell",
+    "class": null,
+    "icon": "ability_kick"
+  },
+  "movement": null,
   "movement impairing effects": null,
   "moving": null,
   "mrrglrlrlrmgrr": null,
@@ -4212,6 +4450,8 @@
   "number": null,
   "nyalah brightfire": null,
   "nyalah brightfire in valanaar": null,
+  "nythus": null,
+  "nythus the dreambound's crushing brambles": null,
   "oath": null,
   "oath of light": {
     "name": "Oath of Light",
@@ -4229,6 +4469,7 @@
   "off-hand swing timer": null,
   "offhand": null,
   "oil: minor wizard oil": null,
+  "old gloomurker": null,
   "omen of clarity": {
     "name": "Omen of Clarity",
     "type": "spell",
@@ -4242,7 +4483,16 @@
     "icon": "inv_sword_20"
   },
   "ongeku": null,
+  "onyxia": {
+    "name": "Onyxia",
+    "type": "spell",
+    "kind": "spell",
+    "class": null,
+    "icon": "temp"
+  },
   "onyxia's lair": null,
+  "onyxian lair guards": null,
+  "onyxian whelps": null,
   "op": null,
   "open": null,
   "opening": {
@@ -4286,6 +4536,7 @@
   "our": null,
   "our world of warcraft": null,
   "out episode": null,
+  "out with": null,
   "outrider's gloves": {
     "name": "Outrider's Gloves",
     "type": "item",
@@ -4326,6 +4577,13 @@
   "parry and block": null,
   "party": null,
   "party targeting": null,
+  "passion nova": {
+    "name": "Passion Nova",
+    "type": "spell",
+    "kind": "spell",
+    "class": null,
+    "icon": "inv_misc_greateressence"
+  },
   "passive": null,
   "path available": null,
   "pathfinding": {
@@ -4381,6 +4639,7 @@
     "class": null,
     "icon": "inv_misc_pelt_boar_02"
   },
+  "periodic": null,
   "periodic effects": null,
   "perk the quick": null,
   "perk the quick and the dead": null,
@@ -4619,6 +4878,15 @@
   "princess theradras": null,
   "princess theradras in maraudon": null,
   "principal game designer kris zierhut": null,
+  "prismatic aegis": {
+    "name": "Prismatic Aegis",
+    "type": "spell",
+    "kind": "spell",
+    "class": null,
+    "icon": "spell_arcane_arcaneresilience"
+  },
+  "prismatic aegis absorb": null,
+  "prismatic afflictions": null,
   "probably": null,
   "procs": null,
   "profession": null,
@@ -4701,6 +4969,7 @@
   },
   "ragefire chasm": null,
   "raging blows": null,
+  "raging rumblers": null,
   "raid adjustments": null,
   "raid and party": null,
   "raid frame manager": null,
@@ -4737,6 +5006,7 @@
   "ranks": null,
   "ranks of imp's firebolt": null,
   "rare": null,
+  "rather": null,
   "rattlegore": null,
   "ravage": {
     "name": "Ravage",
@@ -4745,6 +5015,15 @@
   },
   "ravage and pounce": null,
   "ravage: weapon": null,
+  "ravish": {
+    "name": "Ravish",
+    "type": "spell",
+    "kind": "spell",
+    "class": null,
+    "icon": "inv_misc_crop_01"
+  },
+  "ravus": null,
+  "ravus and darlissa": null,
   "raw winter squid": {
     "name": "Raw Winter Squid",
     "type": "item",
@@ -4822,6 +5101,14 @@
   },
   "redridge mountains": null,
   "reduces": null,
+  "redued": null,
+  "reeking miasma": {
+    "name": "Reeking Miasma",
+    "type": "spell",
+    "kind": "spell",
+    "class": null,
+    "icon": "ability_creature_poison_01"
+  },
   "reflect": null,
   "reflection": {
     "name": "Reflection",
@@ -4968,6 +5255,13 @@
     "icon": "ability_druid_lunarguidance"
   },
   "revoke": null,
+  "ricochet": {
+    "name": "Ricochet",
+    "type": "spell",
+    "kind": "spell",
+    "class": null,
+    "icon": "inv_ability_darkrangerhunter_blackarrow"
+  },
   "ride": null,
   "ridgeshade lurkers": null,
   "riding skill": null,
@@ -5030,10 +5324,25 @@
     "type": "spell",
     "icon": "spell_shadow_teleport"
   },
+  "rootbound agony": {
+    "name": "Rootbound Agony",
+    "type": "spell",
+    "kind": "spell",
+    "class": null,
+    "icon": "inv_misc_root_02"
+  },
   "roots": null,
   "row": null,
   "row of the holy tree": null,
   "rt": null,
+  "ruination": {
+    "name": "Ruination",
+    "type": "spell",
+    "kind": "spell",
+    "class": null,
+    "icon": "ability_creature_cursed_03"
+  },
+  "ruinic tempest": null,
   "ruinous blight": null,
   "ruins of lordaeron": null,
   "runecloth": {
@@ -5047,6 +5356,13 @@
     "name": "Runed Golden Rod",
     "type": "item",
     "icon": "inv_staff_10"
+  },
+  "runic tempest": {
+    "name": "Runic Tempest",
+    "type": "spell",
+    "kind": "spell",
+    "class": null,
+    "icon": "spell_mage_nethertempest"
   },
   "running classes": null,
   "rupture": {
@@ -5219,6 +5535,13 @@
   "sentinel lynessa duskblossom": null,
   "serpent sting: attack power": null,
   "serpentbloom snakes": null,
+  "serrated barb": {
+    "name": "Serrated Barb",
+    "type": "spell",
+    "kind": "spell",
+    "class": null,
+    "icon": "ability_hunter_barbedshot"
+  },
   "serrated blades": {
     "name": "Serrated Blades",
     "type": "spell",
@@ -5362,6 +5685,13 @@
     "icon": "spell_nature_wispheal"
   },
   "shocks": null,
+  "shoot": {
+    "name": "Shoot",
+    "type": "spell",
+    "kind": "spell",
+    "class": null,
+    "icon": "ability_shootwand"
+  },
   "short story": null,
   "shortened": null,
   "shot: base": null,
@@ -5382,7 +5712,21 @@
     "class": "druid",
     "icon": "spell_shadow_vampiricaura"
   },
+  "shriek": {
+    "name": "Shriek",
+    "type": "spell",
+    "kind": "spell",
+    "class": null,
+    "icon": "spell_shadow_deathsembrace"
+  },
   "shrieklings of zephras": null,
+  "shrouding bolt": {
+    "name": "Shrouding Bolt",
+    "type": "spell",
+    "kind": "spell",
+    "class": null,
+    "icon": "spell_shadow_shadowbolt"
+  },
   "si": null,
   "sides: swaps": null,
   "significantly": null,
@@ -5401,6 +5745,7 @@
     "class": null,
     "icon": "inv_fabric_silk_01"
   },
+  "silken tombs": null,
   "simple flour": {
     "name": "Simple Flour",
     "type": "item",
@@ -5509,6 +5854,7 @@
   "snow giant frost nova": null,
   "snow giant frostbolt volley": null,
   "snow leopard prowler": null,
+  "snowballs": null,
   "snowtalon": null,
   "so": null,
   "sodapoppin": null,
@@ -5520,6 +5866,7 @@
     "class": "hunter",
     "icon": "ability_vehicle_sonicshockwave"
   },
+  "sonya darkhallow": null,
   "sootfur": null,
   "sorcerer's fireball": null,
   "sothos": null,
@@ -5632,6 +5979,13 @@
     "type": "spell",
     "icon": "spell_arcane_blink"
   },
+  "spore explosion": {
+    "name": "Spore Explosion",
+    "type": "spell",
+    "kind": "spell",
+    "class": null,
+    "icon": "inv_helm_armor_fungarian_d_01_red"
+  },
   "sprint": {
     "name": "Sprint",
     "type": "spell",
@@ -5671,6 +6025,14 @@
     "icon": "spell_arcane_starfire"
   },
   "starshards and penance": null,
+  "starsong's astral influence": null,
+  "starsurge": {
+    "name": "Starsurge",
+    "type": "spell",
+    "kind": "ability",
+    "class": "druid",
+    "icon": "spell_arcane_arcane03"
+  },
   "starter guide: welcome to world of warcraft: forever": null,
   "starts in the wow portal room": null,
   "stats": {
@@ -5715,6 +6077,13 @@
   },
   "stonetalon mountains": null,
   "storm crystals": null,
+  "storm leap": {
+    "name": "Storm Leap",
+    "type": "spell",
+    "kind": "spell",
+    "class": null,
+    "icon": "ability_thunderking_thunderstruck"
+  },
   "stormshroud armor": {
     "name": "Stormshroud Armor",
     "type": "item",
@@ -5731,6 +6100,7 @@
   "stormwind and orgrimmar": null,
   "stormwind cathedral": null,
   "stormwind crier": null,
+  "stormwraith": null,
   "stratholme": null,
   "stratholme and eastern plaguelands": null,
   "strength of earth totem": {
@@ -5762,6 +6132,13 @@
   "stun and charm": null,
   "stutter-stepping": null,
   "subjective": null,
+  "subjugated": {
+    "name": "Subjugated",
+    "type": "spell",
+    "kind": "spell",
+    "class": null,
+    "icon": "spell_shadow_enslavedemon"
+  },
   "subtlety: this": null,
   "succubus": null,
   "succubus and incubus": null,
@@ -5874,6 +6251,7 @@
   },
   "system in world of warcraft": null,
   "tab targeting": null,
+  "taelan": null,
   "taillasher eggs": null,
   "tailoring": {
     "name": "Tailoring",
@@ -6016,6 +6394,13 @@
     "icon": "ability_rogue_rupture"
   },
   "thousand needles": null,
+  "thrash": {
+    "name": "Thrash",
+    "type": "spell",
+    "kind": "spell",
+    "class": null,
+    "icon": "ability_ghoulfrenzy"
+  },
   "threat": {
     "name": "Threat",
     "type": "spell",
@@ -6056,6 +6441,8 @@
   "time zone": null,
   "timmy the cruel": null,
   "tipsoutbaby": null,
+  "tirion": null,
+  "tirion in eastern plaguelands": null,
   "titan relic": {
     "name": "Titan Relic",
     "type": "item",
@@ -6068,6 +6455,13 @@
   "tooltip": null,
   "tooltip of life tap": null,
   "toron rockhoof": null,
+  "tortured mind": {
+    "name": "Tortured Mind",
+    "type": "spell",
+    "kind": "spell",
+    "class": null,
+    "icon": "spell_shadow_possession"
+  },
   "total": null,
   "totem of the maelstrom": {
     "name": "Totem of the Maelstrom",
@@ -6106,6 +6500,7 @@
     "class": "shaman",
     "icon": "spell_shaman_totemrecall"
   },
+  "totemics' fire nova": null,
   "touch of the grave": {
     "name": "Touch of the Grave",
     "type": "spell",
@@ -6119,6 +6514,7 @@
     "icon": "spell_holy_devotion"
   },
   "traced shadows": null,
+  "tracker stillwind": null,
   "trade": null,
   "train": null,
   "training": null,
@@ -6148,6 +6544,7 @@
     "class": "druid",
     "icon": "ability_druid_travelform"
   },
+  "treant": null,
   "treants": null,
   "trial by fire": {
     "name": "Trial by Fire",
@@ -6223,6 +6620,20 @@
   },
   "ubrs": null,
   "uldaman": null,
+  "umbral expulsion": {
+    "name": "Umbral Expulsion",
+    "type": "spell",
+    "kind": "spell",
+    "class": null,
+    "icon": "spell_shadow_seedofdestruction"
+  },
+  "umbral mark": {
+    "name": "Umbral Mark",
+    "type": "spell",
+    "kind": "spell",
+    "class": null,
+    "icon": "spell_shadow_mindtwisting"
+  },
   "unarmed weapon": null,
   "unbridled rage": null,
   "unbridled wrath": {
@@ -6271,6 +6682,7 @@
     "type": "spell",
     "icon": "spell_holy_blessedresillience"
   },
+  "unstable amethyst periodic": null,
   "unstable magic": null,
   "unstable package": null,
   "unyielding faith": {
@@ -6284,7 +6696,9 @@
   "ursula deline": null,
   "use compact action bar": null,
   "users": null,
+  "vaelorian": null,
   "vaelorian in hyjal summit": null,
+  "vaelorian melee": null,
   "valanaar": null,
   "vale screamers": null,
   "valthalak laid to rest": null,
@@ -6307,6 +6721,13 @@
   "venom-dripping": null,
   "venture": null,
   "venture co": null,
+  "vicious bite": {
+    "name": "Vicious Bite",
+    "type": "spell",
+    "kind": "spell",
+    "class": null,
+    "icon": "ability_racial_cannibalize"
+  },
   "victory rush": {
     "name": "Victory Rush",
     "type": "spell",
@@ -6404,6 +6825,7 @@
   "warcraft: forever- the future of skyborne visual updates": null,
   "warlock voidwalkers": null,
   "warmasters": null,
+  "warrior enrage": null,
   "warriors' dual wield specialization": null,
   "warsong gulch": null,
   "watch forging forever": null,
@@ -6459,8 +6881,10 @@
   "welcome to the world of warcraft": null,
   "welcome to the wow": null,
   "welcome to world of warcraft: forever": null,
+  "well of sorrow": null,
   "well-fed": null,
   "werg thickblade": null,
+  "western plaguelands": null,
   "westfall": null,
   "wetlands": null,
   "whether": null,
@@ -6504,6 +6928,14 @@
   },
   "wild growth: now": null,
   "wild king": null,
+  "wild slash": {
+    "name": "Wild Slash",
+    "type": "spell",
+    "kind": "spell",
+    "class": null,
+    "icon": "inv_sword_1h_nature_d_01"
+  },
+  "wild spirit": null,
   "wild spirits": null,
   "wild: the": null,
   "wildflowers": null,
@@ -6547,6 +6979,13 @@
   "witch doctor ti'ik": null,
   "witch doctor zum'rah": null,
   "with devs": null,
+  "wither": {
+    "name": "Wither",
+    "type": "spell",
+    "kind": "spell",
+    "class": null,
+    "icon": "spell_druid_swarm"
+  },
   "witherbark mallet": {
     "name": "Witherbark Mallet",
     "type": "item",
@@ -6597,6 +7036,13 @@
   },
   "wrath": null,
   "wrathvine": null,
+  "writhing agony": {
+    "name": "Writhing Agony",
+    "type": "spell",
+    "kind": "spell",
+    "class": null,
+    "icon": "spell_warlock_soulburn"
+  },
   "xaryu": null,
   "xizzer fizzbolt": null,
   "xizzix in booty bay": null,
