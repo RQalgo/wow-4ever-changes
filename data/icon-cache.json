@@ -192,6 +192,7 @@
     "icon": "ability_mage_netherwindpresence"
   },
   "archival panel": null,
+  "archmage xylem": null,
   "area of effect": null,
   "arena grand master": {
     "name": "Arena Grand Master",
@@ -368,6 +369,13 @@
     "icon": "inv_shield_04"
   },
   "bat": null,
+  "bat hachee": {
+    "name": "Bat Hachee",
+    "type": "item",
+    "kind": "item",
+    "class": null,
+    "icon": "inv_misc_food_115_condorsoup"
+  },
   "battle for alterac valley": null,
   "battle for the darkspear islands in world of warcraft": null,
   "battle shout": {
@@ -387,6 +395,13 @@
   "battleground marks of honor": null,
   "battlegrounds": null,
   "bear": null,
+  "bear bruscitti": {
+    "name": "Bear Bruscitti",
+    "type": "item",
+    "kind": "item",
+    "class": null,
+    "icon": "inv_misc_food_legion_fighterchow"
+  },
   "bear form": {
     "name": "Bear Form",
     "type": "spell",
@@ -444,6 +459,7 @@
   "beta special": null,
   "beyond": null,
   "bind": null,
+  "bind-on-pickup: soaring pamplona": null,
   "binding heal": {
     "name": "Binding Heal",
     "type": "spell",
@@ -466,6 +482,13 @@
     "icon": "inv_misc_shadowegg"
   },
   "black drake": null,
+  "black lotus": {
+    "name": "Black Lotus",
+    "type": "item",
+    "kind": "item",
+    "class": null,
+    "icon": "inv_misc_herb_blacklotus"
+  },
   "black silk pack": {
     "name": "Black Silk Pack",
     "type": "item",
@@ -794,6 +817,13 @@
     "type": "spell",
     "icon": "inv_camelot_camping_campbenefits"
   },
+  "camp chair": {
+    "name": "Camp Chair",
+    "type": "item",
+    "kind": "item",
+    "class": null,
+    "icon": "inv_crate_01"
+  },
   "camp taurajo": null,
   "camp taurajo to thunder bluff": null,
   "campfire": {
@@ -923,6 +953,8 @@
   "chill: redesigned": null,
   "chromatic elite guards": null,
   "cinder": null,
+  "cities": null,
+  "cities and strongholds": null,
   "city of dalaran": null,
   "claim your world of warcraft": null,
   "clam chowder": {
@@ -942,6 +974,7 @@
   "class": null,
   "class deep dives": null,
   "classes": null,
+  "classic anniversary": null,
   "classic designer tim jones": null,
   "claw": {
     "name": "Claw",
@@ -1055,6 +1088,7 @@
   },
   "connected to shifting power": null,
   "connected to shredding attacks": null,
+  "conquerer of the deeps": null,
   "consecration": {
     "name": "Consecration",
     "type": "spell",
@@ -1101,7 +1135,9 @@
     "type": "spell",
     "icon": "spell_shadow_abominationexplosion"
   },
+  "cosmetic": null,
   "costs": null,
+  "council of thorns": null,
   "countdown to classic": null,
   "counterattack": {
     "name": "Counterattack",
@@ -1109,6 +1145,13 @@
     "kind": "talent",
     "class": "hunter",
     "icon": "ability_warrior_challange"
+  },
+  "counterspell": {
+    "name": "Counterspell",
+    "type": "spell",
+    "kind": "ability",
+    "class": "mage",
+    "icon": "spell_frost_iceshock"
   },
   "coup": {
     "name": "Coup",
@@ -1288,6 +1331,13 @@
     "icon": "spell_holy_powerinfusion_shadow"
   },
   "darkmoon": null,
+  "darkmoon card: heroism": {
+    "name": "Darkmoon Card: Heroism",
+    "type": "item",
+    "kind": "item",
+    "class": null,
+    "icon": "inv_misc_ticket_tarot_heroism_01"
+  },
   "darkmoon faire": null,
   "darkmoon faire decks": null,
   "darkshire": null,
@@ -1312,6 +1362,7 @@
   "dawn and dusk": null,
   "dawn quartermaster miranda breechlock": null,
   "dead legacy talent": null,
+  "dead winter revelers": null,
   "deadly poison": {
     "name": "Deadly Poison",
     "type": "spell",
@@ -1971,6 +2022,7 @@
   },
   "elwynn forest": null,
   "embrace healing": null,
+  "emerald antechamber": null,
   "emerald lightning": {
     "name": "Emerald Lightning",
     "type": "spell",
@@ -2142,6 +2194,7 @@
     "class": null,
     "icon": "inv_staff_08"
   },
+  "fallen warden": null,
   "fan of knives": {
     "name": "Fan of Knives",
     "type": "spell",
@@ -2324,6 +2377,7 @@
     "class": "shaman",
     "icon": "spell_fire_flametounge"
   },
+  "flank": null,
   "flash heal": {
     "name": "Flash Heal",
     "type": "spell",
@@ -2437,6 +2491,7 @@
   "form only": null,
   "form: the": null,
   "formula: enchant boots": null,
+  "formula: enchant bracer": null,
   "forsaken": null,
   "forum right this way": null,
   "found": null,
@@ -2671,6 +2726,7 @@
     "icon": "inv_gauntlets_06"
   },
   "gnolls": null,
+  "gnome": null,
   "gnome engineer's renewal gift": {
     "name": "Gnome Engineer's Renewal Gift",
     "type": "item",
@@ -2780,6 +2836,13 @@
     "class": null,
     "icon": "inv_misc_bag_07_green"
   },
+  "green winter hat": {
+    "name": "Green Winter Hat",
+    "type": "item",
+    "kind": "item",
+    "class": null,
+    "icon": "inv_helmet_68"
+  },
   "green woolen bag": {
     "name": "Green Woolen Bag",
     "type": "item",
@@ -2866,6 +2929,7 @@
     "class": "priest",
     "icon": "spell_holy_heal"
   },
+  "healing ala'ro": null,
   "healing potions": null,
   "healing stream": {
     "name": "Healing Stream",
@@ -2984,6 +3048,7 @@
   "high order skyborne": null,
   "high warlord": null,
   "high-definition druid": null,
+  "high-level": null,
   "highlord bolvar fordragon": null,
   "hillsbrad foothills": null,
   "hit chance": null,
@@ -3699,6 +3764,7 @@
   "legacy perk": null,
   "legacy perk the quick": null,
   "legacy perk the quick and the dead": null,
+  "legacy point": null,
   "legacy points": null,
   "legacy system": null,
   "legacy system in world of warcraft": null,
@@ -4608,6 +4674,13 @@
     "class": null,
     "icon": "inv_scroll_06"
   },
+  "pattern: pants of conviction": {
+    "name": "Pattern: Pants of Conviction",
+    "type": "item",
+    "kind": "item",
+    "class": null,
+    "icon": "inv_scroll_04"
+  },
   "pattern: stormshroud pants": {
     "name": "Pattern: Stormshroud Pants",
     "type": "item",
@@ -4751,6 +4824,7 @@
     "class": "rogue",
     "icon": "trade_brewpoison"
   },
+  "poivre": null,
   "poll frames": null,
   "polymorph": {
     "name": "Polymorph",
@@ -4976,6 +5050,13 @@
   "raid items update incoming": null,
   "raid overview": null,
   "raid sizes": null,
+  "rain of fire": {
+    "name": "Rain of Fire",
+    "type": "spell",
+    "kind": "ability",
+    "class": "warlock",
+    "icon": "spell_shadow_rainoffire"
+  },
   "rake": {
     "name": "Rake",
     "type": "spell",
@@ -5005,6 +5086,13 @@
   },
   "ranks": null,
   "ranks of imp's firebolt": null,
+  "raptor riding": {
+    "name": "Raptor Riding",
+    "type": "spell",
+    "kind": "spell",
+    "class": null,
+    "icon": "spell_nature_swiftness"
+  },
   "rare": null,
   "rather": null,
   "rattlegore": null,
@@ -5085,6 +5173,13 @@
     "kind": "item",
     "class": null,
     "icon": "inv_misc_bag_10_red"
+  },
+  "red winter hat": {
+    "name": "Red Winter Hat",
+    "type": "item",
+    "kind": "item",
+    "class": null,
+    "icon": "inv_helmet_67"
   },
   "red woolen bag": {
     "name": "Red Woolen Bag",
@@ -5441,6 +5536,13 @@
     "class": null,
     "icon": "inv_misc_monsterhead_04"
   },
+  "savory turtle stew": {
+    "name": "Savory Turtle Stew",
+    "type": "item",
+    "kind": "item",
+    "class": null,
+    "icon": "inv_misc_food_cooked_braisedturtle"
+  },
   "savory whimsyfin delight": {
     "name": "Savory Whimsyfin Delight",
     "type": "spell",
@@ -5487,6 +5589,7 @@
     "type": "spell",
     "icon": "spell_shadow_chilltouch"
   },
+  "seal of armorsmithing": null,
   "seal of command": {
     "name": "Seal of Command",
     "type": "spell",
@@ -5857,6 +5960,13 @@
   "snowballs": null,
   "snowtalon": null,
   "so": null,
+  "soaring pamplona": {
+    "name": "Soaring Pamplona",
+    "type": "item",
+    "kind": "item",
+    "class": null,
+    "icon": "inv_misc_food_meat_cooked_05"
+  },
   "sodapoppin": null,
   "soft targeting": null,
   "sonic blast": {
@@ -6119,6 +6229,7 @@
   },
   "strikes: moved": null,
   "strikes: this": null,
+  "strongholds": null,
   "study": {
     "name": "Study",
     "type": "spell",
@@ -6719,6 +6830,13 @@
   },
   "venom": null,
   "venom-dripping": null,
+  "venomhide ravasaur": {
+    "name": "Venomhide Ravasaur",
+    "type": "spell",
+    "kind": "spell",
+    "class": null,
+    "icon": "ability_mount_raptor"
+  },
   "venture": null,
   "venture co": null,
   "vicious bite": {
@@ -6957,6 +7075,7 @@
   },
   "windfury-friendly": null,
   "windshaper skyborne": null,
+  "winter revelers": null,
   "winter's chill": {
     "name": "Winter's Chill",
     "type": "spell",
@@ -6975,6 +7094,13 @@
     "icon": "inv_potion_92"
   },
   "winterspring": null,
+  "winterspring frostsaber": {
+    "name": "Winterspring Frostsaber",
+    "type": "spell",
+    "kind": "spell",
+    "class": null,
+    "icon": "ability_mount_pinktiger"
+  },
   "wisp form": null,
   "witch doctor ti'ik": null,
   "witch doctor zum'rah": null,

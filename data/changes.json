@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T05:42:24Z",
+  "generatedAt": "2026-12-18T09:25:50Z",
   "source": {
     "title": "WoW: Forever Hotfixes",
     "url": "https://news.blizzard.com/en-us/article/24315281"
@@ -22,6 +22,607 @@
     }
   ],
   "days": [
+    {
+      "date": "2026-12-17",
+      "kind": "hotfix",
+      "title": null,
+      "sourceUrl": "https://news.blizzard.com/en-us/article/24315281",
+      "label": "December 17, 2026",
+      "changes": [
+        {
+          "id": "2026-12-17-001",
+          "scope": "general",
+          "category": "Camping",
+          "class": null,
+          "spec": null,
+          "group": null,
+          "text": "Fixed an issue where Leader of the Pack and Moonkin Aura were stacking with the Camp Chair camping buff.",
+          "notes": [],
+          "subjects": [
+            {
+              "name": "Leader of the Pack",
+              "type": "spell",
+              "kind": "talent",
+              "class": "druid",
+              "tree": "feral",
+              "icon": "spell_nature_unyeildingstamina",
+              "source": "client",
+              "verified": true
+            },
+            {
+              "name": "Moonkin Aura",
+              "type": "spell",
+              "kind": "ability",
+              "class": "druid",
+              "tree": "balance",
+              "icon": "spell_nature_moonglow",
+              "source": "client",
+              "verified": true
+            },
+            {
+              "name": "Camp Chair",
+              "type": "spell",
+              "kind": "spell",
+              "class": null,
+              "tree": null,
+              "icon": "inv_crate_01",
+              "source": "client",
+              "verified": true
+            }
+          ],
+          "tags": [
+            "class:druid",
+            "spec:druid/feral",
+            "talent",
+            "bugfix"
+          ]
+        },
+        {
+          "id": "2026-12-17-002",
+          "scope": "class",
+          "category": "Classes",
+          "class": "mage",
+          "spec": "arcane",
+          "group": null,
+          "text": "Arcane Wrath now correctly benefits from the Gnome racial Eureka! and the Arcane Subtlety talent.",
+          "notes": [],
+          "subjects": [
+            {
+              "name": "Arcane Wrath",
+              "type": "spell",
+              "kind": "talent",
+              "class": "mage",
+              "tree": "arcane",
+              "icon": "ability_mage_netherwindpresence",
+              "source": "client",
+              "verified": true
+            }
+          ],
+          "tags": [
+            "class:mage",
+            "spec:mage/arcane",
+            "talent"
+          ]
+        },
+        {
+          "id": "2026-12-17-003",
+          "scope": "class",
+          "category": "Classes",
+          "class": "mage",
+          "spec": "arcane",
+          "group": null,
+          "text": "Counterspell now correctly benefits from the Arcane Subtlety talent.",
+          "notes": [],
+          "subjects": [
+            {
+              "name": "Counterspell",
+              "type": "spell",
+              "kind": "ability",
+              "class": "mage",
+              "tree": "arcane",
+              "icon": "spell_frost_iceshock",
+              "source": "client",
+              "verified": true
+            }
+          ],
+          "tags": [
+            "class:mage",
+            "spec:mage/arcane",
+            "talent"
+          ]
+        },
+        {
+          "id": "2026-12-17-004",
+          "scope": "class",
+          "category": "Classes",
+          "class": "warlock",
+          "spec": null,
+          "group": null,
+          "text": "Fixed an issue where Rain of Fire's channel was benefitting from Haste.",
+          "notes": [],
+          "subjects": [
+            {
+              "name": "Rain of Fire",
+              "type": "spell",
+              "kind": "ability",
+              "class": "warlock",
+              "tree": "destruction",
+              "icon": "spell_shadow_rainoffire",
+              "source": "client",
+              "verified": true
+            }
+          ],
+          "tags": [
+            "class:warlock",
+            "bugfix"
+          ]
+        },
+        {
+          "id": "2026-12-17-005",
+          "scope": "general",
+          "category": "Dungeons and Raids",
+          "class": null,
+          "spec": null,
+          "group": "The Barrow Deeps",
+          "text": "Players who die inside the Barrow Deeps raid instance may now speak with a ghostly Fallen Warden near the Winterspring entrance while in ghost form to teleport their spirit to the Mount Hyjal entrance.",
+          "notes": [],
+          "subjects": [],
+          "tags": [
+            "dungeons"
+          ]
+        },
+        {
+          "id": "2026-12-17-006",
+          "scope": "general",
+          "category": "Dungeons and Raids",
+          "class": null,
+          "spec": null,
+          "group": "The Barrow Deeps",
+          "text": "Fixed a bug that prevented Conquerer of the Deeps credit from being granted to players upon killing Del’lynar Songwood and Sonya Darkhallow.",
+          "notes": [],
+          "subjects": [],
+          "tags": [
+            "bugfix"
+          ]
+        },
+        {
+          "id": "2026-12-17-007",
+          "scope": "general",
+          "category": "Dungeons and Raids",
+          "class": null,
+          "spec": null,
+          "group": "The Barrow Deeps",
+          "text": "Developers’ notes: With this fix, affected players should now have credit for the previous completion of the raid, but will only receive the expected Legacy Point with their next successful completion of Barrow Deeps.",
+          "notes": [],
+          "subjects": [],
+          "tags": [
+            "other"
+          ]
+        },
+        {
+          "id": "2026-12-17-008",
+          "scope": "general",
+          "category": "Dungeons and Raids",
+          "class": null,
+          "spec": null,
+          "group": "Hyjal Summit › Elder Minderel",
+          "text": "Healing Ala'ro will now begin the encounter.",
+          "notes": [],
+          "subjects": [],
+          "tags": [
+            "other"
+          ]
+        },
+        {
+          "id": "2026-12-17-009",
+          "scope": "general",
+          "category": "Dungeons and Raids",
+          "class": null,
+          "spec": null,
+          "group": "Hyjal Summit › Council of Thorns",
+          "text": "The Council of Thorns will now reset when leaving the Emerald Antechamber.",
+          "notes": [],
+          "subjects": [],
+          "tags": [
+            "other"
+          ]
+        },
+        {
+          "id": "2026-12-17-010",
+          "scope": "general",
+          "category": "Dungeons and Raids",
+          "class": null,
+          "spec": null,
+          "group": "Hyjal Summit › Anara Chillwind",
+          "text": "Anara Chillwind will now reset when leaving her encounter space.",
+          "notes": [],
+          "subjects": [],
+          "tags": [
+            "other"
+          ]
+        },
+        {
+          "id": "2026-12-17-011",
+          "scope": "general",
+          "category": "Dungeons and Raids",
+          "class": null,
+          "spec": null,
+          "group": "Hyjal Summit › Nythus",
+          "text": "Reverted yesterday’s change to Crushing Brambles damage.",
+          "notes": [
+            "Developers’ notes: This hotfix did not work as intended, so we’ve removed it entirely."
+          ],
+          "subjects": [
+            {
+              "name": "Crushing Brambles",
+              "type": "spell",
+              "kind": "spell",
+              "class": null,
+              "tree": null,
+              "icon": "spell_nature_stranglevines",
+              "source": "client",
+              "verified": true
+            }
+          ],
+          "tags": [
+            "other"
+          ]
+        },
+        {
+          "id": "2026-12-17-012",
+          "scope": "general",
+          "category": "Dungeons and Raids",
+          "class": null,
+          "spec": null,
+          "group": "Hyjal Summit › Nythus › The Wild King",
+          "text": "Developers’ notes: Yesterday, we indicated that a hotfix reduced the Wild King's health by 60%. This was a typo and the reduction of 40% was what was intended.",
+          "notes": [],
+          "subjects": [],
+          "tags": [
+            "other"
+          ]
+        },
+        {
+          "id": "2026-12-17-013",
+          "scope": "general",
+          "category": "Holidays",
+          "class": null,
+          "spec": null,
+          "group": "The Feast of Winter’s Veil",
+          "text": "Red Winter Hat and Green Winter Hat are now Cosmetic (was Cloth), enabling all classes to place the festive spirit on their heads.",
+          "notes": [],
+          "subjects": [
+            {
+              "name": "Red Winter Hat",
+              "type": "item",
+              "kind": "item",
+              "class": null,
+              "tree": null,
+              "icon": "inv_helmet_67",
+              "source": "client",
+              "verified": true
+            },
+            {
+              "name": "Green Winter Hat",
+              "type": "item",
+              "kind": "item",
+              "class": null,
+              "tree": null,
+              "icon": "inv_helmet_68",
+              "source": "client",
+              "verified": true
+            }
+          ],
+          "tags": [
+            "items"
+          ]
+        },
+        {
+          "id": "2026-12-17-014",
+          "scope": "general",
+          "category": "Holidays",
+          "class": null,
+          "spec": null,
+          "group": "The Feast of Winter’s Veil",
+          "text": "Winter Revelers should no longer mysteriously transform into un-festive humans when slain.",
+          "notes": [],
+          "subjects": [],
+          "tags": [
+            "other"
+          ]
+        },
+        {
+          "id": "2026-12-17-015",
+          "scope": "general",
+          "category": "Holidays",
+          "class": null,
+          "spec": null,
+          "group": "The Feast of Winter’s Veil",
+          "text": "Dead Winter Revelers no longer spread holiday cheer when kissed under the mistletoe.",
+          "notes": [],
+          "subjects": [],
+          "tags": [
+            "other"
+          ]
+        },
+        {
+          "id": "2026-12-17-016",
+          "scope": "general",
+          "category": "Items",
+          "class": null,
+          "spec": null,
+          "group": null,
+          "text": "Fixed an issue where Darkmoon Card: Heroism was gaining its bonus chance to activate in Cities and Strongholds at all times.",
+          "notes": [],
+          "subjects": [
+            {
+              "name": "Darkmoon Card: Heroism",
+              "type": "item",
+              "kind": "item",
+              "class": null,
+              "tree": null,
+              "icon": "inv_misc_ticket_tarot_heroism_01",
+              "source": "client",
+              "verified": true
+            }
+          ],
+          "tags": [
+            "bugfix",
+            "items"
+          ]
+        },
+        {
+          "id": "2026-12-17-017",
+          "scope": "general",
+          "category": "Mounts",
+          "class": null,
+          "spec": null,
+          "group": null,
+          "text": "Venomhide Ravasaur no longer requires Raptor Riding, matching the Winterspring Frostsaber.",
+          "notes": [],
+          "subjects": [
+            {
+              "name": "Venomhide Ravasaur",
+              "type": "spell",
+              "kind": "spell",
+              "class": null,
+              "tree": null,
+              "icon": "ability_mount_raptor",
+              "source": "client",
+              "verified": true
+            },
+            {
+              "name": "Raptor Riding",
+              "type": "spell",
+              "kind": "spell",
+              "class": null,
+              "tree": null,
+              "icon": "spell_nature_swiftness",
+              "source": "client",
+              "verified": true
+            },
+            {
+              "name": "Winterspring Frostsaber",
+              "type": "spell",
+              "kind": "spell",
+              "class": null,
+              "tree": null,
+              "icon": "ability_mount_pinktiger",
+              "source": "client",
+              "verified": true
+            }
+          ],
+          "tags": [
+            "other"
+          ]
+        },
+        {
+          "id": "2026-12-17-018",
+          "scope": "general",
+          "category": "Mounts",
+          "class": null,
+          "spec": null,
+          "group": null,
+          "text": "Venomhide Ravasaur now has a cast time of 3 seconds, matching other mounts.",
+          "notes": [],
+          "subjects": [
+            {
+              "name": "Venomhide Ravasaur",
+              "type": "spell",
+              "kind": "spell",
+              "class": null,
+              "tree": null,
+              "icon": "ability_mount_raptor",
+              "source": "client",
+              "verified": true
+            }
+          ],
+          "tags": [
+            "other"
+          ]
+        },
+        {
+          "id": "2026-12-17-019",
+          "scope": "general",
+          "category": "Professions",
+          "class": null,
+          "spec": null,
+          "group": "Reagents",
+          "text": "Developers’ notes: We’ve made the following updates to decrease the prices and increase the availability of desirable consumables for players taking on high-level content. We’re primarily employing techniques previously used successfully in Classic Anniversary (increased chances to receive Black Lotus) and Season of Discovery (increased herbs-per-node).",
+          "notes": [],
+          "subjects": [],
+          "tags": [
+            "professions"
+          ]
+        },
+        {
+          "id": "2026-12-17-020",
+          "scope": "general",
+          "category": "Professions",
+          "class": null,
+          "spec": null,
+          "group": "Reagents",
+          "text": "The average number of herbs harvested per node has been increased by 100%. This does not apply to scarce resources or special resources that are specific to a zone or quest.",
+          "notes": [],
+          "subjects": [],
+          "tags": [
+            "professions",
+            "quests"
+          ]
+        },
+        {
+          "id": "2026-12-17-021",
+          "scope": "general",
+          "category": "Professions",
+          "class": null,
+          "spec": null,
+          "group": "Reagents",
+          "text": "High-level herbs (Gromsblood, Golden Sansam, Dreamfoil, Mountain Silversage, Plaguebloom, Icecap, Black Lotus, Demonsage, and Marefoil) have a 1-3% chance to also contain 1 bonus Black Lotus.",
+          "notes": [],
+          "subjects": [
+            {
+              "name": "Black Lotus",
+              "type": "item",
+              "kind": "item",
+              "class": null,
+              "tree": null,
+              "icon": "inv_misc_herb_blacklotus",
+              "source": "client",
+              "verified": true
+            }
+          ],
+          "tags": [
+            "items",
+            "professions"
+          ]
+        },
+        {
+          "id": "2026-12-17-022",
+          "scope": "general",
+          "category": "Professions",
+          "class": null,
+          "spec": null,
+          "group": "Reagents",
+          "text": "All enemies that drop food, mana potions, and healing potions now drop mana potions twice as often and food somewhat less often.",
+          "notes": [],
+          "subjects": [],
+          "tags": [
+            "professions"
+          ]
+        },
+        {
+          "id": "2026-12-17-023",
+          "scope": "general",
+          "category": "Professions",
+          "class": null,
+          "spec": null,
+          "group": "Cooking",
+          "text": "The following recipes now sell for 5 silver and are no longer Bind-on-Pickup: Soaring Pamplona, Bat Hachee, Savory Turtle Stew, Flank au Poivre, Bear Bruscitti, Swiftstrike Steak, Prehistoric Pulled Raptor, Clam Linguine.",
+          "notes": [],
+          "subjects": [
+            {
+              "name": "Soaring Pamplona",
+              "type": "item",
+              "kind": "item",
+              "class": null,
+              "tree": null,
+              "icon": "inv_misc_food_meat_cooked_05",
+              "source": "client",
+              "verified": true
+            },
+            {
+              "name": "Bat Hachee",
+              "type": "item",
+              "kind": "item",
+              "class": null,
+              "tree": null,
+              "icon": "inv_misc_food_115_condorsoup",
+              "source": "client",
+              "verified": true
+            },
+            {
+              "name": "Savory Turtle Stew",
+              "type": "item",
+              "kind": "item",
+              "class": null,
+              "tree": null,
+              "icon": "inv_misc_food_cooked_braisedturtle",
+              "source": "client",
+              "verified": true
+            },
+            {
+              "name": "Bear Bruscitti",
+              "type": "item",
+              "kind": "item",
+              "class": null,
+              "tree": null,
+              "icon": "inv_misc_food_legion_fighterchow",
+              "source": "client",
+              "verified": true
+            }
+          ],
+          "tags": [
+            "items",
+            "professions"
+          ]
+        },
+        {
+          "id": "2026-12-17-024",
+          "scope": "general",
+          "category": "Professions",
+          "class": null,
+          "spec": null,
+          "group": "Enchanting",
+          "text": "Formula: Enchant Bracer - Agility is no longer Bind-on-Pickup.",
+          "notes": [],
+          "subjects": [],
+          "tags": [
+            "professions"
+          ]
+        },
+        {
+          "id": "2026-12-17-025",
+          "scope": "general",
+          "category": "Professions",
+          "class": null,
+          "spec": null,
+          "group": "Tailoring",
+          "text": "Pattern: Pants of Conviction now correctly requires the quest \"Friendly Advice\" to be completed to purchase when redeeming a Seal of Armorsmithing (was the Gloves Specialization unlocked later).",
+          "notes": [],
+          "subjects": [
+            {
+              "name": "Pattern: Pants of Conviction",
+              "type": "item",
+              "kind": "item",
+              "class": null,
+              "tree": null,
+              "icon": "inv_scroll_04",
+              "source": "client",
+              "verified": true
+            }
+          ],
+          "tags": [
+            "items",
+            "professions",
+            "quests"
+          ]
+        },
+        {
+          "id": "2026-12-17-026",
+          "scope": "general",
+          "category": "Quests",
+          "class": null,
+          "spec": null,
+          "group": null,
+          "text": "Archmage Xylem no longer offers to start the quest \"Craftmsan's Writ: Potion of Demonslaying\", as this is intended to come from the writ itself.",
+          "notes": [],
+          "subjects": [],
+          "tags": [
+            "quests"
+          ]
+        }
+      ]
+    },
     {
       "date": "2026-12-16",
       "kind": "hotfix",
