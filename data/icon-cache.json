@@ -592,6 +592,13 @@
     "icon": "spell_holy_prayerofhealing02"
   },
   "blessing of salvation": null,
+  "blessing of wisdom": {
+    "name": "Blessing of Wisdom",
+    "type": "spell",
+    "kind": "ability",
+    "class": "paladin",
+    "icon": "spell_holy_sealofwisdom"
+  },
   "blinding powder": {
     "name": "Blinding Powder",
     "type": "spell",
@@ -834,6 +841,13 @@
     "icon": "spell_fire_fire"
   },
   "campfires": null,
+  "camping": {
+    "name": "Camping",
+    "type": "spell",
+    "kind": "spell",
+    "class": null,
+    "icon": "inv_magicalfishpet"
+  },
   "cancel": null,
   "cannibalize": {
     "name": "Cannibalize",
@@ -4109,6 +4123,13 @@
     "kind": "talent",
     "class": "shaman",
     "icon": "spell_frost_summonwaterelemental"
+  },
+  "mana well": {
+    "name": "Mana Well",
+    "type": "item",
+    "kind": "item",
+    "class": null,
+    "icon": "spell_arcane_manatap"
   },
   "manager in world of warcraft": null,
   "mangle": {

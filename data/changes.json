@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T09:25:50Z",
+  "generatedAt": "2026-12-18T21:51:10Z",
   "source": {
     "title": "WoW: Forever Hotfixes",
     "url": "https://news.blizzard.com/en-us/article/24315281"
@@ -22,6 +22,68 @@
     }
   ],
   "days": [
+    {
+      "date": "2026-12-18",
+      "kind": "dev",
+      "title": null,
+      "sourceUrl": null,
+      "label": "December 18, 2026",
+      "changes": [
+        {
+          "id": "2026-12-18-d001",
+          "scope": "general",
+          "category": "Dev Posts",
+          "class": null,
+          "spec": null,
+          "group": null,
+          "text": "Reply in “Please change campfire buffs to not get wiped out by blessing of kings”",
+          "notes": [
+            "I have good news!",
+            "With a hotfix that is now live, Camping buffs are no longer lost when a player receives a similar buff. Now, the Camping buff shifts to provide 0 value while the non-Camping buff is active, but the Camping buff remains in place and resumes its effect once the non-Camping buff expires or is cancelled."
+          ],
+          "url": "https://us.forums.blizzard.com/en/wow/t/please-change-campfire-buffs-to-not-get-wiped-out-by-blessing-of-kings/2454732/8",
+          "author": "Kaivax",
+          "authorTitle": "Community Manager",
+          "postNumber": 8,
+          "subjects": [
+            {
+              "name": "Camping",
+              "type": "spell",
+              "kind": "spell",
+              "class": null,
+              "tree": null,
+              "icon": "inv_magicalfishpet",
+              "source": "client",
+              "verified": true
+            },
+            {
+              "name": "Blessing of Wisdom",
+              "type": "spell",
+              "kind": "ability",
+              "class": "paladin",
+              "tree": "holy",
+              "icon": "spell_holy_sealofwisdom",
+              "source": "client",
+              "verified": true
+            },
+            {
+              "name": "Mana Well",
+              "type": "spell",
+              "kind": "spell",
+              "class": null,
+              "tree": null,
+              "icon": "spell_arcane_manatap",
+              "source": "client",
+              "verified": true
+            }
+          ],
+          "tags": [
+            "class:paladin",
+            "other"
+          ]
+        }
+      ]
+    },
     {
       "date": "2026-12-17",
       "kind": "hotfix",
