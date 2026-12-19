@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T21:51:10Z",
+  "generatedAt": "2026-12-19T04:55:43Z",
   "source": {
     "title": "WoW: Forever Hotfixes",
     "url": "https://news.blizzard.com/en-us/article/24315281"
@@ -22,6 +22,222 @@
     }
   ],
   "days": [
+    {
+      "date": "2026-12-18",
+      "kind": "hotfix",
+      "title": null,
+      "sourceUrl": "https://news.blizzard.com/en-us/article/24315281",
+      "label": "December 18, 2026",
+      "changes": [
+        {
+          "id": "2026-12-18-001",
+          "scope": "general",
+          "category": "Camping",
+          "class": null,
+          "spec": null,
+          "group": null,
+          "text": "Camping buffs are no longer lost when a player receives a similar buff.",
+          "notes": [
+            "Developers’ notes: Now, the Camping buff shifts to provide 0 value while the non-Camping buff is active, but the Camping buff remains in place and resumes its effect once the non-Camping buff expires or is cancelled. For example, if a Paladin buffs a player with Blessing of Wisdom and the player has an active Mana Well buff, the Mana Well buff will be set to 0mp5 until the Blessing of Wisdom is removed. This applies to any rank of Blessing of Wisdom even if it is weaker than the currently active Mana Well buff."
+          ],
+          "subjects": [
+            {
+              "name": "Camping",
+              "type": "spell",
+              "kind": "spell",
+              "class": null,
+              "tree": null,
+              "icon": "inv_magicalfishpet",
+              "source": "client",
+              "verified": true
+            },
+            {
+              "name": "Blessing of Wisdom",
+              "type": "spell",
+              "kind": "ability",
+              "class": "paladin",
+              "tree": "holy",
+              "icon": "spell_holy_sealofwisdom",
+              "source": "client",
+              "verified": true
+            },
+            {
+              "name": "Mana Well",
+              "type": "spell",
+              "kind": "spell",
+              "class": null,
+              "tree": null,
+              "icon": "spell_arcane_manatap",
+              "source": "client",
+              "verified": true
+            }
+          ],
+          "tags": [
+            "class:paladin",
+            "other"
+          ]
+        },
+        {
+          "id": "2026-12-18-002",
+          "scope": "class",
+          "category": "Classes",
+          "class": "warrior",
+          "spec": null,
+          "group": null,
+          "text": "Fixed a bug where Iron Will was failing to grant reduction to fears and stuns.",
+          "notes": [],
+          "subjects": [
+            {
+              "name": "Iron Will",
+              "type": "spell",
+              "kind": "talent",
+              "class": "warrior",
+              "tree": "protection",
+              "icon": "spell_magic_magearmor",
+              "source": "client",
+              "verified": true
+            }
+          ],
+          "tags": [
+            "class:warrior",
+            "spec:warrior/protection",
+            "talent",
+            "bugfix"
+          ]
+        },
+        {
+          "id": "2026-12-18-003",
+          "scope": "general",
+          "category": "Dungeons and Raids",
+          "class": null,
+          "spec": null,
+          "group": "Blackmaw Hold",
+          "text": "The quest Item required for the quest \"The Reliquary of Tyr\" can now be looted by multiple players in the same party.",
+          "notes": [],
+          "subjects": [],
+          "tags": [
+            "quests"
+          ]
+        },
+        {
+          "id": "2026-12-18-004",
+          "scope": "general",
+          "category": "Dungeons and Raids",
+          "class": null,
+          "spec": null,
+          "group": "Gadgetzan",
+          "text": "Player spells should no longer behave erratically while in Gadgetzan.",
+          "notes": [],
+          "subjects": [
+            {
+              "name": "Gadgetzan",
+              "type": "spell",
+              "kind": "spell",
+              "class": null,
+              "tree": null,
+              "icon": "inv_cask_01",
+              "source": "client",
+              "verified": true
+            }
+          ],
+          "tags": [
+            "other"
+          ]
+        },
+        {
+          "id": "2026-12-18-005",
+          "scope": "general",
+          "category": "Dungeons and Raids",
+          "class": null,
+          "spec": null,
+          "group": "Mauraudon",
+          "text": "Shadowshard Fragments now drop for all members of a group.",
+          "notes": [],
+          "subjects": [],
+          "tags": [
+            "other"
+          ]
+        },
+        {
+          "id": "2026-12-18-006",
+          "scope": "general",
+          "category": "Dungeons and Raids",
+          "class": null,
+          "spec": null,
+          "group": "The Barrow Deeps › Sonya Darkhallow",
+          "text": "Players should no longer become stuck in combat while inside the Seat of the Raven.",
+          "notes": [],
+          "subjects": [],
+          "tags": [
+            "other"
+          ]
+        },
+        {
+          "id": "2026-12-18-007",
+          "scope": "general",
+          "category": "Dungeons and Raids",
+          "class": null,
+          "spec": null,
+          "group": "The Barrow Deeps › Sonya Darkhallow",
+          "text": "Cache of the Wardens should no longer be locked upon spawning and should correctly be lootable by all participants of the encounter.",
+          "notes": [],
+          "subjects": [],
+          "tags": [
+            "other"
+          ]
+        },
+        {
+          "id": "2026-12-18-008",
+          "scope": "general",
+          "category": "Holidays",
+          "class": null,
+          "spec": null,
+          "group": null,
+          "text": "The goblins of Powderfuse Port have fixed their Winter Wonderform, begrudgingly allowing people to transform into winter helpers once again.",
+          "notes": [],
+          "subjects": [],
+          "tags": [
+            "other"
+          ]
+        },
+        {
+          "id": "2026-12-18-009",
+          "scope": "general",
+          "category": "Items",
+          "class": null,
+          "spec": null,
+          "group": null,
+          "text": "Fixed a bug preventing some creature-specific Attack Power set bonuses from correctly affecting Ranged Attack Power.",
+          "notes": [],
+          "subjects": [],
+          "tags": [
+            "bugfix",
+            "items"
+          ]
+        },
+        {
+          "id": "2026-12-18-010",
+          "scope": "general",
+          "category": "Mounts",
+          "class": null,
+          "spec": null,
+          "group": null,
+          "text": "Added an option to various NPCs to allow paladins and warlocks who are missing their apprentice riding skill after completing their level 40 class quest to be given the training for free.",
+          "notes": [
+            "Danitha Morr in Bandarion Keep (Forsaken Paladins)",
+            "Lord Grayson Shadowbreaker in the Stormwind Cathedral (Alliance Paladins)",
+            "Zevrost at the Cleft of Shadow in Orgrimmar (Horde Warlocks)",
+            "Ursula Deline at the Slaughtered Lamb in Stormwind (Alliance Warlocks)"
+          ],
+          "subjects": [],
+          "tags": [
+            "class:paladin",
+            "class:warlock",
+            "quests"
+          ]
+        }
+      ]
+    },
     {
       "date": "2026-12-18",
       "kind": "dev",
@@ -79,6 +295,27 @@
           ],
           "tags": [
             "class:paladin",
+            "other"
+          ]
+        },
+        {
+          "id": "2026-12-18-d002",
+          "scope": "general",
+          "category": "Dev Posts",
+          "class": null,
+          "spec": null,
+          "group": null,
+          "text": "A Letter From the WoW Forever Team",
+          "notes": [
+            "Greetings!",
+            "As you’ve no doubt noticed, WoW Forever has seen a variety of sizable changes over the past few days and weeks as players took on new content for the first time and we received a lot of new data. We want to take a moment to let you know that it’s our intention that the magnitude and frequency of changes over the past month will not be the norm going forward. It has been important that…"
+          ],
+          "url": "https://us.forums.blizzard.com/en/wow/t/a-letter-from-the-wow-forever-team/2455660/1",
+          "author": "Kaivax",
+          "authorTitle": "Community Manager",
+          "postNumber": 1,
+          "subjects": [],
+          "tags": [
             "other"
           ]
         }

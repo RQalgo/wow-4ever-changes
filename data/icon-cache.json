@@ -799,6 +799,7 @@
   "burning crusade": null,
   "burning crusade-": null,
   "buzzard gizzards": null,
+  "cache of the wardens": null,
   "cage door": null,
   "call of flame": {
     "name": "Call of Flame",
@@ -2497,6 +2498,7 @@
   "forever short story": null,
   "forever starts": null,
   "forever starts in the wow portal room": null,
+  "forever team": null,
   "forever works": null,
   "forever- the future of skyborne visual updates": null,
   "forged delivery receipts": null,
@@ -2525,6 +2527,7 @@
     "class": "mage",
     "icon": "ability_creature_cursed_05"
   },
+  "from the wow forever team": null,
   "frost armor": {
     "name": "Frost Armor",
     "type": "spell",
@@ -2633,6 +2636,13 @@
   "fury warrior enrage": null,
   "furze": null,
   "future of skyborne visual updates": null,
+  "gadgetzan": {
+    "name": "Gadgetzan",
+    "type": "spell",
+    "kind": "spell",
+    "class": null,
+    "icon": "inv_cask_01"
+  },
   "game design": null,
   "game designer aidan moon": null,
   "game designer josh greenfield": null,
@@ -3843,6 +3853,7 @@
     "type": "spell",
     "icon": "ability_criticalstrike"
   },
+  "letter from the wow forever team": null,
   "ley line": null,
   "libram of law": {
     "name": "Libram of Law",
@@ -4888,6 +4899,7 @@
   },
   "pounce stun": null,
   "pounce: base": null,
+  "powderfuse port": null,
   "power cores": null,
   "power in light": {
     "name": "Power in Light",
@@ -5641,6 +5653,7 @@
     "icon": "inv_weapon_shortblade_03"
   },
   "season of discovery": null,
+  "seat of the raven": null,
   "secondary talents": null,
   "see": null,
   "see items": null,
@@ -5738,6 +5751,7 @@
     "icon": "spell_shadow_shadowform"
   },
   "shadowmelded druids": null,
+  "shadowshard fragments": null,
   "shadowvale": null,
   "shaman's attack power": null,
   "shank": {
@@ -7097,6 +7111,7 @@
   "windfury-friendly": null,
   "windshaper skyborne": null,
   "winter revelers": null,
+  "winter wonderform": null,
   "winter's chill": {
     "name": "Winter's Chill",
     "type": "spell",
@@ -7175,6 +7190,7 @@
   "wow forever podcast": null,
   "wow forever podcast: episode": null,
   "wow forever raid items update incoming": null,
+  "wow forever team": null,
   "wow portal room": null,
   "wrack": {
     "name": "Wrack",
